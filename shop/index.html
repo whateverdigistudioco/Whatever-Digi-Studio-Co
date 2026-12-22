@@ -164,6 +164,30 @@ footer{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--car
 .mobile-nav{top:auto;display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:75;padding:8px;border:1px solid var(--line);border-radius:24px;background:color-mix(in srgb,var(--bg2) 88%,transparent);backdrop-filter:blur(20px);box-shadow:0 20px 55px rgba(0,0,0,.5)}
 .mobile-nav a,.mobile-nav button{border:0;background:transparent;color:var(--mut);font:inherit;font-size:11px;font-weight:800;text-align:center;text-decoration:none;padding:7px 2px;border-radius:16px;cursor:pointer}.mobile-nav span{display:block;font-size:19px;line-height:1.15}.mobile-nav a:hover,.mobile-nav button:hover{background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--ink)}#top{bottom:96px!important}}
 @media(prefers-reduced-motion:reduce){#cursorGlow{display:none}.trust-cell,.card,.cat-card{transition:none}}
+
+/* ===== Card/checkout overflow fixes: badge, description, price, category pills ===== */
+.card{display:flex;flex-direction:column;min-width:0}
+.card .body{display:flex;flex-direction:column;flex:1;min-width:0}
+.card .actions{margin-top:auto;padding-top:14px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;max-width:100%;margin-bottom:2px}
+.badge,.ribbon{display:inline-flex;align-items:center;max-width:100%;white-space:normal;overflow-wrap:anywhere;word-break:normal;line-height:1.4;padding:6px 11px;border-radius:999px;vertical-align:top}
+.ribbon{margin-bottom:8px}
+.chip{max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.35;text-align:center}
+.card h3{overflow-wrap:anywhere;hyphens:auto;margin:10px 0 8px}
+.card .desc{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis;line-height:1.6;margin:0}
+.price-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 10px;margin:14px 0 0}
+.price{white-space:nowrap;line-height:1.15}
+.price-note{color:var(--mut);line-height:1.4}
+.flag .price-row{justify-content:center;text-align:center}
+.cat-meta .badge{flex:0 1 auto}
+.sheet .mut,.drawer b{overflow-wrap:anywhere}
+.sheet .btn{margin:4px 8px 4px 0;max-width:100%;white-space:normal;text-align:center;line-height:1.35}
+/* Gumroad overlay script appends a span.logo-full badge into every buy anchor;
+   our custom buttons already carry the label, so keep that injected badge from
+   being clipped inside the pill / pushing the label out. */
+a.btn .logo-full,a.btn object,a.btn svg{display:none!important;width:0!important;height:0!important;overflow:hidden!important}
+a.btn[data-buy]{overflow:visible;position:relative;z-index:4;white-space:normal;text-align:center;line-height:1.35;max-width:100%}
+@media(max-width:640px){.card .actions .btn{flex:1 1 42%;justify-content:center}.price{font-size:22px}}
 </style></head><body>
 
 <a class="skip" href="#catalogue">Skip to products</a><div id="cursorGlow" aria-hidden="true"></div>
@@ -174,7 +198,7 @@ footer{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--car
 <div class="wrap"><div class="trust-bento" aria-label="Why shop with Whatever Digi Studio Co">
 <div class="trust-cell"><div class="trust-num"><span data-count="28">0</span></div><b>Products, one studio</b><span>Guides, templates, libraries and bundles — organised by niche, then domain.</span></div>
 <div class="trust-cell"><div class="trust-num">⚡</div><b>Instant download</b><span>Delivered by email and in your Gumroad library immediately after checkout.</span></div>
-<div class="trust-cell"><div class="trust-num">🔒</div><b>Checkout here</b><span>Secure Gumroad payment opens over this page — no switching websites to pay.</span></div>
+<div class="trust-cell"><div class="trust-num">🔒</div><b>Checkout here</b><span>Gumroad opens over this page — final payment is secured by Gumroad.</span></div>
 <div class="trust-cell"><div class="trust-num">↺</div><b>Fix-it promise</b><span>Not what the listing shows? Message us within 7 days and we fix it or refund you.</span></div>
 </div>
 <nav class="quicknav" aria-label="Shop sections"><a href="#categoriesSection">Categories</a><a href="#featuredSection">★ Featured</a><a href="#hotSection">🔥 Hot picks</a><a href="#newSection">✨ New arrivals</a><a href="#bundlesSection">◆ Bundles</a><a href="#freeSection">Free</a><a href="#allSection">All products</a></nav></div>
@@ -771,8 +795,13 @@ let wish=new Set(JSON.parse(localStorage.getItem('wds-wish')||'[]'));
 let cart=new Set(JSON.parse(localStorage.getItem('wds-cart')||'[]'));
 const $=s=>document.querySelector(s),money=c=>c===0?'Free':'$'+(c/100).toFixed(2);
 const esc=s=>String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
-/* Gumroad overlay checkout: payment form opens over this page (wanted=true = straight to checkout). Plain href is the fallback if the overlay script is blocked. */
-const buyHref=p=>p.buyUrl+(p.buyUrl.includes('?')?'&':'?')+'wanted=true';
+/* Gumroad overlay checkout: plain product href + gumroad.js opens the product
+   page in an overlay over this shop. Do NOT add wanted=true / data-gumroad-overlay-checkout:
+   current gumroad.js treats wanted=true links as direct navigation and adds no
+   overlay listener. Plain href remains the fallback if the script is blocked;
+   final multi-item checkout may continue on Gumroad (official Gumroad limit). */
+const buyHref=p=>p.buyUrl;
+const shortText=(t,n=170)=>{t=String(t||'').replace(/\s+/g,' ').trim();if(t.length<=n)return t;const cut=t.slice(0,n);const at=Math.max(cut.lastIndexOf('. '),cut.lastIndexOf(' — '),cut.lastIndexOf(' '));return (at>60?cut.slice(0,at):cut).replace(/[\s,;:—-]+$/,'')+'…'};
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2200)}
 function save(){localStorage.setItem('wds-wish',JSON.stringify([...wish]));localStorage.setItem('wds-cart',JSON.stringify([...cart]));$('#wishCount').textContent=wish.size;$('#cartCount').textContent=cart.size}
 function classify(p){const t=(p.name+' '+(p.tags||[]).join(' ')).toLowerCase();
@@ -808,7 +837,7 @@ if(q)list=list.filter(p=>(p.name+' '+p.summary+' '+p.niche+' '+p.domain+' '+(p.t
 const s=$('#sort').value;
 list.sort((a,b)=>s==='low'?a.priceCents-b.priceCents:s==='high'?b.priceCents-a.priceCents:s==='az'?a.name.localeCompare(b.name):s==='new'?(b.sortOrder||0)-(a.sortOrder||0):(b.featured-a.featured)||((a.sortOrder||0)-(b.sortOrder||0)));
 return list}
-function card(p,i,label){return `<article class="card" style="animation-delay:${i*45}ms"><div class="art" style="--echo:url('${esc(p.cover)}')"><img loading="lazy" src="${esc(p.cover)}" alt="${esc(p.name)} cover"></div><div class="body">${label?`<span class="ribbon">${esc(label)}</span><br>`:``}<span class="badge">${esc(p.niche)} › ${esc(p.domain)}</span><h3>${esc(p.name)}</h3><p class="mut">${esc(p.summary)}</p><p><span class="price">${money(p.priceCents)}</span><span class="mut">instant download</span></p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-view="${esc(p.slug)}">View</button><button class="btn" data-wish="${esc(p.slug)}">${wish.has(p.slug)?'♥ Saved':'♡ Save'}</button><button class="btn" data-cart="${esc(p.slug)}">${cart.has(p.slug)?'✓ Listed':'+ Shortlist'}</button><a class="btn primary" data-gumroad-overlay-checkout="true" href="${esc(buyHref(p))}">Buy here</a></div></div></article>`}
+function card(p,i,label){return `<article class="card" style="animation-delay:${i*45}ms"><div class="art" style="--echo:url('${esc(p.cover)}')"><img loading="lazy" src="${esc(p.cover)}" alt="${esc(p.name)} cover"></div><div class="body">${label?`<span class="ribbon">${esc(label)}</span>`:``}<div class="badges"><span class="badge">${esc(p.niche)}</span><span class="badge">${esc(p.domain)}</span></div><h3>${esc(p.name)}</h3><p class="mut desc">${esc(shortText(p.summary))}</p><p class="price-row"><span class="price">${money(p.priceCents)}</span><span class="price-note">instant download</span></p><div class="actions" style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-view="${esc(p.slug)}">View</button><button class="btn" data-wish="${esc(p.slug)}">${wish.has(p.slug)?'♥ Saved':'♡ Save'}</button><button class="btn" data-cart="${esc(p.slug)}">${cart.has(p.slug)?'✓ Listed':'+ Shortlist'}</button><a class="btn primary" data-buy="gumroad" href="${esc(buyHref(p))}">Buy here</a></div></div></article>`}
 
 function shelfCard(p,i,label){return card(p,i,label)}
 function renderSections(){
@@ -833,18 +862,18 @@ function render(){chips();renderSections();const list=visible();$('#statCount').
 $('#resultLine').textContent=list.length+' product'+(list.length===1?'':'s')+(niche!=='All'?' in '+niche:'')+(domain!=='All'?' › '+domain:'');
 $('#grid').innerHTML=list.map(card).join('')||'<p class="mut">No products match — try another search.</p>';
 const f=products.find(p=>p.slug==='complete-soc-analyst-library')||products[0];
-$('#flag').innerHTML=`<img decoding="async" src="${esc(f.cover)}" alt="${esc(f.name)} cover"><p style="text-align:center"><span class="badge">Flagship</span><b>${esc(f.name)}</b> · <span class="price">${money(f.priceCents)}</span></p><p style="text-align:center"><button class="btn" data-view="${esc(f.slug)}">View flagship</button> <a class="btn primary" data-gumroad-overlay-checkout="true" href="${esc(buyHref(f))}">Buy flagship here</a></p>`;
+$('#flag').innerHTML=`<img decoding="async" src="${esc(f.cover)}" alt="${esc(f.name)} cover"><div class="badges" style="justify-content:center"><span class="badge">Flagship</span></div><p style="text-align:center;margin:6px 0"><b>${esc(f.name)}</b></p><p class="price-row" style="justify-content:center"><span class="price">${money(f.priceCents)}</span><span class="price-note">instant download</span></p><p style="text-align:center"><button class="btn" data-view="${esc(f.slug)}">View flagship</button> <a class="btn primary" data-buy="gumroad" href="${esc(buyHref(f))}">Buy flagship here</a></p>`;
 bind();save()}
 function bind(){document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>openProduct(b.dataset.view));
 document.querySelectorAll('[data-wish]').forEach(b=>b.onclick=()=>{wish.has(b.dataset.wish)?wish.delete(b.dataset.wish):wish.add(b.dataset.wish);toast('Wishlist updated');render()});
 document.querySelectorAll('[data-cart]').forEach(b=>b.onclick=()=>{cart.has(b.dataset.cart)?cart.delete(b.dataset.cart):cart.add(b.dataset.cart);toast('Shortlist updated');render();renderCart()})}
 function openProduct(slug){const p=products.find(x=>x.slug===slug);if(!p)return;
 const rel=products.filter(x=>x.domain===p.domain&&x.slug!==slug).slice(0,3);
-$('#sheet').innerHTML=`<button class="btn" onclick="document.querySelector('#modal').classList.remove('open')">✕ Close</button><p class="mut">${esc(p.niche)} › ${esc(p.domain)}</p><h2>${esc(p.name)}</h2><img class="cover" decoding="async" src="${esc(p.cover)}" alt="${esc(p.name)} cover"><p class="mut">${esc(p.summary)}</p><p><span class="price">${money(p.priceCents)}</span></p><p><a class="btn primary" data-gumroad-overlay-checkout="true" href="${esc(buyHref(p))}">Buy now — secure checkout here, instant download</a><button class="btn" data-cart="${esc(p.slug)}">+ Shortlist</button></p>
+$('#sheet').innerHTML=`<button class="btn" onclick="document.querySelector('#modal').classList.remove('open')">✕ Close</button><div class="badges"><span class="badge">${esc(p.niche)}</span><span class="badge">${esc(p.domain)}</span></div><h2>${esc(p.name)}</h2><img class="cover" decoding="async" src="${esc(p.cover)}" alt="${esc(p.name)} cover"><p class="mut">${esc(shortText(p.summary,340))}</p><p class="price-row"><span class="price">${money(p.priceCents)}</span><span class="price-note">instant download via Gumroad</span></p><p><a class="btn primary" data-buy="gumroad" href="${esc(buyHref(p))}">Buy here — secure Gumroad checkout</a><button class="btn" data-cart="${esc(p.slug)}">+ Shortlist</button></p>
 ${rel.length?'<h3>More in '+esc(p.domain)+'</h3><div class="grid">'+rel.map(card).join('')+'</div>':''}`;
 $('#modal').classList.add('open');bind()}
 function renderCart(){const items=products.filter(p=>cart.has(p.slug));
-$('#cartItems').innerHTML=items.map(p=>`<div style="display:flex;gap:12px;align-items:center;margin:14px 0"><img class="thumb" loading="lazy" decoding="async" src="${esc(p.cover)}" alt=""><div style="flex:1"><b>${esc(p.name)}</b><br><span class="price">${money(p.priceCents)}</span></div><a class="btn primary" data-gumroad-overlay-checkout="true" href="${esc(buyHref(p))}">Checkout here</a></div>`).join('')||'<p class="mut">Your shortlist is empty.</p>';
+$('#cartItems').innerHTML=items.map(p=>`<div style="display:flex;gap:12px;align-items:center;margin:14px 0"><img class="thumb" loading="lazy" decoding="async" src="${esc(p.cover)}" alt=""><div style="flex:1"><b>${esc(p.name)}</b><br><span class="price">${money(p.priceCents)}</span></div><a class="btn primary" data-buy="gumroad" href="${esc(buyHref(p))}">Checkout here</a></div>`).join('')||'<p class="mut">Your shortlist is empty.</p>';
 $('#cartTotal').textContent=items.length?'Total: '+money(items.reduce((a,p)=>a+p.priceCents,0)):''}
 $('#q').oninput=render;$('#sort').onchange=render;
 $('#theme').onchange=e=>{document.documentElement.dataset.theme=e.target.value;localStorage.setItem('wds-theme',e.target.value);markCustomizer()};
