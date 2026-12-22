@@ -794,7 +794,7 @@ let products=[...FALLBACK],niche='All',domain='All';
 let wish=new Set(JSON.parse(localStorage.getItem('wds-wish')||'[]'));
 let cart=new Set(JSON.parse(localStorage.getItem('wds-cart')||'[]'));
 const $=s=>document.querySelector(s),money=c=>c===0?'Free':'$'+(c/100).toFixed(2);
-const esc=s=>String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const esc=s=>String(typeof s==='string'||typeof s==='number'?s:'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 /* Gumroad overlay checkout: plain product href + gumroad.js opens the product
    page in an overlay over this shop. Do NOT add wanted=true / data-gumroad-overlay-checkout:
    current gumroad.js treats wanted=true links as direct navigation and adds no
@@ -804,7 +804,7 @@ const buyHref=p=>p.buyUrl;
 const shortText=(t,n=170)=>{t=String(t||'').replace(/\s+/g,' ').trim();if(t.length<=n)return t;const cut=t.slice(0,n);const at=Math.max(cut.lastIndexOf('. '),cut.lastIndexOf(' — '),cut.lastIndexOf(' '));return (at>60?cut.slice(0,at):cut).replace(/[\s,;:—-]+$/,'')+'…'};
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2200)}
 function save(){localStorage.setItem('wds-wish',JSON.stringify([...wish]));localStorage.setItem('wds-cart',JSON.stringify([...cart]));$('#wishCount').textContent=wish.size;$('#cartCount').textContent=cart.size}
-function classify(p){const t=(p.name+' '+(p.tags||[]).join(' ')).toLowerCase();
+function classify(p){const t=(((p&&p.name)||'')+' '+(Array.isArray(p&&p.tags)?p.tags.join(' '):((p&&p.tags)||''))).toLowerCase();
 if(/soc|cyber|phish|siem|security|incident|home lab|cloud|certif|interview|resume/.test(t))return['Cybersecurity',/phish|incident/.test(t)?'Incident Response & Phishing':/siem|query|detection/.test(t)?'Detection & SIEM':/interview|resume|career|90 days/.test(t)?'SOC Career & Interview':/certif|security\+|cysa|exam/.test(t)?'Certifications & Exam Prep':/lab|cloud|aws/.test(t)?'Home Labs & Cloud Security':'SOC Analyst'];
 if(/ugc|social|content|marketing|prompt|ai /.test(t))return['Marketing & Business',/ugc|video/.test(t)?'UGC & Short-Form Video':/prompt|ai/.test(t)?'AI Marketing':'Social Media & Content'];
 if(/planner|to-do|productiv|calendar|tracker/.test(t))return['Productivity & Planners','Daily Planning & Focus'];
@@ -837,7 +837,8 @@ if(q)list=list.filter(p=>(p.name+' '+p.summary+' '+p.niche+' '+p.domain+' '+(p.t
 const s=$('#sort').value;
 list.sort((a,b)=>s==='low'?a.priceCents-b.priceCents:s==='high'?b.priceCents-a.priceCents:s==='az'?a.name.localeCompare(b.name):s==='new'?(b.sortOrder||0)-(a.sortOrder||0):(b.featured-a.featured)||((a.sortOrder||0)-(b.sortOrder||0)));
 return list}
-function card(p,i,label){return `<article class="card" style="animation-delay:${i*45}ms"><div class="art" style="--echo:url('${esc(p.cover)}')"><img loading="lazy" src="${esc(p.cover)}" alt="${esc(p.name)} cover"></div><div class="body">${label?`<span class="ribbon">${esc(label)}</span>`:``}<div class="badges"><span class="badge">${esc(p.niche)}</span><span class="badge">${esc(p.domain)}</span></div><h3>${esc(p.name)}</h3><p class="mut desc">${esc(shortText(p.summary))}</p><p class="price-row"><span class="price">${money(p.priceCents)}</span><span class="price-note">instant download</span></p><div class="actions" style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-view="${esc(p.slug)}">View</button><button class="btn" data-wish="${esc(p.slug)}">${wish.has(p.slug)?'♥ Saved':'♡ Save'}</button><button class="btn" data-cart="${esc(p.slug)}">${cart.has(p.slug)?'✓ Listed':'+ Shortlist'}</button><a class="btn primary" data-buy="gumroad" href="${esc(buyHref(p))}">Buy here</a></div></div></article>`}
+function badgePair(p){const f=classify(p||{});return[typeof (p&&p.niche)==='string'&&p.niche.trim()?p.niche:f[0],typeof (p&&p.domain)==='string'&&p.domain.trim()?p.domain:f[1]]}
+function card(p,i,label){const ribbon=typeof label==='string'&&label.trim()?label.trim():'';const[nicheBadge,domainBadge]=badgePair(p);return `<article class="card" style="animation-delay:${i*45}ms"><div class="art" style="--echo:url('${esc(p.cover)}')"><img loading="lazy" src="${esc(p.cover)}" alt="${esc(p.name)} cover"></div><div class="body">${ribbon?`<span class="ribbon">${esc(ribbon)}</span>`:``}<div class="badges"><span class="badge">${esc(nicheBadge)}</span><span class="badge">${esc(domainBadge)}</span></div><h3>${esc(p.name)}</h3><p class="mut desc">${esc(shortText(p.summary))}</p><p class="price-row"><span class="price">${money(p.priceCents)}</span><span class="price-note">instant download</span></p><div class="actions" style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-view="${esc(p.slug)}">View</button><button class="btn" data-wish="${esc(p.slug)}">${wish.has(p.slug)?'♥ Saved':'♡ Save'}</button><button class="btn" data-cart="${esc(p.slug)}">${cart.has(p.slug)?'✓ Listed':'+ Shortlist'}</button><a class="btn primary" data-buy="gumroad" href="${esc(buyHref(p))}">Buy here</a></div></div></article>`}
 
 function shelfCard(p,i,label){return card(p,i,label)}
 function renderSections(){
@@ -860,7 +861,7 @@ function renderSections(){
 }
 function render(){chips();renderSections();const list=visible();$('#statCount').textContent=products.length;
 $('#resultLine').textContent=list.length+' product'+(list.length===1?'':'s')+(niche!=='All'?' in '+niche:'')+(domain!=='All'?' › '+domain:'');
-$('#grid').innerHTML=list.map(card).join('')||'<p class="mut">No products match — try another search.</p>';
+$('#grid').innerHTML=list.map((p,i)=>card(p,i)).join('')||'<p class="mut">No products match — try another search.</p>';
 const f=products.find(p=>p.slug==='complete-soc-analyst-library')||products[0];
 $('#flag').innerHTML=`<img decoding="async" src="${esc(f.cover)}" alt="${esc(f.name)} cover"><div class="badges" style="justify-content:center"><span class="badge">Flagship</span></div><p style="text-align:center;margin:6px 0"><b>${esc(f.name)}</b></p><p class="price-row" style="justify-content:center"><span class="price">${money(f.priceCents)}</span><span class="price-note">instant download</span></p><p style="text-align:center"><button class="btn" data-view="${esc(f.slug)}">View flagship</button> <a class="btn primary" data-buy="gumroad" href="${esc(buyHref(f))}">Buy flagship here</a></p>`;
 bind();save()}
@@ -869,8 +870,8 @@ document.querySelectorAll('[data-wish]').forEach(b=>b.onclick=()=>{wish.has(b.da
 document.querySelectorAll('[data-cart]').forEach(b=>b.onclick=()=>{cart.has(b.dataset.cart)?cart.delete(b.dataset.cart):cart.add(b.dataset.cart);toast('Shortlist updated');render();renderCart()})}
 function openProduct(slug){const p=products.find(x=>x.slug===slug);if(!p)return;
 const rel=products.filter(x=>x.domain===p.domain&&x.slug!==slug).slice(0,3);
-$('#sheet').innerHTML=`<button class="btn" onclick="document.querySelector('#modal').classList.remove('open')">✕ Close</button><div class="badges"><span class="badge">${esc(p.niche)}</span><span class="badge">${esc(p.domain)}</span></div><h2>${esc(p.name)}</h2><img class="cover" decoding="async" src="${esc(p.cover)}" alt="${esc(p.name)} cover"><p class="mut">${esc(shortText(p.summary,340))}</p><p class="price-row"><span class="price">${money(p.priceCents)}</span><span class="price-note">instant download via Gumroad</span></p><p><a class="btn primary" data-buy="gumroad" href="${esc(buyHref(p))}">Buy here — secure Gumroad checkout</a><button class="btn" data-cart="${esc(p.slug)}">+ Shortlist</button></p>
-${rel.length?'<h3>More in '+esc(p.domain)+'</h3><div class="grid">'+rel.map(card).join('')+'</div>':''}`;
+const[nicheBadge,domainBadge]=badgePair(p);$('#sheet').innerHTML=`<button class="btn" onclick="document.querySelector('#modal').classList.remove('open')">✕ Close</button><div class="badges"><span class="badge">${esc(nicheBadge)}</span><span class="badge">${esc(domainBadge)}</span></div><h2>${esc(p.name)}</h2><img class="cover" decoding="async" src="${esc(p.cover)}" alt="${esc(p.name)} cover"><p class="mut">${esc(shortText(p.summary,340))}</p><p class="price-row"><span class="price">${money(p.priceCents)}</span><span class="price-note">instant download via Gumroad</span></p><p><a class="btn primary" data-buy="gumroad" href="${esc(buyHref(p))}">Buy here — secure Gumroad checkout</a><button class="btn" data-cart="${esc(p.slug)}">+ Shortlist</button></p>
+${rel.length?'<h3>More in '+esc(p.domain)+'</h3><div class="grid">'+rel.map((p,i)=>card(p,i)).join('')+'</div>':''}`;
 $('#modal').classList.add('open');bind()}
 function renderCart(){const items=products.filter(p=>cart.has(p.slug));
 $('#cartItems').innerHTML=items.map(p=>`<div style="display:flex;gap:12px;align-items:center;margin:14px 0"><img class="thumb" loading="lazy" decoding="async" src="${esc(p.cover)}" alt=""><div style="flex:1"><b>${esc(p.name)}</b><br><span class="price">${money(p.priceCents)}</span></div><a class="btn primary" data-buy="gumroad" href="${esc(buyHref(p))}">Checkout here</a></div>`).join('')||'<p class="mut">Your shortlist is empty.</p>';
