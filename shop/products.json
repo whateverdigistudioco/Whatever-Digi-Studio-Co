@@ -1,0 +1,577 @@
+[
+ {
+  "slug": "zhvid",
+  "name": "SOC Resume Red Flags Checklist — Free",
+  "priceCents": 0,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/zhvid",
+  "cover": "https://public-files.gumroad.com/oqwfzptbg45spwwpintkqeepg0mw",
+  "niche": "Cybersecurity",
+  "domain": "SOC Career & Interview",
+  "featured": false,
+  "summary": "Fix the silent reasons good candidates get screened out — in one focused pass. A substantial, practical free guide from Whatever Digi Studio Co. What's inside: 13 focused sections with checklists, templates and decision frameworks, plus a final scorecard/checklist page. 15-page P",
+  "tags": [
+   "digital download",
+   "free guide",
+   "security operations",
+   "blue team",
+   "soc analyst",
+   "cybersecurity career",
+   "career checklist"
+  ],
+  "sortOrder": 0
+ },
+ {
+  "slug": "venmcd",
+  "name": "Query Building Across SIEMs — Splunk SPL, KQL & ES|QL Investigation Queries",
+  "priceCents": 1299,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/venmcd",
+  "cover": "https://public-files.gumroad.com/5odm65e110wx31fkt7esbwzfvi7n",
+  "niche": "Cybersecurity",
+  "domain": "Detection & SIEM",
+  "featured": false,
+  "summary": "Query Building Across SIEMs — by Whatever Digi Studio Co. Most analysts don't struggle with investigations — they struggle translating the same question into three query languages under time pressure. WHAT'S INSIDE: One investigation pattern in Splunk SPL, Microsoft KQL and Elast",
+  "tags": [
+   "cybersecurity",
+   "detection",
+   "log analysis",
+   "threat hunting",
+   "blue team guide",
+   "elastic esql",
+   "kql cheat sheet",
+   "siem queries",
+   "soc analyst guide",
+   "splunk spl queries"
+  ],
+  "sortOrder": 1
+ },
+ {
+  "slug": "ljarbt",
+  "name": "SOC Interview Complete Prep — Rounds, Drills, Scenarios, STAR Stories & Salary Scripts",
+  "priceCents": 2499,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/ljarbt",
+  "cover": "https://public-files.gumroad.com/7hmts18n86aed9ir6zrvl6wuw0y1",
+  "niche": "Cybersecurity",
+  "domain": "SOC Career & Interview",
+  "featured": false,
+  "summary": "SOC Interview Complete Prep — by Whatever Digi Studio Co. Walk every interview round — recruiter, technical, scenario, manager — with frameworks, drills and stories ready. WHAT'S INSIDE: The Interview Map: what each round decides; core technical fluency drills + scenario playbook",
+  "tags": [
+   "mock interview",
+   "salary negotiation",
+   "technical interview",
+   "interview guide",
+   "blue team",
+   "soc analyst",
+   "security analyst",
+   "star stories",
+   "scenario interview",
+   "soc interview prep"
+  ],
+  "sortOrder": 2
+ },
+ {
+  "slug": "xhhfdu",
+  "name": "SOC Analyst Interview 200 Q&A — Questions, Answer Frameworks, Traps & STAR Worksheets",
+  "priceCents": 1999,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/xhhfdu",
+  "cover": "https://public-files.gumroad.com/kvi9ot5oev0eslfivpzbmrjjpxww",
+  "niche": "Cybersecurity",
+  "domain": "SOC Career & Interview",
+  "featured": false,
+  "summary": "SOC Interview 200 Q&amp;A — by Whatever Digi Studio Co. 200 SOC interview questions with speakable answer frameworks — organised by round so you practise the way panels actually ask. WHAT'S INSIDE: 8 categories: foundations, SOC operations &amp; SIEM, incident response, phishing/",
+  "tags": [
+   "incident response",
+   "technical interview",
+   "blue team",
+   "star interview",
+   "cyber interview",
+   "security analyst",
+   "interview practice",
+   "soc interview",
+   "siem interview",
+   "soc analyst job"
+  ],
+  "sortOrder": 3
+ },
+ {
+  "slug": "nwvesj",
+  "name": "AI Marketing Prompt Command Center — 156 ChatGPT Prompts, Business Brain & Workflows",
+  "priceCents": 3999,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/nwvesj",
+  "cover": "https://public-files.gumroad.com/iqhiw9n06fxdwpu1diya0eoga3pu",
+  "niche": "Marketing & Business",
+  "domain": "AI Marketing",
+  "featured": true,
+  "summary": "Stop staring at a blank AI chat. The AI Marketing Prompt Command Center is a structured prompt system for every marketing task — brand, content, copy, sales and support — chained into real workflows instead of a random prompt dump. WHAT YOU GET: AI Marketing Command Center PDF (7",
+  "tags": [
+   "notion-template",
+   "prompt-engineering",
+   "ai-prompts",
+   "prompt-library",
+   "chatgpt-prompts",
+   "ai-marketing",
+   "marketing-prompts",
+   "business-prompts",
+   "content-prompts",
+   "copywriting-ai"
+  ],
+  "sortOrder": 4
+ },
+ {
+  "slug": "qvzbfp",
+  "name": "30-Day Social Content Engine — Content Calendar, Captions, Hooks & Canva Templates",
+  "priceCents": 2999,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/qvzbfp",
+  "cover": "https://public-files.gumroad.com/v24yoblrvs7sy4pmbtlb6byhyriq",
+  "niche": "Marketing & Business",
+  "domain": "Social Media & Content",
+  "featured": false,
+  "summary": "A plug-and-play system to plan, create and publish a month of social content without starting from a blank page. Built around small e-commerce brands so every example is specific and usable, with AI prompts to adapt it to your exact business. WHAT YOU GET: 30-Day Social Content E",
+  "tags": [
+   "canva-templates",
+   "content-planner",
+   "content-calendar",
+   "instagram-planner",
+   "social-media-kit",
+   "caption-templates",
+   "social-media-plan",
+   "marketing-planner",
+   "hook-templates",
+   "30-day-content"
+  ],
+  "sortOrder": 5
+ },
+ {
+  "slug": "inyzgm",
+  "name": "UGC Creative Vault — 100 Hooks, 30 Scripts & 10 Frameworks for Short-Form Video",
+  "priceCents": 2499,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/inyzgm",
+  "cover": "https://public-files.gumroad.com/hourar90ptpkwdi8a4jhsyq32nr7",
+  "niche": "Marketing & Business",
+  "domain": "UGC & Short-Form Video",
+  "featured": false,
+  "summary": "Stop starting from a blank page. The UGC Creative Vault is a practical short-form creative system for modern brands and creators: 100 hooks, 30 plug-and-play scripts, 10 creative frameworks, 20 CTAs, a visual hook library, a full B-roll shot list, a creative testing matrix, and A",
+  "tags": [
+   "video-marketing",
+   "content-creator",
+   "creator-toolkit",
+   "tiktok-hooks",
+   "social-media-kit",
+   "ugc-scripts",
+   "reels-scripts",
+   "ugc-hooks",
+   "hook-templates",
+   "cta-templates"
+  ],
+  "sortOrder": 6
+ },
+ {
+  "slug": "windowlight-to-harvest",
+  "name": "Windowlight to Harvest — E-Book, Field Workbook & Herb Reference Kit",
+  "priceCents": 1499,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/windowlight-to-harvest",
+  "cover": "https://public-files.gumroad.com/tg1ixm31u7egu7dlqmfpyh0hpwvk",
+  "niche": "Home, Garden & Lifestyle",
+  "domain": "Gardening, Herbs & Reflective Living",
+  "featured": false,
+  "summary": "Windowlight to Harvest by Whatever Digi Studio Co — a premium digital e-book and field kit. What's inside (5 instant-download ZIPs): the e-book for US Letter, A4 and A5 in PDF, plus reflowable EPUB and accessible HTML; a field workbook in print and fillable versions (US Letter, A",
+  "tags": [
+   "ebook",
+   "workbook",
+   "gardening",
+   "herbs",
+   "digital-download"
+  ],
+  "sortOrder": 7
+ },
+ {
+  "slug": "printable-to-do-lists",
+  "name": "Printable To-Do Lists — Clear-Day Daily Focus Planner (Printable + Fillable)",
+  "priceCents": 999,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/printable-to-do-lists",
+  "cover": "https://public-files.gumroad.com/hfezjdqb3tsg22snznjmapweinro",
+  "niche": "Productivity & Planners",
+  "domain": "Daily Planning & Focus",
+  "featured": false,
+  "summary": "Printable To-Do Lists — Clear-Day Focus &amp; Follow-Through by Whatever Digi Studio Co. What's inside (4 instant-download ZIPs): printable PDFs in colour and ink-conscious versions for US Letter and A4; fillable PDFs for US Letter and A4; an editable offline planner (HTML), acti",
+  "tags": [
+   "productivity",
+   "printable",
+   "planner",
+   "to-do-list",
+   "digital-download"
+  ],
+  "sortOrder": 8
+ },
+ {
+  "slug": "free-phishing-investigation-checklist",
+  "name": "Free Phishing Investigation Checklist — 1-Page SOC Triage Card",
+  "priceCents": 0,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/free-phishing-investigation-checklist",
+  "cover": "https://public-files.gumroad.com/yk6oi4juqqou8csbhtxh68qmk70z",
+  "niche": "Cybersecurity",
+  "domain": "Incident Response & Phishing",
+  "featured": true,
+  "summary": "The exact order of operations for a phishing report in the queue — headers, sender, URLs, attachments, blast radius, verdict — on one page you can keep beside your console. Free from Whatever Digi Studio Co. If it helps, the full Phishing Investigation Playbook ($14.99) has the h",
+  "tags": [
+   "checklist",
+   "cybersecurity",
+   "phishing",
+   "incident-response",
+   "blue-team",
+   "soc-analyst"
+  ],
+  "sortOrder": 9
+ },
+ {
+  "slug": "security-plus-cysa-rapid-review",
+  "name": "Security+ SY0-701 & CySA+ CS0-004 Rapid Review — Final-Week Exam Revision Guide",
+  "priceCents": 1499,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/security-plus-cysa-rapid-review",
+  "cover": "https://public-files.gumroad.com/osihmtcs02jkafix8wwegbhs5z2q",
+  "niche": "Cybersecurity",
+  "domain": "Certifications & Exam Prep",
+  "featured": false,
+  "summary": "Security+ &amp; CySA+ Rapid Review — by Whatever Digi Studio Co Exam in days, not months? Revise what the exam actually rewards. This rapid review is exam-code exact for CompTIA Security+ SY0-701 and CySA+ CS0-004: study by domain weight, high-yield concepts (identity, network se",
+  "tags": [
+   "cybersecurity",
+   "sy0-701",
+   "exam-prep",
+   "security-plus",
+   "cs0-004",
+   "cysa-plus"
+  ],
+  "sortOrder": 10
+ },
+ {
+  "slug": "ai-assisted-soc-workflow-toolkit",
+  "name": "AI-Assisted SOC Workflow Toolkit — Prompt Templates for Triage, Tickets & Handovers",
+  "priceCents": 2499,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/ai-assisted-soc-workflow-toolkit",
+  "cover": "https://public-files.gumroad.com/lwr0bfkzzrhq0kzfw2b0v4rwuto7",
+  "niche": "Cybersecurity",
+  "domain": "SOC Analyst",
+  "featured": false,
+  "summary": "AI-Assisted SOC Workflow Toolkit — by Whatever Digi Studio Co AI can speed up SOC work — if you use it safely, with human judgement firmly in charge. This toolkit gives you the rules before the prompts (redaction, verification, policy first), then copy-ready prompt templates for ",
+  "tags": [
+   "cybersecurity",
+   "ai-toolkit",
+   "incident-response",
+   "prompt-templates",
+   "blue-team",
+   "soc-analyst"
+  ],
+  "sortOrder": 11
+ },
+ {
+  "slug": "phishing-investigation-playbook",
+  "name": "Phishing Investigation Playbook — Email Header Analysis & SOC Triage Guide",
+  "priceCents": 1499,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/phishing-investigation-playbook",
+  "cover": "https://public-files.gumroad.com/a4yuh22h0b0x8jqvk7nry5rwc5ro",
+  "niche": "Cybersecurity",
+  "domain": "Incident Response & Phishing",
+  "featured": false,
+  "summary": "Phishing Investigation Playbook — by Whatever Digi Studio Co A reported phishing email lands in the queue. What do you check first — and what must you never click? This playbook walks you from reported email to closed ticket: a 10-minute triage built on five questions, header ana",
+  "tags": [
+   "cybersecurity",
+   "phishing",
+   "incident-response",
+   "blue-team",
+   "email-security",
+   "soc-analyst"
+  ],
+  "sortOrder": 12
+ },
+ {
+  "slug": "complete-soc-analyst-library",
+  "name": "Complete SOC Analyst Library — All 13 Products",
+  "priceCents": 8999,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/complete-soc-analyst-library",
+  "cover": "https://public-files.gumroad.com/eorj6328znbmndh6hyn1j1jtdkk4",
+  "niche": "Cybersecurity",
+  "domain": "SOC Analyst",
+  "featured": true,
+  "summary": "Complete SOC Analyst Library — by Whatever Digi Studio Co Every Whatever Digi Studio Co SOC product in one library — 13 complete products worth $285.87 bought separately, yours for $89.99. You save $195.88 (68%). WHAT'S INSIDE (13 products) - SOC Analyst Investigation System — $3",
+  "tags": [
+   "career",
+   "bundle",
+   "masterclass",
+   "cybersecurity",
+   "home-lab",
+   "soc-analyst"
+  ],
+  "sortOrder": 13
+ },
+ {
+  "slug": "ultimate-everything-bundle",
+  "name": "SOC Core Collection — 10 Products incl. Masterclass",
+  "priceCents": 7999,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/ultimate-everything-bundle",
+  "cover": "https://public-files.gumroad.com/d7zkmcl67aydtcn6c9pu5hlz2oyr",
+  "niche": "Cybersecurity",
+  "domain": "SOC Analyst",
+  "featured": true,
+  "summary": "The 10 core SOC products, including the Masterclass. The SOC Core Collection contains 10 core products from the Whatever Digi Studio Co collection — including the flagship SOC Analyst Masterclass — for less than buying them separately ($230.90 value — you save $150.91). For all 1",
+  "tags": [
+   "career",
+   "bundle",
+   "masterclass",
+   "cybersecurity",
+   "complete-library",
+   "soc-analyst"
+  ],
+  "sortOrder": 14
+ },
+ {
+  "slug": "home-lab-duo",
+  "name": "Home Lab Duo — Local SOC Lab + AWS Cloud Security Lab",
+  "priceCents": 3499,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/home-lab-duo",
+  "cover": "https://public-files.gumroad.com/gy51h9xc6ku6bey3k7jopy22mwj0",
+  "niche": "Cybersecurity",
+  "domain": "Home Labs & Cloud Security",
+  "featured": false,
+  "summary": "Local lab + cloud lab. The hands-on proof employers ask for. The Home Lab Duo pairs both Whatever Digi Studio Co lab guides for less than buying them separately ($47.98 value — you save $12.99). What's inside Home Lab Starter Guide ($27.99 value) — build a working SOC home lab wi",
+  "tags": [
+   "bundle",
+   "aws",
+   "cloud-security",
+   "wazuh",
+   "home-lab",
+   "soc-analyst"
+  ],
+  "sortOrder": 15
+ },
+ {
+  "slug": "career-path-bundle",
+  "name": "Career Path Bundle — Get Hired, Thrive, Get Certified, Get Seen",
+  "priceCents": 5499,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/career-path-bundle",
+  "cover": "https://public-files.gumroad.com/d912vlv5gen3n83k14ws5y05su76",
+  "niche": "Cybersecurity",
+  "domain": "SOC Career & Interview",
+  "featured": false,
+  "summary": "Get hired. Thrive in the role. Get certified. Get seen. The Career Path Bundle brings four complete Whatever Digi Studio Co products together for less than buying them separately ($72.96 value — you save $17.97). What's inside SOC Analyst Resume + Interview Toolkit ($27.99 value)",
+  "tags": [
+   "resume",
+   "interview",
+   "career",
+   "bundle",
+   "certification",
+   "soc-analyst"
+  ],
+  "sortOrder": 16
+ },
+ {
+  "slug": "soc-analyst-masterclass",
+  "name": "The SOC Analyst Masterclass — 7 Advanced Modules: Threat Hunting, Detection Engineering, Forensics & More",
+  "priceCents": 4499,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/soc-analyst-masterclass",
+  "cover": "https://public-files.gumroad.com/1o3stcr41qo2u82cowvtub5tfu5s",
+  "niche": "Cybersecurity",
+  "domain": "SOC Analyst",
+  "featured": true,
+  "summary": "Everything else in this collection gets you hired and gets you through your first year. This is what comes after. The SOC Analyst Masterclass is the flagship capstone: seven advanced modules covering ground no other product in the collection touches — threat hunting, detection en",
+  "tags": [
+   "masterclass",
+   "forensics",
+   "cybersecurity",
+   "detection",
+   "threat-hunting",
+   "soc-analyst"
+  ],
+  "sortOrder": 17
+ },
+ {
+  "slug": "first-90-days-soc-analyst",
+  "name": "First 90 Days as a SOC Analyst — Onboarding Guide, Worksheets & Tracker",
+  "priceCents": 1699,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/first-90-days-soc-analyst",
+  "cover": "https://public-files.gumroad.com/eximhkx0em0grg60thmy2g1lamss",
+  "niche": "Cybersecurity",
+  "domain": "SOC Career & Interview",
+  "featured": false,
+  "summary": "Landing the SOC analyst job was the hard part everyone talks about. Your first 90 days determine whether it becomes a role you grow in. A phase-by-phase onboarding system for new SOC analysts: what to learn first, how to build real competence with supervision, and how to walk int",
+  "tags": [
+   "career",
+   "onboarding",
+   "cybersecurity",
+   "new-job",
+   "first-90-days",
+   "soc-analyst"
+  ],
+  "sortOrder": 18
+ },
+ {
+  "slug": "soc-analyst-certification-study-planner",
+  "name": "SOC Analyst Certification Study Planner — Security+ (SY0-701) & CySA+ (CS0-004) Weighted Study System",
+  "priceCents": 1499,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/soc-analyst-certification-study-planner",
+  "cover": "https://public-files.gumroad.com/vc4o7sky2cbxr8d07rernetrqwgt",
+  "niche": "Cybersecurity",
+  "domain": "Certifications & Exam Prep",
+  "featured": false,
+  "summary": "Most study plans treat every exam domain equally. The exam doesn't. This planner allocates your study hours by each domain's actual weight — Security Operations gets more time than General Security Concepts, because it's worth more than double on the exam. Built for Security+ (SY",
+  "tags": [
+   "certification",
+   "cybersecurity",
+   "cysa",
+   "study-planner",
+   "security-plus",
+   "soc-analyst"
+  ],
+  "sortOrder": 19
+ },
+ {
+  "slug": "cloud-security-home-lab-guide",
+  "name": "Cloud Security Home Lab Guide — Build an AWS Security Lab on the Free Tier",
+  "priceCents": 1999,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/cloud-security-home-lab-guide",
+  "cover": "https://public-files.gumroad.com/w8we53hre2cbqd4lbdgicrc4qgx9",
+  "niche": "Cybersecurity",
+  "domain": "Home Labs & Cloud Security",
+  "featured": false,
+  "summary": "You don't need to pay a dollar to learn real cloud security. This guide walks you through building a genuine AWS security lab — network foundation, centralized logging, identity and access management, and cloud-native detection — using only AWS's free tier. The 5 build chapters (",
+  "tags": [
+   "aws",
+   "cybersecurity",
+   "iam",
+   "cloud-security",
+   "home-lab",
+   "soc-analyst"
+  ],
+  "sortOrder": 20
+ },
+ {
+  "slug": "30-day-cybersecurity-content-calendar",
+  "name": "30-Day Cybersecurity Content Calendar — 30 LinkedIn Post Prompts + Notion Database",
+  "priceCents": 1299,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/30-day-cybersecurity-content-calendar",
+  "cover": "https://public-files.gumroad.com/j5ukyfqhpwlq1jcw17hkv1nvj6g8",
+  "niche": "Marketing & Business",
+  "domain": "Social Media & Content",
+  "featured": false,
+  "summary": "Stop staring at a blank page every time you want to post. 30 specific, non-generic LinkedIn post prompts for IT and cybersecurity professionals, organised into a repeatable 5-pillar rotation — plus a Notion database ready to import in two minutes. The 5 content pillars (6 prompts",
+  "tags": [
+   "linkedin",
+   "cybersecurity",
+   "notion",
+   "personal-branding",
+   "content-calendar",
+   "soc-analyst"
+  ],
+  "sortOrder": 21
+ },
+ {
+  "slug": "security-report-templates-pack",
+  "name": "Security Report Templates Pack — Vulnerability Assessment, Incident Response & Pentest Reports",
+  "priceCents": 1999,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/security-report-templates-pack",
+  "cover": "https://public-files.gumroad.com/8nh7a7q7vufr01bsdyfiz9p2kapz",
+  "niche": "Cybersecurity",
+  "domain": "Security Reporting & Consulting",
+  "featured": false,
+  "summary": "Stop rebuilding your report format from scratch every engagement. Polished, client-ready report templates for working IT and security professionals. Each template opens with a premium navy/gold cover page — fully customizable with your own company branding — followed by a clean, ",
+  "tags": [
+   "pentest",
+   "cybersecurity",
+   "msp",
+   "incident-response",
+   "report-templates",
+   "vuln-assessment"
+  ],
+  "sortOrder": 22
+ },
+ {
+  "slug": "cybersecurity-cheat-sheet-bundle",
+  "name": "Cybersecurity Cheat Sheet Bundle — 8 SOC Analyst Quick Reference Cards",
+  "priceCents": 999,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/cybersecurity-cheat-sheet-bundle",
+  "cover": "https://public-files.gumroad.com/25p9d48jbz2u4vlbgobiluq4906y",
+  "niche": "Cybersecurity",
+  "domain": "SOC Analyst",
+  "featured": false,
+  "summary": "The fundamentals every SOC analyst needs — at your fingertips, in seconds. 8 fast-reference cards covering the core concepts of security operations. Each card is a single page, built to print cleanly or keep open on a second screen while you study, prepare for interviews, or work",
+  "tags": [
+   "cybersecurity",
+   "owasp",
+   "cheat-sheet",
+   "incident-response",
+   "blue-team",
+   "soc-analyst"
+  ],
+  "sortOrder": 23
+ },
+ {
+  "slug": "complete-soc-analyst-bundle",
+  "name": "SOC Analyst Starter Path — 3-Product Bundle: Build the Lab → Master Investigations → Get Hired",
+  "priceCents": 6900,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/complete-soc-analyst-bundle",
+  "cover": "https://public-files.gumroad.com/2rk9i6rn9ggcypgcqscho9juwn26",
+  "niche": "Cybersecurity",
+  "domain": "SOC Analyst",
+  "featured": true,
+  "summary": "Build the lab. Master investigations. Get hired. The complete path into a SOC analyst role — all three Whatever Digi Studio Co products in one bundle, for less than buying them separately ($90.97 value — you save $21.97). Step 1 — Home Lab Starter Guide ($27.99 value) Build a rea",
+  "tags": [
+   "career",
+   "bundle",
+   "cybersecurity",
+   "soc-analyst"
+  ],
+  "sortOrder": 24
+ },
+ {
+  "slug": "home-lab-starter-guide",
+  "name": "Home Lab Starter Guide — Build Your First SOC Lab",
+  "priceCents": 2799,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/home-lab-starter-guide",
+  "cover": "https://public-files.gumroad.com/rjc3kimipgddbqr9o20jydcqnicd",
+  "niche": "Cybersecurity",
+  "domain": "Home Labs & Cloud Security",
+  "featured": false,
+  "summary": "You don't need expensive gear to start learning cybersecurity hands-on. Build a real, working security lab on hardware you probably already own, using only free, open-source tools — then put it to work across three full practice scenarios. What's inside Home Lab Starter Guide (50",
+  "tags": [
+   "beginners",
+   "cybersecurity",
+   "home-lab",
+   "soc-analyst"
+  ],
+  "sortOrder": 25
+ },
+ {
+  "slug": "soc-analyst-resume-interview-toolkit",
+  "name": "SOC Analyst Resume + Interview Toolkit",
+  "priceCents": 2799,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/soc-analyst-resume-interview-toolkit",
+  "cover": "https://public-files.gumroad.com/0sg3jmxkobq6frvgrwgnoh97j7ja",
+  "niche": "Cybersecurity",
+  "domain": "SOC Career & Interview",
+  "featured": false,
+  "summary": "Get past the resume screen and into the interview room. Two ATS-friendly resume templates paired with a complete interview prep guide built around 50 SOC analyst interview questions — everything you need to land the interview, then walk in prepared. What's inside 2 Resume Templat",
+  "tags": [
+   "resume",
+   "cybersecurity",
+   "interview-prep",
+   "soc-analyst"
+  ],
+  "sortOrder": 26
+ },
+ {
+  "slug": "soc-analyst-investigation-system",
+  "name": "SOC Analyst Investigation System",
+  "priceCents": 3499,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/soc-analyst-investigation-system",
+  "cover": "https://public-files.gumroad.com/vbcxzkuuwf0pgpx007kljf3llcpx",
+  "niche": "Cybersecurity",
+  "domain": "SOC Analyst",
+  "featured": false,
+  "summary": "Break into cybersecurity with proof, not just another certificate. A complete five-part training system for IT professionals moving into SOC and security operations roles. Learn the reasoning analysts actually use, then prove it across six full practice investigations. What's ins",
+  "tags": [
+   "workbook",
+   "cybersecurity",
+   "excel-tracker",
+   "soc-analyst"
+  ],
+  "sortOrder": 27
+ }
+]

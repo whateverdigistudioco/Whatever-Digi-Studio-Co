@@ -1,0 +1,714 @@
+<!DOCTYPE html><html lang="en" data-theme="noir-gold" data-style="glass"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Whatever Digi Studio Co — Digital Products Store</title><meta name="description" content="Premium digital guides, playbooks, templates and libraries across cybersecurity, marketing, productivity and lifestyle. Instant download by Whatever Digi Studio Co."><meta name="copyright" content="© 2026 Whatever Digi Studio Co. All rights reserved."><meta property="og:title" content="Whatever Digi Studio Co — Digital Products"><meta property="og:description" content="Every niche. One premium studio."><meta property="og:image" content="assets/banner.jpg"><link rel="icon" href="assets/logo.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><style>
+:root{--bg:#070709;--bg2:#0e0e13;--card:#121218;--ink:#f6f1e7;--mut:#b8b0a0;--acc:#d8b46a;--acc2:#f0d79a;--blue:#5ea8ff;--line:rgba(216,180,106,.28)}
+html[data-theme=sapphire]{--bg:#050914;--bg2:#081126;--card:#0b1730;--acc:#5ea8ff;--acc2:#a9ccff;--line:rgba(94,168,255,.35)}
+html[data-theme=emerald]{--bg:#04100b;--bg2:#071a12;--card:#0a2118;--acc:#34d399;--acc2:#a7f3d0;--line:rgba(52,211,153,.35)}
+html[data-theme=violet]{--bg:#0d0618;--bg2:#160a2a;--card:#1c0f36;--acc:#a78bfa;--acc2:#ddd6fe;--line:rgba(167,139,250,.4)}
+html[data-theme=crimson]{--bg:#120507;--bg2:#1d080c;--card:#270b11;--acc:#fb7185;--acc2:#fecdd3;--line:rgba(251,113,133,.4)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(1000px 500px at 80% -10%,color-mix(in srgb,var(--acc) 22%,transparent),transparent),var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif}
+a{color:inherit}.wrap{max-width:1280px;margin:auto;padding:0 20px}
+#progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--acc),var(--blue));width:0;z-index:99}
+.announce{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#111;text-align:center;padding:8px;font-weight:700;font-size:13px}
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;padding:10px 0}.logo{width:46px;height:46px;object-fit:contain;border-radius:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px 16px;border-radius:999px;font-weight:700;cursor:pointer;transition:.25s;text-decoration:none}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.45),0 0 0 1px var(--acc)} .btn:active{transform:scale(.97)}
+.btn.primary{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#141005;border:0;position:relative;overflow:hidden}
+.btn.primary:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55),transparent 70%);transform:translateX(-120%);transition:.6s}.btn.primary:hover:after{transform:translateX(120%)}
+select,input,textarea{background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.hero{padding:56px 0 30px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(42px,7vw,84px);line-height:.98;margin:14px 0;background:linear-gradient(120deg,var(--ink),var(--acc2),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:var(--acc);font-weight:800;font-size:12px}
+.mut{color:var(--mut);line-height:1.65}
+.banner{width:100%;height:auto;object-fit:contain;border-radius:24px;border:1px solid var(--line);display:block}
+.stage{position:relative;perspective:1000px}.ring{position:absolute;inset:-18px;border:1px dashed var(--acc);border-radius:32px;animation:spin 26s linear infinite;opacity:.5;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.flag{transition:transform .35s;transform-style:preserve-3d}.flag img{width:100%;height:auto;max-height:520px;object-fit:contain;display:block;border-radius:24px}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:12px 0;white-space:nowrap}.marquee div{display:inline-block;animation:mq 28s linear infinite;font-weight:800;letter-spacing:.14em;color:var(--acc)}
+.marquee:hover div{animation-play-state:paused}@keyframes mq{to{transform:translateX(-50%)}}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.chip{padding:9px 15px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:700;transition:.25s}
+.chip:hover{transform:translateY(-2px)}.chip.on{background:var(--acc);color:#141005}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px;padding:26px 0 60px}
+.card{background:linear-gradient(180deg,color-mix(in srgb,var(--card) 88%,transparent),var(--bg2));border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:.35s;animation:rise .7s both}
+html[data-style=neon] .card{box-shadow:0 0 24px color-mix(in srgb,var(--acc) 35%,transparent)}
+html[data-style=minimal] .card{border-radius:8px;box-shadow:none}
+.card:hover{transform:translateY(-8px);box-shadow:0 24px 50px rgba(0,0,0,.55),0 0 0 1px var(--acc)}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.art{position:relative;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;background:#000}
+.art:before{content:"";position:absolute;inset:0;background:var(--echo) center/cover;filter:blur(28px) brightness(.55);transform:scale(1.2)}
+.art img{position:relative;max-width:94%;max-height:94%;width:auto;height:auto;object-fit:contain;transition:.45s;border-radius:10px}
+.card:hover .art img{transform:scale(1.04)}
+.body{padding:18px}.price{font-size:24px;font-weight:900;color:var(--acc2)}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:color-mix(in srgb,var(--acc) 20%,transparent);color:var(--acc2);font-size:11px;font-weight:800;letter-spacing:.06em}
+.reveal{opacity:0;transform:translateY(28px);transition:.8s}.reveal.in{opacity:1;transform:none}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(420px,92vw);background:var(--bg2);border-left:1px solid var(--line);z-index:80;transform:translateX(105%);transition:.4s;padding:22px;overflow:auto}
+.drawer.open{transform:none;box-shadow:-30px 0 60px rgba(0,0,0,.6)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.78);backdrop-filter:blur(8px);z-index:90;display:none;place-items:center;padding:18px}
+.modal.open{display:grid}.sheet{background:var(--bg2);border:1px solid var(--line);border-radius:28px;max-width:920px;width:100%;max-height:92dvh;overflow:auto;padding:26px;animation:pop .35s}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(16px)}to{opacity:1;transform:none}}
+.sheet img.cover{width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:18px;background:#000}
+.thumb{width:64px;height:64px;object-fit:contain;background:#000;border-radius:12px}
+#toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,80px);background:var(--acc);color:#141005;font-weight:800;padding:13px 20px;border-radius:999px;z-index:120;transition:.4s}
+#toast.show{transform:translate(-50%,0)}
+details{border:1px solid var(--line);border-radius:16px;padding:16px;margin:10px 0;background:var(--card)}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mut)}
+.orb{position:absolute;border-radius:50%;filter:blur(50px);opacity:.35;animation:float 9s ease-in-out infinite;pointer-events:none}
+@keyframes float{50%{transform:translateY(-30px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style></head><body><div id="progress"></div><div class="announce">Free guides across niches — SOC triage checklist, resume red-flags guide and more, instant download</div><nav><div class="wrap nav"><img class="logo" src="assets/logo.jpg" alt="Whatever Digi Studio Co logo"><div style="flex:1"><b>Whatever Digi Studio Co</b><br><small class="mut">Digital Products Store</small></div><select id="theme" aria-label="Theme"><option value="noir-gold">Noir Gold</option><option value="sapphire">Sapphire</option><option value="emerald">Emerald</option><option value="violet">Violet</option><option value="crimson">Crimson</option></select><select id="style" aria-label="Style"><option value="glass">Glass</option><option value="neon">Neon</option><option value="minimal">Minimal</option></select><button class="btn" id="wishBtn">♥ <span id="wishCount">0</span></button><button class="btn primary" id="cartBtn">Shortlist <span id="cartCount">0</span></button></div></nav><header class="wrap hero" style="position:relative"><div class="orb" style="width:260px;height:260px;background:var(--acc);top:0;right:10%"></div><div class="reveal in"><div class="eyebrow">Whatever Digi Studio Co · Dubai</div><h1>Every niche.<br>One premium studio.</h1><p class="mut">Premium digital guides, playbooks, templates and libraries across cybersecurity, marketing, productivity and lifestyle — each niche with its own domains, instant download and studio support.</p><p><a class="btn primary" href="#catalogue">Browse the catalogue ↓</a><a class="btn" href="https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/">All links</a></p><p class="mut"><b id="statCount">28</b> products · <b>4</b> niches · <b>12</b> domains · instant download via Gumroad</p><img class="banner" src="assets/banner.jpg" alt="Whatever Digi Studio Co banner"></div><div class="stage reveal in"><div class="ring"></div><div class="flag" id="flag"></div></div></header><div class="marquee"><div>CREATE SMARTER ◆ WORK BETTER ◆ GO DIGITAL ◆ CYBERSECURITY ◆ MARKETING ◆ PRODUCTIVITY ◆ LIFESTYLE ◆ CREATE SMARTER ◆ WORK BETTER ◆ GO DIGITAL ◆ CYBERSECURITY ◆ MARKETING ◆ PRODUCTIVITY ◆ LIFESTYLE ◆&nbsp;</div></div><main class="wrap" id="catalogue"><section class="reveal"><h2 style="font-size:40px">Shop by niche, then domain</h2><div class="chips" id="niches"></div><div class="chips" id="domains"></div><div style="display:flex;gap:12px;flex-wrap:wrap"><input id="q" placeholder="Search products, tags, domains…" style="flex:1;min-width:220px"><select id="sort"><option value="featured">Featured</option><option value="new">Newest</option><option value="low">Price ↑</option><option value="high">Price ↓</option><option value="az">A–Z</option></select></div><p class="mut" id="resultLine"></p><div class="grid" id="grid"></div></section><section class="reveal"><h2 style="font-size:36px">Why Whatever Digi Studio Co</h2><div class="grid" style="padding-top:6px"><div class="card"><div class="body"><h3>Instant download</h3><p class="mut">Secure checkout and delivery on Gumroad, anywhere in the world.</p></div></div><div class="card"><div class="body"><h3>Built to use, not admire</h3><p class="mut">Playbooks, worksheets, trackers and templates you apply the same day.</p></div></div><div class="card"><div class="body"><h3>Fix-it-or-refund promise</h3><p class="mut">If a download is not what the listing shows, message us within 7 days and we fix it or refund you.</p></div></div></div></section><section class="reveal"><h2 style="font-size:36px">FAQ</h2><details><summary><b>How do I receive my product?</b></summary><p class="mut">Instantly after Gumroad checkout, by email and in your Gumroad library.</p></details><details><summary><b>Are new products added automatically?</b></summary><p class="mut">Yes — this store syncs with our Gumroad catalogue, so new launches appear here automatically.</p></details><details><summary><b>Who made these products?</b></summary><p class="mut">Created by Whatever Digi Studio Co with the help of AI tools, with original structure, design and editorial input.</p></details></section><section class="reveal" style="padding:30px 0 60px"><h2 style="font-size:36px">Talk to the studio</h2><form id="contact" style="display:grid;gap:12px;max-width:640px"><input required name="name" placeholder="Your name"><input required type="email" name="email" placeholder="Your email"><textarea required name="msg" rows="4" placeholder="Your message"></textarea><button class="btn primary">Send message</button></form><p class="mut">Product news: <a href="https://whateverdigistudioco.gumroad.com">follow the studio on Gumroad</a> · <a href="mailto:whateverdigistudio@gmail.com">whateverdigistudio@gmail.com</a></p></section></main><footer><div class="wrap"><img class="logo" src="assets/logo.jpg" alt=""><p><b style="color:var(--ink)">Whatever Digi Studio Co</b> — Create smarter. Work better. Go digital.</p><p><a href="https://whateverdigistudioco.gumroad.com">Gumroad</a> · <a href="https://www.etsy.com/shop/WhateverDigiStudioCo">Etsy</a> · <a href="https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/">All links</a> · <a href="https://github.com/whateverdigistudioco">GitHub</a> · <a href="https://github.com/SSatti38">GitHub — Owner</a></p><p>© 2026 Whatever Digi Studio Co. All rights reserved. No part of this website, its design, text or imagery may be copied, reproduced or redistributed without written permission.</p></div></footer><aside class="drawer" id="drawer"><button class="btn" id="closeDrawer">✕ Close</button><h2>Your shortlist</h2><div id="cartItems"></div><h3 id="cartTotal"></h3><p class="mut">Checkout securely on Gumroad for each product.</p></aside><div class="modal" id="modal"><div class="sheet" id="sheet"></div></div><div id="toast"></div><button class="btn primary" id="top" style="position:fixed;right:18px;bottom:18px;z-index:60">↑ Top</button><script>
+const FALLBACK=[
+{
+"slug": "zhvid",
+"name": "SOC Resume Red Flags Checklist — Free",
+"priceCents": 0,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/zhvid",
+"cover": "https://public-files.gumroad.com/oqwfzptbg45spwwpintkqeepg0mw",
+"niche": "Cybersecurity",
+"domain": "SOC Career & Interview",
+"featured": false,
+"summary": "Fix the silent reasons good candidates get screened out — in one focused pass. A substantial, practical free guide from Whatever Digi Studio Co. What's inside: 13 focused sections with checklists, templates and decision frameworks, plus a final scorecard/checklist page. 15-page P",
+"tags": [
+"digital download",
+"free guide",
+"security operations",
+"blue team",
+"soc analyst",
+"cybersecurity career",
+"career checklist"
+],
+"sortOrder": 0
+},
+{
+"slug": "venmcd",
+"name": "Query Building Across SIEMs — Splunk SPL, KQL & ES|QL Investigation Queries",
+"priceCents": 1299,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/venmcd",
+"cover": "https://public-files.gumroad.com/5odm65e110wx31fkt7esbwzfvi7n",
+"niche": "Cybersecurity",
+"domain": "Detection & SIEM",
+"featured": false,
+"summary": "Query Building Across SIEMs — by Whatever Digi Studio Co. Most analysts don't struggle with investigations — they struggle translating the same question into three query languages under time pressure. WHAT'S INSIDE: One investigation pattern in Splunk SPL, Microsoft KQL and Elast",
+"tags": [
+"cybersecurity",
+"detection",
+"log analysis",
+"threat hunting",
+"blue team guide",
+"elastic esql",
+"kql cheat sheet",
+"siem queries",
+"soc analyst guide",
+"splunk spl queries"
+],
+"sortOrder": 1
+},
+{
+"slug": "ljarbt",
+"name": "SOC Interview Complete Prep — Rounds, Drills, Scenarios, STAR Stories & Salary Scripts",
+"priceCents": 2499,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/ljarbt",
+"cover": "https://public-files.gumroad.com/7hmts18n86aed9ir6zrvl6wuw0y1",
+"niche": "Cybersecurity",
+"domain": "SOC Career & Interview",
+"featured": false,
+"summary": "SOC Interview Complete Prep — by Whatever Digi Studio Co. Walk every interview round — recruiter, technical, scenario, manager — with frameworks, drills and stories ready. WHAT'S INSIDE: The Interview Map: what each round decides; core technical fluency drills + scenario playbook",
+"tags": [
+"mock interview",
+"salary negotiation",
+"technical interview",
+"interview guide",
+"blue team",
+"soc analyst",
+"security analyst",
+"star stories",
+"scenario interview",
+"soc interview prep"
+],
+"sortOrder": 2
+},
+{
+"slug": "xhhfdu",
+"name": "SOC Analyst Interview 200 Q&A — Questions, Answer Frameworks, Traps & STAR Worksheets",
+"priceCents": 1999,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/xhhfdu",
+"cover": "https://public-files.gumroad.com/kvi9ot5oev0eslfivpzbmrjjpxww",
+"niche": "Cybersecurity",
+"domain": "SOC Career & Interview",
+"featured": false,
+"summary": "SOC Interview 200 Q&amp;A — by Whatever Digi Studio Co. 200 SOC interview questions with speakable answer frameworks — organised by round so you practise the way panels actually ask. WHAT'S INSIDE: 8 categories: foundations, SOC operations &amp; SIEM, incident response, phishing/",
+"tags": [
+"incident response",
+"technical interview",
+"blue team",
+"star interview",
+"cyber interview",
+"security analyst",
+"interview practice",
+"soc interview",
+"siem interview",
+"soc analyst job"
+],
+"sortOrder": 3
+},
+{
+"slug": "nwvesj",
+"name": "AI Marketing Prompt Command Center — 156 ChatGPT Prompts, Business Brain & Workflows",
+"priceCents": 3999,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/nwvesj",
+"cover": "https://public-files.gumroad.com/iqhiw9n06fxdwpu1diya0eoga3pu",
+"niche": "Marketing & Business",
+"domain": "AI Marketing",
+"featured": true,
+"summary": "Stop staring at a blank AI chat. The AI Marketing Prompt Command Center is a structured prompt system for every marketing task — brand, content, copy, sales and support — chained into real workflows instead of a random prompt dump. WHAT YOU GET: AI Marketing Command Center PDF (7",
+"tags": [
+"notion-template",
+"prompt-engineering",
+"ai-prompts",
+"prompt-library",
+"chatgpt-prompts",
+"ai-marketing",
+"marketing-prompts",
+"business-prompts",
+"content-prompts",
+"copywriting-ai"
+],
+"sortOrder": 4
+},
+{
+"slug": "qvzbfp",
+"name": "30-Day Social Content Engine — Content Calendar, Captions, Hooks & Canva Templates",
+"priceCents": 2999,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/qvzbfp",
+"cover": "https://public-files.gumroad.com/v24yoblrvs7sy4pmbtlb6byhyriq",
+"niche": "Marketing & Business",
+"domain": "Social Media & Content",
+"featured": false,
+"summary": "A plug-and-play system to plan, create and publish a month of social content without starting from a blank page. Built around small e-commerce brands so every example is specific and usable, with AI prompts to adapt it to your exact business. WHAT YOU GET: 30-Day Social Content E",
+"tags": [
+"canva-templates",
+"content-planner",
+"content-calendar",
+"instagram-planner",
+"social-media-kit",
+"caption-templates",
+"social-media-plan",
+"marketing-planner",
+"hook-templates",
+"30-day-content"
+],
+"sortOrder": 5
+},
+{
+"slug": "inyzgm",
+"name": "UGC Creative Vault — 100 Hooks, 30 Scripts & 10 Frameworks for Short-Form Video",
+"priceCents": 2499,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/inyzgm",
+"cover": "https://public-files.gumroad.com/hourar90ptpkwdi8a4jhsyq32nr7",
+"niche": "Marketing & Business",
+"domain": "UGC & Short-Form Video",
+"featured": false,
+"summary": "Stop starting from a blank page. The UGC Creative Vault is a practical short-form creative system for modern brands and creators: 100 hooks, 30 plug-and-play scripts, 10 creative frameworks, 20 CTAs, a visual hook library, a full B-roll shot list, a creative testing matrix, and A",
+"tags": [
+"video-marketing",
+"content-creator",
+"creator-toolkit",
+"tiktok-hooks",
+"social-media-kit",
+"ugc-scripts",
+"reels-scripts",
+"ugc-hooks",
+"hook-templates",
+"cta-templates"
+],
+"sortOrder": 6
+},
+{
+"slug": "windowlight-to-harvest",
+"name": "Windowlight to Harvest — E-Book, Field Workbook & Herb Reference Kit",
+"priceCents": 1499,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/windowlight-to-harvest",
+"cover": "https://public-files.gumroad.com/tg1ixm31u7egu7dlqmfpyh0hpwvk",
+"niche": "Home, Garden & Lifestyle",
+"domain": "Gardening, Herbs & Reflective Living",
+"featured": false,
+"summary": "Windowlight to Harvest by Whatever Digi Studio Co — a premium digital e-book and field kit. What's inside (5 instant-download ZIPs): the e-book for US Letter, A4 and A5 in PDF, plus reflowable EPUB and accessible HTML; a field workbook in print and fillable versions (US Letter, A",
+"tags": [
+"ebook",
+"workbook",
+"gardening",
+"herbs",
+"digital-download"
+],
+"sortOrder": 7
+},
+{
+"slug": "printable-to-do-lists",
+"name": "Printable To-Do Lists — Clear-Day Daily Focus Planner (Printable + Fillable)",
+"priceCents": 999,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/printable-to-do-lists",
+"cover": "https://public-files.gumroad.com/hfezjdqb3tsg22snznjmapweinro",
+"niche": "Productivity & Planners",
+"domain": "Daily Planning & Focus",
+"featured": false,
+"summary": "Printable To-Do Lists — Clear-Day Focus &amp; Follow-Through by Whatever Digi Studio Co. What's inside (4 instant-download ZIPs): printable PDFs in colour and ink-conscious versions for US Letter and A4; fillable PDFs for US Letter and A4; an editable offline planner (HTML), acti",
+"tags": [
+"productivity",
+"printable",
+"planner",
+"to-do-list",
+"digital-download"
+],
+"sortOrder": 8
+},
+{
+"slug": "free-phishing-investigation-checklist",
+"name": "Free Phishing Investigation Checklist — 1-Page SOC Triage Card",
+"priceCents": 0,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/free-phishing-investigation-checklist",
+"cover": "https://public-files.gumroad.com/yk6oi4juqqou8csbhtxh68qmk70z",
+"niche": "Cybersecurity",
+"domain": "Incident Response & Phishing",
+"featured": true,
+"summary": "The exact order of operations for a phishing report in the queue — headers, sender, URLs, attachments, blast radius, verdict — on one page you can keep beside your console. Free from Whatever Digi Studio Co. If it helps, the full Phishing Investigation Playbook ($14.99) has the h",
+"tags": [
+"checklist",
+"cybersecurity",
+"phishing",
+"incident-response",
+"blue-team",
+"soc-analyst"
+],
+"sortOrder": 9
+},
+{
+"slug": "security-plus-cysa-rapid-review",
+"name": "Security+ SY0-701 & CySA+ CS0-004 Rapid Review — Final-Week Exam Revision Guide",
+"priceCents": 1499,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/security-plus-cysa-rapid-review",
+"cover": "https://public-files.gumroad.com/osihmtcs02jkafix8wwegbhs5z2q",
+"niche": "Cybersecurity",
+"domain": "Certifications & Exam Prep",
+"featured": false,
+"summary": "Security+ &amp; CySA+ Rapid Review — by Whatever Digi Studio Co Exam in days, not months? Revise what the exam actually rewards. This rapid review is exam-code exact for CompTIA Security+ SY0-701 and CySA+ CS0-004: study by domain weight, high-yield concepts (identity, network se",
+"tags": [
+"cybersecurity",
+"sy0-701",
+"exam-prep",
+"security-plus",
+"cs0-004",
+"cysa-plus"
+],
+"sortOrder": 10
+},
+{
+"slug": "ai-assisted-soc-workflow-toolkit",
+"name": "AI-Assisted SOC Workflow Toolkit — Prompt Templates for Triage, Tickets & Handovers",
+"priceCents": 2499,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/ai-assisted-soc-workflow-toolkit",
+"cover": "https://public-files.gumroad.com/lwr0bfkzzrhq0kzfw2b0v4rwuto7",
+"niche": "Cybersecurity",
+"domain": "SOC Analyst",
+"featured": false,
+"summary": "AI-Assisted SOC Workflow Toolkit — by Whatever Digi Studio Co AI can speed up SOC work — if you use it safely, with human judgement firmly in charge. This toolkit gives you the rules before the prompts (redaction, verification, policy first), then copy-ready prompt templates for ",
+"tags": [
+"cybersecurity",
+"ai-toolkit",
+"incident-response",
+"prompt-templates",
+"blue-team",
+"soc-analyst"
+],
+"sortOrder": 11
+},
+{
+"slug": "phishing-investigation-playbook",
+"name": "Phishing Investigation Playbook — Email Header Analysis & SOC Triage Guide",
+"priceCents": 1499,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/phishing-investigation-playbook",
+"cover": "https://public-files.gumroad.com/a4yuh22h0b0x8jqvk7nry5rwc5ro",
+"niche": "Cybersecurity",
+"domain": "Incident Response & Phishing",
+"featured": false,
+"summary": "Phishing Investigation Playbook — by Whatever Digi Studio Co A reported phishing email lands in the queue. What do you check first — and what must you never click? This playbook walks you from reported email to closed ticket: a 10-minute triage built on five questions, header ana",
+"tags": [
+"cybersecurity",
+"phishing",
+"incident-response",
+"blue-team",
+"email-security",
+"soc-analyst"
+],
+"sortOrder": 12
+},
+{
+"slug": "complete-soc-analyst-library",
+"name": "Complete SOC Analyst Library — All 13 Products",
+"priceCents": 8999,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/complete-soc-analyst-library",
+"cover": "https://public-files.gumroad.com/eorj6328znbmndh6hyn1j1jtdkk4",
+"niche": "Cybersecurity",
+"domain": "SOC Analyst",
+"featured": true,
+"summary": "Complete SOC Analyst Library — by Whatever Digi Studio Co Every Whatever Digi Studio Co SOC product in one library — 13 complete products worth $285.87 bought separately, yours for $89.99. You save $195.88 (68%). WHAT'S INSIDE (13 products) - SOC Analyst Investigation System — $3",
+"tags": [
+"career",
+"bundle",
+"masterclass",
+"cybersecurity",
+"home-lab",
+"soc-analyst"
+],
+"sortOrder": 13
+},
+{
+"slug": "ultimate-everything-bundle",
+"name": "SOC Core Collection — 10 Products incl. Masterclass",
+"priceCents": 7999,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/ultimate-everything-bundle",
+"cover": "https://public-files.gumroad.com/d7zkmcl67aydtcn6c9pu5hlz2oyr",
+"niche": "Cybersecurity",
+"domain": "SOC Analyst",
+"featured": true,
+"summary": "The 10 core SOC products, including the Masterclass. The SOC Core Collection contains 10 core products from the Whatever Digi Studio Co collection — including the flagship SOC Analyst Masterclass — for less than buying them separately ($230.90 value — you save $150.91). For all 1",
+"tags": [
+"career",
+"bundle",
+"masterclass",
+"cybersecurity",
+"complete-library",
+"soc-analyst"
+],
+"sortOrder": 14
+},
+{
+"slug": "home-lab-duo",
+"name": "Home Lab Duo — Local SOC Lab + AWS Cloud Security Lab",
+"priceCents": 3499,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/home-lab-duo",
+"cover": "https://public-files.gumroad.com/gy51h9xc6ku6bey3k7jopy22mwj0",
+"niche": "Cybersecurity",
+"domain": "Home Labs & Cloud Security",
+"featured": false,
+"summary": "Local lab + cloud lab. The hands-on proof employers ask for. The Home Lab Duo pairs both Whatever Digi Studio Co lab guides for less than buying them separately ($47.98 value — you save $12.99). What's inside Home Lab Starter Guide ($27.99 value) — build a working SOC home lab wi",
+"tags": [
+"bundle",
+"aws",
+"cloud-security",
+"wazuh",
+"home-lab",
+"soc-analyst"
+],
+"sortOrder": 15
+},
+{
+"slug": "career-path-bundle",
+"name": "Career Path Bundle — Get Hired, Thrive, Get Certified, Get Seen",
+"priceCents": 5499,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/career-path-bundle",
+"cover": "https://public-files.gumroad.com/d912vlv5gen3n83k14ws5y05su76",
+"niche": "Cybersecurity",
+"domain": "SOC Career & Interview",
+"featured": false,
+"summary": "Get hired. Thrive in the role. Get certified. Get seen. The Career Path Bundle brings four complete Whatever Digi Studio Co products together for less than buying them separately ($72.96 value — you save $17.97). What's inside SOC Analyst Resume + Interview Toolkit ($27.99 value)",
+"tags": [
+"resume",
+"interview",
+"career",
+"bundle",
+"certification",
+"soc-analyst"
+],
+"sortOrder": 16
+},
+{
+"slug": "soc-analyst-masterclass",
+"name": "The SOC Analyst Masterclass — 7 Advanced Modules: Threat Hunting, Detection Engineering, Forensics & More",
+"priceCents": 4499,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/soc-analyst-masterclass",
+"cover": "https://public-files.gumroad.com/1o3stcr41qo2u82cowvtub5tfu5s",
+"niche": "Cybersecurity",
+"domain": "SOC Analyst",
+"featured": true,
+"summary": "Everything else in this collection gets you hired and gets you through your first year. This is what comes after. The SOC Analyst Masterclass is the flagship capstone: seven advanced modules covering ground no other product in the collection touches — threat hunting, detection en",
+"tags": [
+"masterclass",
+"forensics",
+"cybersecurity",
+"detection",
+"threat-hunting",
+"soc-analyst"
+],
+"sortOrder": 17
+},
+{
+"slug": "first-90-days-soc-analyst",
+"name": "First 90 Days as a SOC Analyst — Onboarding Guide, Worksheets & Tracker",
+"priceCents": 1699,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/first-90-days-soc-analyst",
+"cover": "https://public-files.gumroad.com/eximhkx0em0grg60thmy2g1lamss",
+"niche": "Cybersecurity",
+"domain": "SOC Career & Interview",
+"featured": false,
+"summary": "Landing the SOC analyst job was the hard part everyone talks about. Your first 90 days determine whether it becomes a role you grow in. A phase-by-phase onboarding system for new SOC analysts: what to learn first, how to build real competence with supervision, and how to walk int",
+"tags": [
+"career",
+"onboarding",
+"cybersecurity",
+"new-job",
+"first-90-days",
+"soc-analyst"
+],
+"sortOrder": 18
+},
+{
+"slug": "soc-analyst-certification-study-planner",
+"name": "SOC Analyst Certification Study Planner — Security+ (SY0-701) & CySA+ (CS0-004) Weighted Study System",
+"priceCents": 1499,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/soc-analyst-certification-study-planner",
+"cover": "https://public-files.gumroad.com/vc4o7sky2cbxr8d07rernetrqwgt",
+"niche": "Cybersecurity",
+"domain": "Certifications & Exam Prep",
+"featured": false,
+"summary": "Most study plans treat every exam domain equally. The exam doesn't. This planner allocates your study hours by each domain's actual weight — Security Operations gets more time than General Security Concepts, because it's worth more than double on the exam. Built for Security+ (SY",
+"tags": [
+"certification",
+"cybersecurity",
+"cysa",
+"study-planner",
+"security-plus",
+"soc-analyst"
+],
+"sortOrder": 19
+},
+{
+"slug": "cloud-security-home-lab-guide",
+"name": "Cloud Security Home Lab Guide — Build an AWS Security Lab on the Free Tier",
+"priceCents": 1999,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/cloud-security-home-lab-guide",
+"cover": "https://public-files.gumroad.com/w8we53hre2cbqd4lbdgicrc4qgx9",
+"niche": "Cybersecurity",
+"domain": "Home Labs & Cloud Security",
+"featured": false,
+"summary": "You don't need to pay a dollar to learn real cloud security. This guide walks you through building a genuine AWS security lab — network foundation, centralized logging, identity and access management, and cloud-native detection — using only AWS's free tier. The 5 build chapters (",
+"tags": [
+"aws",
+"cybersecurity",
+"iam",
+"cloud-security",
+"home-lab",
+"soc-analyst"
+],
+"sortOrder": 20
+},
+{
+"slug": "30-day-cybersecurity-content-calendar",
+"name": "30-Day Cybersecurity Content Calendar — 30 LinkedIn Post Prompts + Notion Database",
+"priceCents": 1299,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/30-day-cybersecurity-content-calendar",
+"cover": "https://public-files.gumroad.com/j5ukyfqhpwlq1jcw17hkv1nvj6g8",
+"niche": "Marketing & Business",
+"domain": "Social Media & Content",
+"featured": false,
+"summary": "Stop staring at a blank page every time you want to post. 30 specific, non-generic LinkedIn post prompts for IT and cybersecurity professionals, organised into a repeatable 5-pillar rotation — plus a Notion database ready to import in two minutes. The 5 content pillars (6 prompts",
+"tags": [
+"linkedin",
+"cybersecurity",
+"notion",
+"personal-branding",
+"content-calendar",
+"soc-analyst"
+],
+"sortOrder": 21
+},
+{
+"slug": "security-report-templates-pack",
+"name": "Security Report Templates Pack — Vulnerability Assessment, Incident Response & Pentest Reports",
+"priceCents": 1999,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/security-report-templates-pack",
+"cover": "https://public-files.gumroad.com/8nh7a7q7vufr01bsdyfiz9p2kapz",
+"niche": "Cybersecurity",
+"domain": "Security Reporting & Consulting",
+"featured": false,
+"summary": "Stop rebuilding your report format from scratch every engagement. Polished, client-ready report templates for working IT and security professionals. Each template opens with a premium navy/gold cover page — fully customizable with your own company branding — followed by a clean, ",
+"tags": [
+"pentest",
+"cybersecurity",
+"msp",
+"incident-response",
+"report-templates",
+"vuln-assessment"
+],
+"sortOrder": 22
+},
+{
+"slug": "cybersecurity-cheat-sheet-bundle",
+"name": "Cybersecurity Cheat Sheet Bundle — 8 SOC Analyst Quick Reference Cards",
+"priceCents": 999,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/cybersecurity-cheat-sheet-bundle",
+"cover": "https://public-files.gumroad.com/25p9d48jbz2u4vlbgobiluq4906y",
+"niche": "Cybersecurity",
+"domain": "SOC Analyst",
+"featured": false,
+"summary": "The fundamentals every SOC analyst needs — at your fingertips, in seconds. 8 fast-reference cards covering the core concepts of security operations. Each card is a single page, built to print cleanly or keep open on a second screen while you study, prepare for interviews, or work",
+"tags": [
+"cybersecurity",
+"owasp",
+"cheat-sheet",
+"incident-response",
+"blue-team",
+"soc-analyst"
+],
+"sortOrder": 23
+},
+{
+"slug": "complete-soc-analyst-bundle",
+"name": "SOC Analyst Starter Path — 3-Product Bundle: Build the Lab → Master Investigations → Get Hired",
+"priceCents": 6900,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/complete-soc-analyst-bundle",
+"cover": "https://public-files.gumroad.com/2rk9i6rn9ggcypgcqscho9juwn26",
+"niche": "Cybersecurity",
+"domain": "SOC Analyst",
+"featured": true,
+"summary": "Build the lab. Master investigations. Get hired. The complete path into a SOC analyst role — all three Whatever Digi Studio Co products in one bundle, for less than buying them separately ($90.97 value — you save $21.97). Step 1 — Home Lab Starter Guide ($27.99 value) Build a rea",
+"tags": [
+"career",
+"bundle",
+"cybersecurity",
+"soc-analyst"
+],
+"sortOrder": 24
+},
+{
+"slug": "home-lab-starter-guide",
+"name": "Home Lab Starter Guide — Build Your First SOC Lab",
+"priceCents": 2799,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/home-lab-starter-guide",
+"cover": "https://public-files.gumroad.com/rjc3kimipgddbqr9o20jydcqnicd",
+"niche": "Cybersecurity",
+"domain": "Home Labs & Cloud Security",
+"featured": false,
+"summary": "You don't need expensive gear to start learning cybersecurity hands-on. Build a real, working security lab on hardware you probably already own, using only free, open-source tools — then put it to work across three full practice scenarios. What's inside Home Lab Starter Guide (50",
+"tags": [
+"beginners",
+"cybersecurity",
+"home-lab",
+"soc-analyst"
+],
+"sortOrder": 25
+},
+{
+"slug": "soc-analyst-resume-interview-toolkit",
+"name": "SOC Analyst Resume + Interview Toolkit",
+"priceCents": 2799,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/soc-analyst-resume-interview-toolkit",
+"cover": "https://public-files.gumroad.com/0sg3jmxkobq6frvgrwgnoh97j7ja",
+"niche": "Cybersecurity",
+"domain": "SOC Career & Interview",
+"featured": false,
+"summary": "Get past the resume screen and into the interview room. Two ATS-friendly resume templates paired with a complete interview prep guide built around 50 SOC analyst interview questions — everything you need to land the interview, then walk in prepared. What's inside 2 Resume Templat",
+"tags": [
+"resume",
+"cybersecurity",
+"interview-prep",
+"soc-analyst"
+],
+"sortOrder": 26
+},
+{
+"slug": "soc-analyst-investigation-system",
+"name": "SOC Analyst Investigation System",
+"priceCents": 3499,
+"buyUrl": "https://whateverdigistudioco.gumroad.com/l/soc-analyst-investigation-system",
+"cover": "https://public-files.gumroad.com/vbcxzkuuwf0pgpx007kljf3llcpx",
+"niche": "Cybersecurity",
+"domain": "SOC Analyst",
+"featured": false,
+"summary": "Break into cybersecurity with proof, not just another certificate. A complete five-part training system for IT professionals moving into SOC and security operations roles. Learn the reasoning analysts actually use, then prove it across six full practice investigations. What's ins",
+"tags": [
+"workbook",
+"cybersecurity",
+"excel-tracker",
+"soc-analyst"
+],
+"sortOrder": 27
+}
+];
+let products=[...FALLBACK],niche='All',domain='All';
+let wish=new Set(JSON.parse(localStorage.getItem('wds-wish')||'[]'));
+let cart=new Set(JSON.parse(localStorage.getItem('wds-cart')||'[]'));
+const $=s=>document.querySelector(s),money=c=>c===0?'Free':'$'+(c/100).toFixed(2);
+const esc=s=>String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2200)}
+function save(){localStorage.setItem('wds-wish',JSON.stringify([...wish]));localStorage.setItem('wds-cart',JSON.stringify([...cart]));$('#wishCount').textContent=wish.size;$('#cartCount').textContent=cart.size}
+function classify(p){const t=(p.name+' '+(p.tags||[]).join(' ')).toLowerCase();
+if(/soc|cyber|phish|siem|security|incident|home lab|cloud|certif|interview|resume/.test(t))return['Cybersecurity',/phish|incident/.test(t)?'Incident Response & Phishing':/siem|query|detection/.test(t)?'Detection & SIEM':/interview|resume|career|90 days/.test(t)?'SOC Career & Interview':/certif|security\+|cysa|exam/.test(t)?'Certifications & Exam Prep':/lab|cloud|aws/.test(t)?'Home Labs & Cloud Security':'SOC Analyst'];
+if(/ugc|social|content|marketing|prompt|ai /.test(t))return['Marketing & Business',/ugc|video/.test(t)?'UGC & Short-Form Video':/prompt|ai/.test(t)?'AI Marketing':'Social Media & Content'];
+if(/planner|to-do|productiv|calendar|tracker/.test(t))return['Productivity & Planners','Daily Planning & Focus'];
+if(/garden|herb|home|book|coloring/.test(t))return['Home, Garden & Lifestyle','Gardening, Herbs & Reflective Living'];
+return['Digital Products','General']}
+function merge(list){const by=new Map(products.map(p=>[p.slug,p]));
+for(const raw of list||[]){const slug=raw.slug||raw.permalink||(raw.buyUrl||raw.url||'').split('/').pop();if(!slug)continue;
+const cover=raw.cover||raw.preview_url||raw.thumbnail_url||(raw.covers&&raw.covers[0]&&raw.covers[0].url)||'';
+const base=by.get(slug)||{};const[n,d]=base.niche?[base.niche,base.domain]:classify(raw);
+by.set(slug,{...base,slug,name:raw.name||base.name,priceCents:raw.priceCents??raw.price_cents??raw.price??base.priceCents??0,
+buyUrl:raw.buyUrl||raw.url||raw.short_url||base.buyUrl||('https://whateverdigistudioco.gumroad.com/l/'+slug),
+cover:cover||base.cover||'',niche:raw.niche||n,domain:raw.domain||d,featured:raw.featured??base.featured??false,
+summary:raw.summary||base.summary||'',tags:raw.tags||base.tags||[],sortOrder:raw.sortOrder??base.sortOrder??999})}
+products=[...by.values()]}
+async function sync(){
+try{const r=await fetch('products.json',{cache:'no-store'});if(r.ok)merge(await r.json())}catch(e){}
+try{const r=await fetch('https://gumroad.com/whateverdigistudioco.json',{cache:'no-store'});
+if(r.ok){const j=await r.json();if(j.products&&j.products.length){merge(j.products);toast('Catalogue synced live from Gumroad')}}}catch(e){}
+render()}
+function chips(){const ns=['All',...new Set(products.map(p=>p.niche))];
+$('#niches').innerHTML=ns.map(n=>`<button class="chip ${n===niche?'on':''}" data-n="${esc(n)}">${esc(n)}</button>`).join('');
+const ds=['All',...new Set(products.filter(p=>niche==='All'||p.niche===niche).map(p=>p.domain))];
+if(!ds.includes(domain))domain='All';
+$('#domains').innerHTML=ds.map(d=>`<button class="chip ${d===domain?'on':''}" data-d="${esc(d)}">${esc(d)}</button>`).join('');
+document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{niche=b.dataset.n;domain='All';render()});
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{domain=b.dataset.d;render()})}
+function visible(){let list=products.filter(p=>(niche==='All'||p.niche===niche)&&(domain==='All'||p.domain===domain));
+const q=$('#q').value.toLowerCase().trim();
+if(q)list=list.filter(p=>(p.name+' '+p.summary+' '+p.niche+' '+p.domain+' '+(p.tags||[]).join(' ')).toLowerCase().includes(q));
+const s=$('#sort').value;
+list.sort((a,b)=>s==='low'?a.priceCents-b.priceCents:s==='high'?b.priceCents-a.priceCents:s==='az'?a.name.localeCompare(b.name):s==='new'?(b.sortOrder||0)-(a.sortOrder||0):(b.featured-a.featured)||((a.sortOrder||0)-(b.sortOrder||0)));
+return list}
+function card(p,i){return `<article class="card" style="animation-delay:${i*45}ms"><div class="art" style="--echo:url('${esc(p.cover)}')"><img loading="lazy" src="${esc(p.cover)}" alt="${esc(p.name)} cover"></div><div class="body"><span class="badge">${esc(p.niche)} › ${esc(p.domain)}</span><h3>${esc(p.name)}</h3><p class="mut">${esc(p.summary)}</p><p><span class="price">${money(p.priceCents)}</span><span class="mut">instant download</span></p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-view="${esc(p.slug)}">View</button><button class="btn" data-wish="${esc(p.slug)}">${wish.has(p.slug)?'♥ Saved':'♡ Save'}</button><button class="btn" data-cart="${esc(p.slug)}">${cart.has(p.slug)?'✓ Listed':'+ Shortlist'}</button><a class="btn primary" target="_blank" rel="noopener" href="${esc(p.buyUrl)}">Buy on Gumroad</a></div></div></article>`}
+function render(){chips();const list=visible();$('#statCount').textContent=products.length;
+$('#resultLine').textContent=list.length+' product'+(list.length===1?'':'s')+(niche!=='All'?' in '+niche:'')+(domain!=='All'?' › '+domain:'');
+$('#grid').innerHTML=list.map(card).join('')||'<p class="mut">No products match — try another search.</p>';
+const f=products.find(p=>p.slug==='complete-soc-analyst-library')||products[0];
+$('#flag').innerHTML=`<img src="${esc(f.cover)}" alt="${esc(f.name)} cover"><p style="text-align:center"><span class="badge">Flagship</span><b>${esc(f.name)}</b> · <span class="price">${money(f.priceCents)}</span></p><p style="text-align:center"><button class="btn primary" data-view="${esc(f.slug)}">View flagship</button></p>`;
+bind();save()}
+function bind(){document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>openProduct(b.dataset.view));
+document.querySelectorAll('[data-wish]').forEach(b=>b.onclick=()=>{wish.has(b.dataset.wish)?wish.delete(b.dataset.wish):wish.add(b.dataset.wish);toast('Wishlist updated');render()});
+document.querySelectorAll('[data-cart]').forEach(b=>b.onclick=()=>{cart.has(b.dataset.cart)?cart.delete(b.dataset.cart):cart.add(b.dataset.cart);toast('Shortlist updated');render();renderCart()})}
+function openProduct(slug){const p=products.find(x=>x.slug===slug);if(!p)return;
+const rel=products.filter(x=>x.domain===p.domain&&x.slug!==slug).slice(0,3);
+$('#sheet').innerHTML=`<button class="btn" onclick="document.querySelector('#modal').classList.remove('open')">✕ Close</button><p class="mut">${esc(p.niche)} › ${esc(p.domain)}</p><h2>${esc(p.name)}</h2><img class="cover" src="${esc(p.cover)}" alt="${esc(p.name)} cover"><p class="mut">${esc(p.summary)}</p><p><span class="price">${money(p.priceCents)}</span></p><p><a class="btn primary" target="_blank" rel="noopener" href="${esc(p.buyUrl)}">Buy on Gumroad — instant download</a><button class="btn" data-cart="${esc(p.slug)}">+ Shortlist</button></p>
+${rel.length?'<h3>More in '+esc(p.domain)+'</h3><div class="grid">'+rel.map(card).join('')+'</div>':''}`;
+$('#modal').classList.add('open');bind()}
+function renderCart(){const items=products.filter(p=>cart.has(p.slug));
+$('#cartItems').innerHTML=items.map(p=>`<div style="display:flex;gap:12px;align-items:center;margin:14px 0"><img class="thumb" src="${esc(p.cover)}" alt=""><div style="flex:1"><b>${esc(p.name)}</b><br><span class="price">${money(p.priceCents)}</span></div><a class="btn primary" target="_blank" rel="noopener" href="${esc(p.buyUrl)}">Buy</a></div>`).join('')||'<p class="mut">Your shortlist is empty.</p>';
+$('#cartTotal').textContent=items.length?'Total: '+money(items.reduce((a,p)=>a+p.priceCents,0)):''}
+$('#q').oninput=render;$('#sort').onchange=render;
+$('#theme').onchange=e=>{document.documentElement.dataset.theme=e.target.value;localStorage.setItem('wds-theme',e.target.value)};
+$('#style').onchange=e=>{document.documentElement.dataset.style=e.target.value;localStorage.setItem('wds-style',e.target.value)};
+const th=localStorage.getItem('wds-theme'),st=localStorage.getItem('wds-style');
+if(th){document.documentElement.dataset.theme=th;$('#theme').value=th} if(st){document.documentElement.dataset.style=st;$('#style').value=st}
+$('#cartBtn').onclick=()=>{renderCart();$('#drawer').classList.add('open')};
+$('#closeDrawer').onclick=()=>$('#drawer').classList.remove('open');
+$('#wishBtn').onclick=()=>toast(wish.size?wish.size+' saved product(s)':'Tap ♡ Save on any product');
+$('#modal').onclick=e=>{if(e.target.id==='modal')e.target.classList.remove('open')};
+$('#top').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+$('#contact').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+location.href='mailto:whateverdigistudio@gmail.com?subject='+encodeURIComponent('Store message from '+f.get('name'))+'&body='+encodeURIComponent(f.get('msg')+'\n\n'+f.get('email'))};
+addEventListener('scroll',()=>{const h=document.documentElement;$('#progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+const flag=$('#flag');flag.parentElement.addEventListener('mousemove',e=>{const r=flag.getBoundingClientRect();
+flag.style.transform=`rotateY(${(e.clientX-r.left)/r.width*10-5}deg) rotateX(${5-(e.clientY-r.top)/r.height*10}deg)`});
+flag.parentElement.addEventListener('mouseleave',()=>flag.style.transform='');
+render();sync();
+</script></body></html>
