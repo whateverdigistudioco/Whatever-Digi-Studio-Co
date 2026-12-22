@@ -1,0 +1,16 @@
+name: Sync verified reviews
+on:
+  schedule: [{cron: '23 3 * * *'}]
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 shop/scripts/sync_reviews.py
+      - run: |
+          git config user.name "Whatever Digi Studio Co"
+          git config user.email "whateverdigistudio@gmail.com"
+          git add reviews.json shop/reviews.json
+          git diff --cached --quiet || (git commit -m "Sync verified reviews" && git push)
