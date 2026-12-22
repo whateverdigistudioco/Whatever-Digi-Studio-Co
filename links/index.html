@@ -289,6 +289,48 @@
     html{scroll-behavior:auto}
   }
 </style>
+
+<style id="wds-responsive-2026-12-22">
+html,body{overflow-x:clip;max-width:100%}
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+img,video{max-width:100%}
+.wrap{width:100%;max-width:820px;margin-inline:auto;padding:clamp(18px,4vw,34px) clamp(16px,4vw,28px) calc(48px + env(safe-area-inset-bottom));box-sizing:border-box}
+.banner img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:#0b0b10}
+.medallion{width:clamp(96px,26vw,128px);height:clamp(96px,26vw,128px);margin-top:clamp(-64px,-16vw,-48px)}
+.medallion img{object-fit:contain;background:#0b0b10}
+.book-cover{object-fit:contain;background:#0b0b10}
+h1{font-size:clamp(1.85rem,6.4vw,3rem)}
+.tagline{font-size:clamp(1rem,2.6vw,1.12rem);overflow-wrap:anywhere}
+.motto{letter-spacing:clamp(.16em,1.2vw,.34em);overflow-wrap:anywhere}
+.sec-head h2{white-space:normal;text-align:center;overflow-wrap:anywhere}
+.card{min-height:80px;min-width:0}
+.card .name{font-size:clamp(1.05rem,3.4vw,1.22rem);overflow-wrap:anywhere}
+.shop-card .name{font-size:clamp(1.22rem,4.4vw,1.5rem)}
+.card .desc,.card .handle,.book-desc{overflow-wrap:anywhere}
+.btn{min-height:48px;padding:12px 20px}
+.chips li{min-height:36px;display:inline-flex;align-items:center}
+.qr-strip{flex-wrap:wrap}
+.qr-box{width:clamp(112px,34vw,140px);height:clamp(112px,34vw,140px)}
+footer p{overflow-wrap:anywhere}
+.refund-note{max-width:42rem;margin:18px auto 0;line-height:1.65}
+@media(max-width:480px){
+ .card{gap:12px;padding:16px}
+ .icon{width:48px;height:48px;border-radius:14px}
+ .shop-card{padding:20px 18px}
+ .shop-card .icon{width:56px;height:56px}
+ .arrow{width:36px;height:36px}
+ .book-card{gap:14px;padding:14px}
+ .book-cover{width:88px;height:88px}
+ .qr-strip{flex-direction:column;text-align:center;padding:24px 18px}
+ .qr-actions{justify-content:center}
+ section{margin-top:32px}
+}
+@media(min-width:640px){.shop-grid .featured{grid-column:1/-1}}
+@media(min-width:768px){.wrap{max-width:900px}}
+@media(min-width:1024px){.wrap{max-width:960px}.book-grid{grid-template-columns:repeat(2,1fr);max-width:760px}}
+@media(min-width:1440px){.wrap{max-width:1020px}body{font-size:17px}}
+@media(min-width:1920px){.wrap{max-width:1080px}}
+</style>
 </head>
 <body>
 <div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
@@ -321,9 +363,20 @@
   <!-- ================= SHOP ================= -->
   <section aria-labelledby="shop-h">
     <div class="sec-head reveal"><span class="gem" aria-hidden="true">◆</span><h2 id="shop-h">Shop the Studio</h2><span class="gem" aria-hidden="true">◆</span></div>
-    <div class="shop-grid"><a class="card shop-card featured reveal d1" href="https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop/"><span class="icon" aria-hidden="true"><span class="glyph">W</span></span><span class="body"><span class="name">Whatever Digi Studio Co — Brand Website<span class="badge">Brand Website</span></span><span class="desc" style="display:block">Shop 28 digital products on our brand website</span><span class="handle" style="display:block">whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop/</span></span></a>
+    <div class="shop-grid">
 
-      <a class="card shop-card featured reveal d1" href="https://whateverdigistudioco.gumroad.com" target="_blank" rel="noopener noreferrer">
+      <a class="card shop-card featured reveal d1" href="https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop/" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true"><span class="glyph">W</span></span>
+        <span class="body">
+          <span class="name">Whatever Digi Studio Co — Brand Website <span class="badge">Official Store</span></span>
+          <span class="desc" style="display:block">Shop the full catalogue on our own website — every niche, dedicated categories, secure Gumroad checkout without leaving the page.</span>
+          <span class="handle" style="display:block">whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop</span>
+        </span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+      </a>
+
+
+      <a class="card shop-card reveal d2" href="https://whateverdigistudioco.gumroad.com" target="_blank" rel="noopener noreferrer">
         <span class="icon" aria-hidden="true"><span class="glyph">G</span></span>
         <span class="body">
           <span class="name">Gumroad Store <span class="badge">Main Shop</span></span>
@@ -521,6 +574,7 @@
     <div class="rule" aria-hidden="true"></div>
     <p class="brand">Whatever Digi Studio Co</p>
     <p>Digital templates · Business tools · Planners &amp; organizers · Creative resources<br/>Instant download, wherever you shop.</p>
+    <p class="refund-note"><strong>Refund policy:</strong> All digital sales are final. No refunds for change of mind, accidental purchase after download, or not using the product. If files are missing, broken, or materially different from the listing preview, contact us within 7 days and we will fix it or refund you. Duplicate purchases will also be refunded.</p>
   </footer>
 
 </main>
