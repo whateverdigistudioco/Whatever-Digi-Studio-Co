@@ -302,6 +302,24 @@ for(var k in ok){document.documentElement.dataset[k]=(ok[k].indexOf(d[k])>-1)?d[
     *,*::before,*::after{animation:none!important;transition:none!important}
     html{scroll-behavior:auto}
   }
+
+/* v3 all-links update 2026-12-23 */
+.v3-wrap{max-width:1080px;margin:28px auto;padding:0 16px}
+.v3-free{background:#fff8ec;color:#172033;border-radius:24px;padding:22px;display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:22px;align-items:center;box-shadow:0 18px 50px rgba(0,0,0,.25);overflow:hidden}
+.v3-free img{width:100%;height:auto;object-fit:contain;border-radius:16px;background:#fff}
+.v3-kicker{font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#c2410c;font-size:12px}
+.v3-free h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,44px);line-height:1.05;margin:6px 0 10px}
+.v3-free p,.v3-free li{line-height:1.55}
+.v3-free ol{padding-left:20px;margin:10px 0}
+.v3-cta{display:inline-block;background:#172033;color:#fff!important;padding:13px 20px;border-radius:999px;font-weight:800;text-decoration:none;margin-top:8px}
+.v3-cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:14px;margin-top:16px}
+.v3-cat{background:rgba(255,255,255,.06);border:1px solid rgba(216,180,106,.35);border-radius:18px;padding:18px}
+.v3-cat h3{margin:0 0 8px}.v3-cat p{opacity:.85;line-height:1.5}
+.v3-products{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px;margin-top:16px}
+.v3-product{background:#fff8ec;color:#172033;border-radius:18px;overflow:hidden;text-decoration:none}
+.v3-product img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;display:block}
+.v3-product div{padding:14px}.v3-product b{display:block;line-height:1.35}.v3-price{font-weight:900;color:#92400e;margin-top:6px}
+@media(max-width:720px){.v3-free{grid-template-columns:1fr;padding:16px}}
 </style>
 
 <style id="wds-responsive-2026-12-22">
@@ -619,6 +637,26 @@ header.hero h1{margin:10px 0 3px!important;line-height:1.05!important}
 header.hero .tagline{margin-top:0!important;margin-bottom:0!important;line-height:1.35!important}
 header.hero .motto{margin-top:7px!important;line-height:1.25!important}
 @media(max-width:640px){header.hero h1{margin:8px 0 2px!important}header.hero .tagline{line-height:1.32!important}header.hero .motto{margin-top:6px!important}}
+</style><style>
+/*wds-responsive-final-2026-12-23*/
+*,*:before,*:after{box-sizing:border-box}html,body{max-width:100%;overflow-x:clip}body{margin:0}img,video,svg,canvas{max-width:100%;height:auto}img{object-fit:contain}
+.wrap,.container,main,section,header,footer{max-width:100%}.wrap{width:min(1240px,100% - clamp(24px,6vw,64px))!important;margin-inline:auto}
+h1{font-size:clamp(2.4rem,9vw,5.8rem)!important;line-height:.98!important;overflow-wrap:break-word}h2{font-size:clamp(1.7rem,5vw,3rem)!important;line-height:1.05!important}
+p,li,a,button,span{overflow-wrap:break-word}.btn,button,a.btn{min-height:44px;white-space:normal;text-align:center}
+.grid,.shelf,.tiles,.bento,.cards,.products,.catalogue,.faq-grid,.reviews-grid{grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))!important;min-width:0}
+.card,.tile,.faq-card,.review-card{min-width:0;max-width:100%}table{display:block;max-width:100%;overflow-x:auto}input,select,textarea{max-width:100%;min-width:0}
+/* headers entirety */
+nav,header{max-width:100vw}.nav{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:8px 12px!important;min-width:0}
+.brand-block,.brand,.logo{min-width:0!important;flex:1 1 220px!important}.brand-block b,.brand b,.logo span{white-space:nowrap!important;font-size:clamp(15px,4.2vw,21px)!important;line-height:1.05!important}
+.brand-block small,.brand small{display:block;white-space:nowrap;font-size:clamp(10px,2.8vw,13px)!important;letter-spacing:.08em}
+.nav-controls,.customizer,.design-studio,.ds-grid{display:flex!important;flex-wrap:wrap!important;gap:6px!important;align-items:center!important;max-width:100%!important;min-width:0!important}
+.dt-btn,.ds-reset{min-height:36px!important;padding:7px 11px!important;font-size:12.5px!important;white-space:nowrap}
+.quicknav{display:flex;overflow-x:auto;scrollbar-width:none;max-width:100vw}.quicknav a{flex:0 0 auto;white-space:nowrap}
+.announce{padding:9px clamp(12px,4vw,28px)!important;text-align:center;line-height:1.35;overflow-wrap:break-word}
+.hero{grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr))!important;min-width:0}.hero>*{min-width:0}
+@media(max-width:760px){.nav{padding-block:8px!important}.brand-block,.brand,.logo{flex-basis:calc(100% - 56px)!important}.nav-controls,.customizer{order:3;flex:1 1 100%!important;flex-wrap:nowrap!important;overflow-x:auto!important;padding-bottom:4px;scrollbar-width:none}.nav-controls::-webkit-scrollbar,.customizer::-webkit-scrollbar{display:none}.logo img,img.logo{width:40px!important;height:40px!important;flex:0 0 40px!important}section{padding-block:clamp(36px,9vw,64px)!important}body{padding-bottom:env(safe-area-inset-bottom)}}
+@media(max-width:380px){.brand-block b,.brand b{font-size:15px!important}.dt-btn{padding:6px 9px!important;font-size:12px!important}h1{font-size:2.35rem!important}}
+@media(min-width:1440px){.wrap{width:min(1360px,100% - 80px)!important}}
 </style></head>
 <body>
 <div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
@@ -701,6 +739,21 @@ header.hero .motto{margin-top:7px!important;line-height:1.25!important}
     </div>
   </section>
 
+
+<!-- AUTO-CATALOGUE:START (scripts/sync_all_links.py) -->
+<section class="v3-wrap" aria-labelledby="v3-free-h">
+ <div class="v3-free">
+  <img src="https://public-files.gumroad.com/nhus0km91z6e49uuhb60rdjjtdd3" alt="Free Phishing Investigation Checklist — 1-Page SOC Triage Card cover">
+  <div><div class="v3-kicker">Free on Gumroad · Start here</div><h2 id="v3-free-h">Free Phishing Investigation Checklist — 1-Page SOC Triage Card</h2>
+  <p>Use it in minutes when a suspicious email lands:</p><ol><li>Preserve the original email and headers.</li><li>Check sender, authentication, links and attachments safely.</li><li>Score impact and blast radius.</li><li>Record verdict, escalate and close the ticket clearly.</li></ol>
+  <a class="v3-cta" href="https://whateverdigistudioco.gumroad.com/l/free-phishing-investigation-checklist" target="_blank" rel="noopener">Get it FREE on Gumroad →</a>
+  <p>Also free: SOC Resume Red Flags Checklist. Paid products stay premium; free checklists help you start.</p></div>
+ </div>
+ <div class="sec-head reveal"><span class="gem">◆</span><h2>28 Products · Categories</h2><span class="gem">◆</span></div>
+ <div class="v3-cats"><article class="v3-cat"><h3>Cybersecurity</h3><p>22 products · dedicated category in the Brand Website shop.</p></article><article class="v3-cat"><h3>Marketing &amp; Business</h3><p>4 products · dedicated category in the Brand Website shop.</p></article><article class="v3-cat"><h3>Home, Garden &amp; Lifestyle</h3><p>1 product · dedicated category in the Brand Website shop.</p></article><article class="v3-cat"><h3>Productivity &amp; Planners</h3><p>1 product · dedicated category in the Brand Website shop.</p></article></div>
+ <div class="v3-products"><a class="v3-product" href="https://whateverdigistudioco.gumroad.com/l/complete-soc-analyst-library" target="_blank" rel="noopener"><img loading="lazy" src="https://public-files.gumroad.com/k25o3nlymr6zngkxxelj991sdogc" alt="Complete SOC Analyst Library — All 13 Products"><div><b>Complete SOC Analyst Library — All 13 Products</b><span>Cybersecurity · SOC Analyst</span><div class="v3-price">$89.99 · Instant download</div></div></a><a class="v3-product" href="https://whateverdigistudioco.gumroad.com/l/ultimate-everything-bundle" target="_blank" rel="noopener"><img loading="lazy" src="https://public-files.gumroad.com/mksu9z8ilpoha5u8nukjec2s87ga" alt="SOC Core Collection — 10 Products incl. Masterclass"><div><b>SOC Core Collection — 10 Products incl. Masterclass</b><span>Cybersecurity · SOC Analyst</span><div class="v3-price">$79.99 · Instant download</div></div></a><a class="v3-product" href="https://whateverdigistudioco.gumroad.com/l/xhhfdu" target="_blank" rel="noopener"><img loading="lazy" src="https://public-files.gumroad.com/eb5xta1eevfuuralvqb2fhzacw1g" alt="SOC Analyst Interview 200 Q&amp;A — Questions, Answer Frameworks, Traps &amp; STAR Worksheets"><div><b>SOC Analyst Interview 200 Q&amp;A — Questions, Answer Frameworks, Traps &amp; STAR Worksheets</b><span>Cybersecurity · SOC Career &amp; Interview</span><div class="v3-price">$19.99 · Instant download</div></div></a><a class="v3-product" href="https://whateverdigistudioco.gumroad.com/l/inyzgm" target="_blank" rel="noopener"><img loading="lazy" src="https://public-files.gumroad.com/8tnczqm8ox8ly0gpe0eqrbk2cjl2" alt="UGC Creative Vault — 100 Hooks, 30 Scripts &amp; 10 Frameworks for Short-Form Video"><div><b>UGC Creative Vault — 100 Hooks, 30 Scripts &amp; 10 Frameworks for Short-Form Video</b><span>Marketing &amp; Business · UGC &amp; Short-Form Video</span><div class="v3-price">$24.99 · Instant download</div></div></a><a class="v3-product" href="https://whateverdigistudioco.gumroad.com/l/printable-to-do-lists" target="_blank" rel="noopener"><img loading="lazy" src="https://public-files.gumroad.com/c62ajd15nid0rltspwrfsflsr89k" alt="Printable To-Do Lists — Clear-Day Daily Focus Planner (Printable + Fillable)"><div><b>Printable To-Do Lists — Clear-Day Daily Focus Planner (Printable + Fillable)</b><span>Productivity &amp; Planners · Daily Planning &amp; Focus</span><div class="v3-price">$9.99 · Instant download</div></div></a></div>
+</section>
+<!-- AUTO-CATALOGUE:END -->
   <!-- ================= COLORING BOOKS · AMAZON KDP ================= -->
   <section aria-labelledby="books-h">
     <div class="sec-head reveal"><span class="gem" aria-hidden="true">◆</span><h2 id="books-h">Coloring Books</h2><span class="gem" aria-hidden="true">◆</span></div>
@@ -833,12 +886,23 @@ header.hero .motto{margin-top:7px!important;line-height:1.25!important}
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
       </a>
 
-      <a class="card reveal d7" href="https://www.linkedin.com/in/salahuddin-satti-308321147/" target="_blank" rel="noopener noreferrer">
-        <span class="icon" aria-hidden="true"><span class="glyph">in</span></span>
+
+      <a class="card reveal d7" href="https://www.facebook.com/profile.php?id=61597831323197" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true"><span class="glyph">f</span></span>
         <span class="body">
-          <span class="name">LinkedIn — Salahuddin Satti</span>
-          <span class="desc" style="display:block">Founder profile — Salahuddin Satti</span>
-          <span class="handle" style="display:block">linkedin.com/in/salahuddin-satti-308321147</span>
+          <span class="name">Facebook — Brand Page</span>
+          <span class="desc" style="display:block">Whatever Digi Studio Co on Facebook</span>
+          <span class="handle" style="display:block">facebook.com · Brand Page</span>
+        </span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+      </a>
+
+      <a class="card reveal d7" href="https://www.facebook.com/profile.php?id=61597648060921" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true"><span class="glyph">f</span></span>
+        <span class="body">
+          <span class="name">Facebook — Main Profile</span>
+          <span class="desc" style="display:block">Main Facebook profile</span>
+          <span class="handle" style="display:block">facebook.com · Profile</span>
         </span>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
       </a>
@@ -851,18 +915,6 @@ header.hero .motto{margin-top:7px!important;line-height:1.25!important}
           <span class="name">GitHub</span>
           <span class="desc" style="display:block">Projects, code &amp; studio builds</span>
           <span class="handle" style="display:block">github.com/whateverdigistudioco</span>
-        </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-      </a>
-
-      <a class="card reveal d7" href="https://github.com/SSatti38" target="_blank" rel="noopener noreferrer">
-        <span class="icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 1.695.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12z"/></svg>
-        </span>
-        <span class="body">
-          <span class="name">GitHub — Owner</span>
-          <span class="desc" style="display:block">Owner profile — Salahuddin Satti</span>
-          <span class="handle" style="display:block">github.com/SSatti38</span>
         </span>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
       </a>
@@ -899,7 +951,7 @@ header.hero .motto{margin-top:7px!important;line-height:1.25!important}
     <p class="refund-note"><strong>Refund policy:</strong> All digital sales are final. No refunds for change of mind, accidental purchase after download, or not using the product. If files are missing, broken, or materially different from the listing preview, contact us within 7 days and we will fix it or refund you. Duplicate purchases will also be refunded.</p>
   </footer>
 
-</main>
+<section id="wds-reviews" class="reveal" style="max-width:1120px;margin:48px auto;padding:0 20px"><div style="border:1px solid rgba(216,180,106,.35);border-radius:24px;padding:28px;background:rgba(255,255,255,.04)"><p style="letter-spacing:.18em;text-transform:uppercase;opacity:.75">Verified customer reviews</p><h2 style="font-size:clamp(28px,4vw,42px);margin:.2em 0">Reviews</h2><div data-wds-reviews><p><strong>No reviews yet — be our first reviewer.</strong></p><p>Bought or downloaded a Whatever Digi Studio Co product? Your honest rating helps the next customer and helps us improve. Ratings are collected on Gumroad after purchase/download; only real verified reviews will appear here — no fake reviews, ever.</p><p><a href="https://whateverdigistudioco.gumroad.com" target="_blank" rel="noopener">Rate your purchase on Gumroad →</a></p></div></div></section><script>(function(){fetch("https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/reviews.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{if(!d.reviews||!d.reviews.length)return;var el=document.querySelector("[data-wds-reviews]");el.innerHTML="<p><strong>"+d.average+" / 5</strong> from "+d.count+" verified review"+(d.count==1?"":"s")+"</p>"+d.reviews.map(x=>"<article style=\"margin:16px 0;padding:16px;border-radius:16px;background:rgba(255,255,255,.05)\"><strong>"+"★".repeat(x.rating)+"☆".repeat(5-x.rating)+"</strong><p></p><small></small></article>").join("");[].forEach.call(el.querySelectorAll("article"),function(a,i){a.querySelector("p").textContent=d.reviews[i].text||"";a.querySelector("small").textContent=(d.reviews[i].product||"")+(d.reviews[i].author?" · "+d.reviews[i].author:"")+(d.reviews[i].date?" · "+d.reviews[i].date:"");});}).catch(function(){});})();</script></main>
 
 <script>
 (function(){
