@@ -32,6 +32,7 @@ HOW_TO = ["Preserve the original email and headers.",
           "Record verdict, escalate and close the ticket clearly."]
 MUST_KEEP = ["Themes", "Colors", "Styles", "Fonts", "Motion", "Layout",
              "linkedin.com/company/whateverdigistudioco",
+             "https://gumroad.com/js/gumroad.js", 'data-buy="gumroad"',
              "All digital sales are final"]
 # Founder/personal LinkedIn was removed by owner request 2026-12-23; keep it out.
 MUST_NOT_KEEP = ["linkedin.com/in/salahuddin-satti-308321147", "github.com/SSatti38",
@@ -97,7 +98,7 @@ def render(products):
           f'  <div><div class="v3-kicker">Free on Gumroad · Start here</div><h2 id="v3-free-h">{esc(name)}</h2>',
           '  <p>Use it in minutes when a suspicious email lands:</p><ol>'
           + "".join(f"<li>{esc(s)}</li>" for s in HOW_TO) + "</ol>",
-          f'  <a class="v3-cta" href="{esc(hero["buyUrl"])}" target="_blank" rel="noopener">Get it FREE on Gumroad →</a>']
+          f'  <a data-buy="gumroad" class="v3-cta" href="{esc(hero["buyUrl"])}" rel="noopener">Get it FREE here →</a>']
         if also:
             out.append(f'  <p>Also free: {esc(", ".join(also))}. Paid products stay premium; free checklists help you start.</p></div>')
         else:
@@ -108,7 +109,7 @@ def render(products):
         f'<article class="v3-cat"><h3>{esc(n)}</h3><p>{c} product{"s" if c != 1 else ""} · dedicated category in the Brand Website shop.</p></article>'
         for n, c in counts.most_common()) + "</div>")
     out.append(' <div class="v3-products">' + "".join(
-        f'<a class="v3-product" href="{esc(p["buyUrl"])}" target="_blank" rel="noopener">'
+        f'<a data-buy="gumroad" class="v3-product" href="{esc(p["buyUrl"])}" rel="noopener">'
         f'<img loading="lazy" src="{esc(p.get("cover"))}" alt="{esc(p["name"])}">'
         f'<div><b>{esc(p["name"])}</b><span>{esc(p.get("niche"))} · {esc(p.get("domain"))}</span>'
         f'<div class="v3-price">{price(p.get("priceCents", 0))} · Instant download</div></div></a>'
