@@ -438,6 +438,27 @@ html{scroll-padding-top:132px}
  .nav-controls::-webkit-scrollbar{display:none}
 }
 @media(prefers-reduced-motion:reduce){.dt-btn,.dt-btn .dt-caret{transition:none}}
+</style><style id="wds-header-wrap-fix-2026-12-22">
+/* Brand never wraps: controls wrap/scroll instead. Specificity beats .nav>div{min-width:0}. */
+.nav{flex-wrap:wrap!important;row-gap:8px;padding-block:8px}
+.nav>.logo{flex:0 0 auto}
+.nav>.brand-block{flex:0 0 auto!important;min-width:max-content!important;width:max-content;white-space:nowrap!important;line-height:1.25}
+.nav>.brand-block b,.nav>.brand-block small{display:block;white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important}
+.nav>.nav-controls{display:flex!important;flex:1 1 440px;min-width:0;flex-wrap:wrap;gap:6px;align-items:center;justify-content:flex-end}
+html{scroll-padding-top:168px}
+.shop-section,.faq-section,.contact-section,section[id]{scroll-margin-top:176px}
+@media(max-width:1120px){
+ .nav>.nav-controls{flex:1 1 100%;order:3;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;overflow-y:hidden;padding:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .nav>.nav-controls::-webkit-scrollbar{display:none}
+ html{scroll-padding-top:188px}
+ .shop-section,.faq-section,.contact-section,section[id]{scroll-margin-top:196px}
+ .quicknav{top:128px}
+}
+@media(max-width:480px){
+ .nav>.brand-block b{font-size:14.5px}
+ .nav>.brand-block small{font-size:11.5px}
+ .nav>.logo{width:38px;height:38px}
+}
 </style></head><body>
 
 <a class="skip" href="#catalogue">Skip to products</a><div id="cursorGlow" aria-hidden="true"></div>
