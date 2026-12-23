@@ -41,8 +41,8 @@
 <text x="770" y="240" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#f6f1e7">Complete SOC</text>
 <text x="770" y="282" font-family="Georgia,'Times New Roman',serif" font-size="36" font-style="italic" fill="url(#gold)">Analyst Library</text>
 <text x="770" y="318" font-family="Inter,Arial,Helvetica,sans-serif" font-size="16" fill="#aaa294">13 products · one complete path</text>
-<text x="770" y="372" font-family="Inter,Arial,Helvetica,sans-serif" font-size="34" font-weight="800" fill="#f6f1e7">SAVE 68%</text>
-<text x="950" y="372" font-family="Inter,Arial,Helvetica,sans-serif" font-size="13" letter-spacing="0.8" fill="#aaa294">INSTANT DOWNLOAD</text>
+<text x="770" y="368" font-family="Inter,Arial,Helvetica,sans-serif" font-size="32" font-weight="800" fill="#f6f1e7">SAVE 68%</text>
+<text x="1090" y="366" text-anchor="end" font-family="Inter,Arial,Helvetica,sans-serif" font-size="11" letter-spacing="0.5" fill="#aaa294">INSTANT DOWNLOAD</text>
 <rect x="770" y="390" width="150" height="36" rx="18" fill="url(#btn)"/><text x="845" y="414" text-anchor="middle" font-family="Inter,Arial,Helvetica,sans-serif" font-size="14" font-weight="800" fill="#171207">Get it →</text>
 </g>
 <g font-family="Inter,Arial,Helvetica,sans-serif" font-size="13" font-weight="700">
