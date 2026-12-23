@@ -32,7 +32,7 @@ HOW_TO = ["Preserve the original email and headers.",
           "Record verdict, escalate and close the ticket clearly."]
 MUST_KEEP = ["Themes", "Colors", "Styles", "Fonts", "Motion", "Layout",
              "linkedin.com/company/whateverdigistudioco",
-             "https://gumroad.com/js/gumroad.js", 'data-buy="gumroad"',
+             "wds-gumroad-checkout", 'data-buy="gumroad"',
              "All digital sales are final"]
 # Founder/personal LinkedIn was removed by owner request 2026-12-23; keep it out.
 MUST_NOT_KEEP = ["linkedin.com/in/salahuddin-satti-308321147", "github.com/SSatti38",
@@ -64,7 +64,7 @@ def load_products(fetch=False):
                 by[slug] = {**old, "slug": slug, "name": raw.get("name") or old.get("name", ""),
                     "priceCents": raw.get("price_cents", old.get("priceCents", 0)),
                     "buyUrl": raw.get("url") or old.get("buyUrl", ""),
-                    "cover": cover or old.get("cover", ""),
+                    "cover": old.get("cover", "") or cover,  # price-free local cover wins over Gumroad
                     "niche": old.get("niche", "Digital Products"),
                     "domain": old.get("domain", "General"),
                     "featured": old.get("featured", False),
