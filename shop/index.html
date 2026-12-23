@@ -1113,17 +1113,17 @@ if(/ugc|social|content|marketing|prompt|ai /.test(t))return['Marketing & Busines
 if(/planner|to-do|productiv|calendar|tracker/.test(t))return['Productivity & Planners','Daily Planning & Focus'];
 if(/garden|herb|home|book|coloring/.test(t))return['Home, Garden & Lifestyle','Gardening, Herbs & Reflective Living'];
 return['Digital Products','General']}
-function merge(list){const by=new Map(products.map(p=>[p.slug,p]));
+function merge(list,local){const by=new Map(products.map(p=>[p.slug,p]));
 for(const raw of list||[]){const slug=raw.slug||raw.permalink||(raw.buyUrl||raw.url||'').split('/').pop();if(!slug)continue;
 const cover=raw.cover||raw.preview_url||raw.thumbnail_url||(raw.covers&&raw.covers[0]&&raw.covers[0].url)||'';
 const base=by.get(slug)||{};const[n,d]=base.niche?[base.niche,base.domain]:classify(raw);
 by.set(slug,{...base,slug,name:raw.name||base.name,priceCents:raw.priceCents??raw.price_cents??raw.price??base.priceCents??0,
 buyUrl:raw.buyUrl||raw.url||raw.short_url||base.buyUrl||('https://whateverdigistudioco.gumroad.com/l/'+slug),
-cover:cover||base.cover||'',niche:raw.niche||n,domain:raw.domain||d,featured:raw.featured??base.featured??false,
+cover:(local?(cover||base.cover):(base.cover||cover))||'',niche:raw.niche||n,domain:raw.domain||d,featured:raw.featured??base.featured??false,
 summary:raw.summary||base.summary||'',tags:raw.tags||base.tags||[],sortOrder:raw.sortOrder??base.sortOrder??999})}
 products=[...by.values()]}
 async function sync(){
-try{const r=await fetch('products.json',{cache:'no-store'});if(r.ok)merge(await r.json())}catch(e){}
+try{const r=await fetch('products.json',{cache:'no-store'});if(r.ok)merge(await r.json(),true)}catch(e){}
 try{const r=await fetch('https://gumroad.com/whateverdigistudioco.json',{cache:'no-store'});
 if(r.ok){const j=await r.json();if(j.products&&j.products.length){merge(j.products);toast('Catalogue synced live from Gumroad')}}}catch(e){}
 render()}
