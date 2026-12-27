@@ -1414,7 +1414,7 @@ if(p)p.addEventListener("change",function(){var pr=PRESETS[p.value];if(!pr)retur
 <!-- wds-all-links-auto-refresh -->
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <script id="wds-all-links-auto-refresh">
-(function(){"use strict";var V="2026-12-27-v14-business-profile";window.WDS_ALL_LINKS_VERSION=V;
+(function(){"use strict";var V="2026-12-27-v15-business-profile";window.WDS_ALL_LINKS_VERSION=V;
 try{var base=location.pathname.indexOf("/links/")>=0?"../":"./";
 fetch(base+"version.json?ts="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).then(function(d){
  if(!d||!d.version||d.version===V)return;
@@ -1461,5 +1461,5 @@ select{max-width:100%}#wds-design-switch select{max-width:46vw}
   function hide(){tip.classList.remove('on')}
   a.addEventListener('mouseenter',show);a.addEventListener('mouseleave',hide);a.addEventListener('focus',show);a.addEventListener('blur',hide);});
 })();</script>
-<style id="wds-v14-business-profile">.announce{overflow-wrap:anywhere}.book-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))!important}.book-card{min-width:0;overflow:hidden}.book-card img{width:100%!important;height:auto!important;max-height:420px;aspect-ratio:auto!important;object-fit:contain!important}.book-meta{display:flex;flex-wrap:wrap;gap:6px;min-width:0}.book-meta span{white-space:normal!important;overflow-wrap:anywhere}.wds-design-switch{max-width:calc(100vw - 16px)!important;box-sizing:border-box}.wds-design-switch select{max-width:58vw}@media(max-width:640px){.book-card img{max-height:340px}body{padding-bottom:76px}}</style></body>
+<style id="wds-v14-business-profile">.announce{overflow-wrap:anywhere}.book-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))!important}.book-card{min-width:0;overflow:hidden}.book-card img{width:100%!important;height:auto!important;max-height:420px;aspect-ratio:auto!important;object-fit:contain!important}.book-meta{display:flex;flex-wrap:wrap;gap:6px;min-width:0;max-width:100%}.book-body{min-width:0;max-width:100%}.book-meta span{white-space:normal!important;overflow-wrap:anywhere}.wds-design-switch{max-width:calc(100vw - 16px)!important;box-sizing:border-box}.wds-design-switch select{max-width:58vw}@media(max-width:640px){.book-card img{max-height:340px}body{padding-bottom:76px}}</style></body>
 </html>
