@@ -1350,5 +1350,17 @@ if(p)p.addEventListener("change",function(){var pr=PRESETS[p.value];if(!pr)retur
  Object.keys(pr).forEach(function(k){apply(k,pr[k]);});apply("preset",p.value);save();});
 })();
 </script>
+
+<!-- wds-all-links-auto-refresh -->
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<script id="wds-all-links-auto-refresh">
+(function(){"use strict";var V="2026-12-27-v10-64";window.WDS_ALL_LINKS_VERSION=V;
+try{var base=location.pathname.indexOf("/links/")>=0?"../":"./";
+fetch(base+"version.json?ts="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+ if(!d||!d.version||d.version===V)return;
+ var key="wds-refreshed-"+d.version;if(sessionStorage.getItem(key))return;sessionStorage.setItem(key,"1");
+ location.replace(location.pathname+"?v="+encodeURIComponent(d.version));
+}).catch(function(){});}catch(e){}})();
+</script>
 </body>
 </html>

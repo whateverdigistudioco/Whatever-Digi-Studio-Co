@@ -14,7 +14,7 @@ Usage:
   python3 scripts/sync_all_links.py --fetch    # first merge Gumroad profile JSON
   python3 scripts/sync_all_links.py --check    # exit 1 if files would change
 """
-import argparse, collections, html, json, pathlib, re, sys, urllib.request
+import argparse, collections, hashlib, html, json, pathlib, re, sys, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 PRODUCTS = ROOT / "shop" / "products.json"
@@ -149,6 +149,14 @@ def main():
             changed.append(target)
             if not args.check:
                 target.write_text(new)
+    # Auto-refresh version: bump embedded token + version.json on catalogue change.
+    token = "auto-" + hashlib.sha256(block.encode()).hexdigest()[:12]
+    if changed and not args.check:
+        for target in TARGETS:
+            page = target.read_text()
+            page = re.sub(r'var V="[^"]+"', f'var V="{token}"', page, count=1)
+            target.write_text(page)
+        (ROOT / "version.json").write_text(json.dumps({"version": token, "products": len(products)}) + "\n")
     # Keep both copies identical.
     if not args.check and TARGETS[0].read_bytes() != TARGETS[1].read_bytes():
         TARGETS[1].write_bytes(TARGETS[0].read_bytes()); changed.append(TARGETS[1])

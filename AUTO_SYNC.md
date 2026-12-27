@@ -16,3 +16,10 @@ Whenever a product is added/changed, all-links updates automatically:
    `python3 scripts/sync_all_links.py`, and upload `index.html`,
    `links/index.html` and `shop/products.json` with the launch —
    do not hand-edit the catalogue block.
+
+## Auto-refresh / no stale all-links (2026-12-27)
+All-links pages embed `WDS_ALL_LINKS_VERSION` and fetch `version.json`
+(no-store) on open; if it differs, the page reloads once with `?v=<version>`
+so old root//links/ links always show the latest. `scripts/sync_all_links.py`
+bumps the embedded version + `version.json` whenever the catalogue changes;
+push index.html, links/index.html and version.json together.
