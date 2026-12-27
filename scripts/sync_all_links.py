@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Auto-update all-links (index.html + links/index.html) from shop/products.json.
+"""Keep all-links a business-profile page (no products on all-links).
 
-Regenerates only the marked catalogue block (free hero, category counts,
-featured prices/covers). Design, toggles, header, refund policy and every
-other section are preserved byte-for-byte outside the markers.
+Products live in shop/ only. This sync never adds a catalogue/product grid
+to index.html or links/index.html; it validates required links, keeps both
+copies identical, and bumps the auto-refresh version when they change.
 
 Safety: never wipes. Empty/invalid products.json, or a Gumroad fetch that
 returns 0 products, aborts with no file changes. Idempotent: a second run
@@ -32,7 +32,7 @@ HOW_TO = ["Preserve the original email and headers.",
           "Record verdict, escalate and close the ticket clearly."]
 MUST_KEEP = ["Themes", "Colors", "Styles", "Fonts", "Motion", "Layout",
              "linkedin.com/company/whateverdigistudioco",
-             "wds-gumroad-checkout", 'data-buy="gumroad"',
+             "wds-gumroad-checkout",
              "All digital sales are final"]
 # Founder/personal LinkedIn was removed by owner request 2026-12-23; keep it out.
 MUST_NOT_KEEP = ["linkedin.com/in/salahuddin-satti-308321147", "github.com/SSatti38",
@@ -118,13 +118,11 @@ def render(products):
     return "\n".join(out)
 
 def splice(page, block):
-    if START in page and END in page:
-        return re.sub(re.escape(START) + r".*?" + re.escape(END), block, page, flags=re.S)
-    # First run: wrap the existing v3 section in markers.
-    m = re.search(r'<section class="v3-wrap".*?</section>', page, flags=re.S)
-    if not m:
-        sys.exit("ABORT: catalogue section/markers not found; nothing changed")
-    return page[:m.start()] + block + page[m.end():]
+    # Business-profile all-links: strip any catalogue block, never add products.
+    page = re.sub(re.escape(START) + r".*?" + re.escape(END), "", page, flags=re.S)
+    page = re.sub(r'<section class="v10-catalogue".*?<!-- wds-v10-all-links-parity -->',
+                  "<!-- wds-v10-all-links-parity -->", page, flags=re.S)
+    return page
 
 def main():
     ap = argparse.ArgumentParser()
@@ -150,13 +148,13 @@ def main():
             if not args.check:
                 target.write_text(new)
     # Auto-refresh version: bump embedded token + version.json on catalogue change.
-    token = "auto-" + hashlib.sha256(block.encode()).hexdigest()[:12]
+    token = "auto-" + hashlib.sha256(TARGETS[0].read_bytes()).hexdigest()[:12]
     if changed and not args.check:
         for target in TARGETS:
             page = target.read_text()
             page = re.sub(r'var V="[^"]+"', f'var V="{token}"', page, count=1)
             target.write_text(page)
-        (ROOT / "version.json").write_text(json.dumps({"version": token, "products": len(products)}) + "\n")
+        (ROOT / "version.json").write_text(json.dumps({"version": token}) + "\n")
     # Keep both copies identical.
     if not args.check and TARGETS[0].read_bytes() != TARGETS[1].read_bytes():
         TARGETS[1].write_bytes(TARGETS[0].read_bytes()); changed.append(TARGETS[1])
