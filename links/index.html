@@ -1414,7 +1414,7 @@ if(p)p.addEventListener("change",function(){var pr=PRESETS[p.value];if(!pr)retur
 <!-- wds-all-links-auto-refresh -->
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <script id="wds-all-links-auto-refresh">
-(function(){"use strict";var V="2026-12-27-v20-pill-showcase";window.WDS_ALL_LINKS_VERSION=V;
+(function(){"use strict";var V="2026-12-27-v21-all-themes";window.WDS_ALL_LINKS_VERSION=V;
 try{var base=location.pathname.indexOf("/links/")>=0?"../":"./";
 fetch(base+"version.json?ts="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).then(function(d){
  if(!d||!d.version||d.version===V)return;
@@ -1633,5 +1633,89 @@ select{max-width:100%}#wds-design-switch select{max-width:46vw}
   a.addEventListener('click',function(e){if(touch&&tapped!==a){e.preventDefault();tapped=a;show(a)}});});
  document.addEventListener('click',function(e){if(!e.target.closest('.v5-doors a,.v5-hard-pills a')&&!e.target.closest('.wds-niche-card'))hide()});
 })();
-</script></body>
+</script>
+<style id="wds-v21-all-themes">
+/* V21: recent changes perfect in ALL designs/colourings/fonts/styles/layouts/motions.
+   Pills + hover cards adopt theme palette via vars (readable every colouring). */
+:root{--on-accent:#171207}
+html[data-theme="rose-ivory"],html[data-theme="arctic-ice"],html[data-theme="peach-cream"],
+html[data-theme="desert-sand"]{--on-accent:#ffffff;--blue-soft:#1f5f5b}html[data-theme="mint-cream"]{--on-accent:#ffffff;--blue-soft:#14532d}
+/* --- What We Make + niche pills follow palette --- */
+.v5-doors a{color:color-mix(in srgb,var(--gold-bright) 76%,var(--ink))!important;border-color:color-mix(in srgb,var(--gold) 55%,transparent)!important;
+ background:color-mix(in srgb,var(--gold) 12%,var(--bg-2))!important;font-family:var(--font-body,inherit)}
+.v5-doors a:hover,.v5-doors a.wn-active{background:color-mix(in srgb,var(--gold) 26%,var(--bg-2))!important;border-color:var(--gold-bright)!important}
+.v5-hard-pills a{color:color-mix(in srgb,var(--blue-soft,var(--blue)) 68%,var(--ink))!important;border-color:color-mix(in srgb,var(--blue) 55%,transparent)!important;
+ background:color-mix(in srgb,var(--blue) 12%,var(--bg-2))!important;font-family:var(--font-body,inherit)}
+.v5-hard-pills a:hover,.v5-hard-pills a.wn-active{background:color-mix(in srgb,var(--blue) 26%,var(--bg-2))!important;border-color:var(--blue-soft,var(--blue))!important}
+.wn-hard-label{color:color-mix(in srgb,var(--gold-bright) 85%,transparent)!important}
+.wn-hard-wrap{border-top-color:var(--line)!important}
+/* --- hover showcase + profile cards follow palette/font --- */
+.wds-niche-card{background:linear-gradient(155deg,color-mix(in srgb,var(--gold) 14%,var(--bg-2)),var(--bg-2) 62%)!important;
+ color:var(--ink)!important;border-color:color-mix(in srgb,var(--gold) 60%,transparent)!important;font-family:var(--font-body,inherit)}
+.wds-niche-card .wn-k{color:var(--gold-bright)!important}
+.wds-niche-card b{font-family:var(--font-display,Georgia,serif)!important;color:var(--ink)}
+.wds-niche-card li{color:color-mix(in srgb,var(--ink) 92%,transparent)!important}
+.wds-niche-card li::before{color:var(--gold)!important}
+.wds-niche-card a.wn-open{background:linear-gradient(100deg,var(--gold-bright),var(--gold))!important;color:var(--on-accent)!important}
+.wds-hover-profile{background:color-mix(in srgb,var(--bg-2) 96%,transparent)!important;color:var(--ink)!important;border-color:var(--line)!important;font-family:var(--font-body,inherit)}
+.wds-hover-profile em{color:var(--gold-bright)!important}
+.wn-dl-fill{background:linear-gradient(90deg,var(--blue),var(--gold-bright))!important}
+.wn-dl-track{background:color-mix(in srgb,var(--ink) 18%,transparent)!important}
+.wn-dl-label{color:var(--muted)!important}
+/* --- One-studio box follows palette (was hardcoded dark/gold) --- */
+.v5-atlas .box{background:radial-gradient(700px 320px at 90% 0%,color-mix(in srgb,var(--gold) 20%,transparent),transparent 60%),
+ radial-gradient(600px 320px at 0% 100%,color-mix(in srgb,var(--blue) 14%,transparent),transparent 60%),var(--bg-2)!important;color:var(--ink)!important;border-color:var(--line)!important}
+.v5-atlas h2{font-family:var(--font-display,Georgia,serif)!important;color:var(--ink)}
+.v5-atlas h2 em{background:linear-gradient(100deg,var(--gold-bright),var(--gold),var(--gold-bright))!important;-webkit-background-clip:text!important;background-clip:text!important}
+.v5-atlas p{color:var(--muted)!important}
+/* --- Original Design: keep ALL features (section+pills), original blue-noir identity --- */
+html[data-wds-design="original-design"] .v5-atlas{display:block!important}
+html[data-wds-design="original-design"][data-theme="current"],
+html[data-wds-design="original-atlas"][data-theme="current"]{
+ --bg:#070d1f;--bg-2:#0d1730;--gold:#d8b46a;--gold-bright:#f3d98b;--gold-deep:#9a7a3c;
+ --blue:#5db2ff;--blue-soft:#bcd7ff;--ink:#eef3ff;--muted:#aebdd8;--faint:#8494b5;
+ --line:rgba(93,178,255,.38);--glass:rgba(93,178,255,.06);--glass-strong:rgba(93,178,255,.1);--on-accent:#171207}
+html[data-wds-design="original-design"] .v5-atlas .box{box-shadow:none!important}
+html[data-wds-design="original-design"] .aurora i{opacity:.32}
+html[data-wds-design="original-design"] .medallion{animation:none}
+/* --- Original + Atlas Features: original identity + atlas motion/glow --- */
+html[data-wds-design="original-atlas"] .v5-atlas .box{box-shadow:0 22px 60px rgba(0,0,0,.45),0 0 34px color-mix(in srgb,var(--blue) 22%,transparent)!important}
+html[data-wds-design="original-atlas"] .wds-unified{border-color:color-mix(in srgb,var(--blue) 45%,transparent)!important}
+/* --- Gumroad Default: full native look, every section; colouring still recolours --- */
+html[data-wds-design="gumroad-default"][data-theme="current"]{
+ --bg:#ffffff;--bg-2:#ffffff;--gold:#ff90e8;--gold-bright:#000000;--gold-deep:#000000;
+ --blue:#000000;--blue-soft:#000000;--ink:#000000;--muted:#3d3d3d;--faint:#555555;
+ --line:#000000;--line-soft:#000000;--glass:#ffffff;--glass-strong:#ffffff;--on-accent:#000000;--radius:4px}
+html[data-wds-design="gumroad-default"] body{background:var(--bg)!important;color:var(--ink)!important}
+html[data-wds-design="gumroad-default"] .aurora,html[data-wds-design="gumroad-default"] #sparks,
+html[data-wds-design="gumroad-default"] .vignette{display:none!important}
+html[data-wds-design="gumroad-default"] .wds-unified,html[data-wds-design="gumroad-default"] .card,
+html[data-wds-design="gumroad-default"] .book-card,html[data-wds-design="gumroad-default"] .qr-strip,
+html[data-wds-design="gumroad-default"] .design-studio,html[data-wds-design="gumroad-default"] .hero .v5-atlas .box,
+html[data-wds-design="gumroad-default"] #wds-reviews>div{
+ background:var(--bg-2)!important;color:var(--ink)!important;border:1px solid var(--ink)!important;
+ border-radius:4px!important;box-shadow:4px 4px 0 var(--ink)!important;backdrop-filter:none!important}
+html[data-wds-design="gumroad-default"] h1{background:none!important;-webkit-background-clip:initial!important;color:var(--ink)!important}
+html[data-wds-design="gumroad-default"] .v5-atlas h2 em{background:none!important;-webkit-background-clip:initial!important;color:var(--ink)!important;font-style:normal}
+html[data-wds-design="gumroad-default"] .v5-doors a,html[data-wds-design="gumroad-default"] .v5-hard-pills a{
+ background:var(--bg-2)!important;color:var(--ink)!important;border:1px solid var(--ink)!important;border-radius:4px!important;box-shadow:3px 3px 0 var(--ink)}
+html[data-wds-design="gumroad-default"] .v5-doors a:hover,html[data-wds-design="gumroad-default"] .v5-hard-pills a:hover,
+html[data-wds-design="gumroad-default"] .v5-doors a.wn-active,html[data-wds-design="gumroad-default"] .v5-hard-pills a.wn-active{
+ background:var(--gold)!important;transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+html[data-wds-design="gumroad-default"] .wds-niche-card,html[data-wds-design="gumroad-default"] .wds-hover-profile{
+ background:var(--bg-2)!important;color:var(--ink)!important;border:1px solid var(--ink)!important;border-radius:4px!important;box-shadow:5px 5px 0 var(--ink)!important}
+html[data-wds-design="gumroad-default"] .wds-niche-card a.wn-open{background:var(--gold)!important;color:var(--on-accent)!important;border:1px solid var(--ink);border-radius:4px!important}
+html[data-wds-design="gumroad-default"] .design-studio select{background:var(--bg-2)!important;color:var(--ink)!important;border:1px solid var(--ink)!important;border-radius:4px!important}
+html[data-wds-design="gumroad-default"] .announce{background:var(--gold)!important;color:var(--on-accent)!important;border-bottom:1px solid var(--ink)}
+html[data-wds-design="gumroad-default"] .motto,html[data-wds-design="gumroad-default"] .ds-title,html[data-wds-design="gumroad-default"] .wn-k,html[data-wds-design="gumroad-default"] .sec-head h2,html[data-wds-design="gumroad-default"] .wn-hard-label{color:var(--ink)!important}
+html[data-wds-design="gumroad-default"] .book-card .book-cover,html[data-wds-design="gumroad-default"] .book-card img{background:#fff!important}
+/* --- compact coloring cards in every layout/design --- */
+.book-grid{max-width:780px!important;margin-inline:auto!important}
+@media(max-width:720px){.book-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}}
+/* --- no trailing empty space, any design --- */
+footer{margin-bottom:calc(70px + env(safe-area-inset-bottom))!important}
+@media(min-width:721px){footer{margin-bottom:76px!important}}
+@media(prefers-reduced-motion:reduce){.wds-niche-card,.v5-doors a,.v5-hard-pills a{transition:none!important}}
+</style>
+</body>
 </html>
