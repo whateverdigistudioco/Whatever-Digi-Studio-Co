@@ -1,5 +1,73 @@
 [
  {
+  "slug": "detection-engineering-microsoft-sentinel",
+  "name": "Detection Engineering for Microsoft Sentinel — KQL Analytics Rules That Fire on Evil",
+  "priceCents": 1499,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/detection-engineering-microsoft-sentinel",
+  "cover": "https://public-files.gumroad.com/z2vhb60dvjwlx4dk85vu0wqf1htt",
+  "niche": "Cybersecurity",
+  "domain": "SOC Analyst Track",
+  "featured": false,
+  "summary": "KQL analytics rules that fire on evil, not on Tuesday — design, tune, test, maintain. 18-page PDF.",
+  "tags": [
+   "cybersecurity",
+   "detection",
+   "blue team",
+   "siem",
+   "mitre att&ck",
+   "microsoft sentinel",
+   "soc analyst guide",
+   "analytics rules",
+   "kql queries"
+  ],
+  "sortOrder": 999
+ },
+ {
+  "slug": "powershell-incident-response-playbook",
+  "name": "PowerShell Incident Response Playbook — Encoded Commands & Script Block Investigation",
+  "priceCents": 1299,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/powershell-incident-response-playbook",
+  "cover": "https://public-files.gumroad.com/x496ru8g4odjcpg5q5ite2pj1e7i",
+  "niche": "Cybersecurity",
+  "domain": "SOC Analyst Track",
+  "featured": false,
+  "summary": "Encoded commands, download cradles and script blocks — investigate PowerShell abuse end to end. 18-page PDF.",
+  "tags": [
+   "cybersecurity",
+   "incident response",
+   "powershell",
+   "blue team",
+   "windows security",
+   "soc analyst guide",
+   "encoded commands",
+   "malware triage"
+  ],
+  "sortOrder": 999
+ },
+ {
+  "slug": "windows-event-log-analysis",
+  "name": "Windows Event Log Analysis — Security, System & PowerShell Logs Decoded for SOC Analysts",
+  "priceCents": 1299,
+  "buyUrl": "https://whateverdigistudioco.gumroad.com/l/windows-event-log-analysis",
+  "cover": "https://public-files.gumroad.com/j4zec1tzu468f7nnxi4y1izfvvce",
+  "niche": "Cybersecurity",
+  "domain": "SOC Analyst Track",
+  "featured": false,
+  "summary": "Security, System and PowerShell logs decoded — the events that actually matter. 18-page PDF, instant download.",
+  "tags": [
+   "cybersecurity",
+   "incident response",
+   "log analysis",
+   "blue team",
+   "threat detection",
+   "sysmon",
+   "windows event logs",
+   "soc analyst guide",
+   "event id guide"
+  ],
+  "sortOrder": 999
+ },
+ {
   "slug": "indie-maker-studio-signals",
   "name": "Indie Maker Studio Signals — 24 Instagram Story Templates (PNG + Editable SVG)",
   "priceCents": 1999,
