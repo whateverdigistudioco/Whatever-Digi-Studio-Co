@@ -1676,4 +1676,81 @@ function init(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,80)});else setTimeout(init,80);
 })();</script>
+<!-- V30 FOUR THEMES SECTION (custom cards, no native select list) -->
+<style id="wds-v30-themes-section">
+.dt-pop.wds-themes-pop{width:min(430px,calc(100vw - 24px))!important}
+.dt-pop.wds-themes-pop select{display:none!important}
+.wds-themes-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.wds-theme-card{position:relative;text-align:left;cursor:pointer;border-radius:14px;padding:10px;border:1.5px solid rgba(216,180,106,.35);background:rgba(255,255,255,.04);color:inherit;font:inherit;transition:transform .2s,border-color .2s,box-shadow .2s,background .2s}
+.wds-theme-card:hover,.wds-theme-card:focus-visible,.wds-theme-card:active{transform:translateY(-3px);border-color:#f3d98b;background:rgba(243,217,139,.14);box-shadow:0 12px 28px rgba(0,0,0,.4),0 0 0 1px rgba(243,217,139,.5),0 0 22px rgba(243,217,139,.35);outline:none}
+.wds-theme-card[aria-checked="true"]{border-color:#f3d98b;background:rgba(243,217,139,.16);box-shadow:0 0 0 1.5px #f3d98b,0 10px 26px rgba(0,0,0,.4)}
+.wds-theme-preview{height:58px;border-radius:10px;margin-bottom:8px;position:relative;overflow:hidden}
+.wds-theme-preview i{position:absolute;display:block;border-radius:99px}
+.wds-theme-preview .bar1{left:10px;top:10px;width:55%;height:8px}
+.wds-theme-preview .bar2{left:10px;top:24px;width:38%;height:6px;opacity:.7}
+.wds-theme-preview .pill{left:10px;bottom:9px;width:44px;height:14px}
+.wds-theme-preview .dot{right:10px;top:10px;width:16px;height:16px;border-radius:50%}
+.pv-studio-atlas{background:linear-gradient(135deg,#0a1128,#13294b 55%,#0b0b12);border:1px solid rgba(243,217,139,.6)}
+.pv-studio-atlas i{background:linear-gradient(90deg,#f3d98b,#9fc2ff)}
+.pv-gumroad-default{background:#fff;border:1.5px solid #000;box-shadow:3px 3px 0 #000}
+.pv-gumroad-default i{background:#000}.pv-gumroad-default .pill{background:#ff90e8;border:1.5px solid #000}.pv-gumroad-default .dot{background:#ff90e8;border:1.5px solid #000}
+.pv-original-design{background:linear-gradient(135deg,#050914,#0d1b3e 60%,#081026);border:1px solid rgba(120,170,255,.55)}
+.pv-original-design i{background:linear-gradient(90deg,#cfe4ff,#5b8cff)}
+.pv-original-atlas{background:linear-gradient(135deg,#07122e,#12305e 50%,#1a1408);border:1px solid rgba(243,217,139,.75)}
+.pv-original-atlas i{background:linear-gradient(90deg,#9fc2ff,#f3d98b)}
+.wds-theme-name{display:block;font-size:13.5px;font-weight:800;line-height:1.25}
+.wds-theme-desc{display:block;font-size:11.5px;opacity:.75;line-height:1.35;margin-top:2px}
+.wds-theme-badge{position:absolute;top:8px;right:8px;width:22px;height:22px;border-radius:50%;display:none;align-items:center;justify-content:center;background:#f3d98b;color:#1a1408;font-size:13px;font-weight:900;box-shadow:0 4px 12px rgba(0,0,0,.4);z-index:2}
+.wds-theme-card[aria-checked="true"] .wds-theme-badge{display:flex}
+#wds-design-switch select{display:none!important}
+#wds-design-open{cursor:pointer;border-radius:999px;padding:8px 14px;font:inherit;font-weight:700;background:rgba(243,217,139,.14);color:inherit;border:1px solid rgba(216,180,106,.55);transition:transform .2s,box-shadow .2s,background .2s}
+#wds-design-open:hover,#wds-design-open:focus-visible{transform:translateY(-2px);background:rgba(243,217,139,.28);box-shadow:0 0 18px rgba(243,217,139,.4);outline:none}
+@media(max-width:380px){.wds-themes-grid{grid-template-columns:1fr 1fr;gap:8px}.wds-theme-preview{height:48px}}
+@media(prefers-reduced-motion:reduce){.wds-theme-card,#wds-design-open{transition:none}}
+</style>
+<script id="wds-v30-themes-section-js">(function(){
+var THEMES=[['studio-atlas','Studio Atlas','Default · navy & gold glow'],['gumroad-default','Gumroad Default','White · pink · black'],['original-design','Original Design','Blue-noir original'],['original-atlas','Original + Atlas Features','Original + Atlas glow']];
+var GUM={'studio-atlas-combo':'studio-atlas','gumroad-combo':'gumroad-default','original-combo':'original-design','original-atlas-combo':'original-atlas'};
+function norm(v){return GUM[v]||(THEMES.some(function(t){return t[0]===v})?v:'studio-atlas');}
+function init(){
+ var preset=document.querySelector('#preset,#dsPreset,#wds-preset');
+ if(!preset||preset.dataset.v30)return;preset.dataset.v30='1';
+ var wrap=preset.closest('.dt-wrap'),pop=wrap&&wrap.querySelector('.dt-pop'),btn=wrap&&wrap.querySelector('.dt-btn');
+ if(!pop)return;
+ pop.classList.add('wds-themes-pop');
+ preset.setAttribute('aria-hidden','true');preset.tabIndex=-1;
+ var grid=document.createElement('div');grid.className='wds-themes-grid';grid.setAttribute('role','radiogroup');grid.setAttribute('aria-label','Themes');
+ var cards={};
+ THEMES.forEach(function(t){
+  var c=document.createElement('button');c.type='button';c.className='wds-theme-card';c.setAttribute('role','radio');c.setAttribute('aria-checked','false');c.dataset.theme=t[0];
+  c.innerHTML='<span class="wds-theme-badge" aria-hidden="true">✓</span><span class="wds-theme-preview pv-'+t[0]+'" aria-hidden="true"><i class="bar1"></i><i class="bar2"></i><i class="pill"></i><i class="dot"></i></span><span class="wds-theme-name">'+t[1]+'</span><span class="wds-theme-desc">'+t[2]+'</span>';
+  c.addEventListener('click',function(e){e.stopPropagation();select(t[0]);});
+  grid.appendChild(c);cards[t[0]]=c;
+ });
+ pop.appendChild(grid);
+ function current(){var d=document.getElementById('wds-design');return norm(preset.value||(d&&d.value)||document.documentElement.dataset.wdsDesign);}
+ function paint(){var cur=current();THEMES.forEach(function(t){cards[t[0]].setAttribute('aria-checked',t[0]===cur?'true':'false');});}
+ function select(v){
+  preset.value=v;paint();
+  preset.dispatchEvent(new Event('change',{bubbles:true}));
+  setTimeout(paint,80);
+ }
+ preset.addEventListener('change',paint);
+ var design=document.getElementById('wds-design');
+ if(design)design.addEventListener('change',function(){setTimeout(paint,30);});
+ if(btn)btn.addEventListener('click',function(){setTimeout(paint,30);});
+ paint();
+ /* bottom Design switch: button opens the four-themes section, no native list */
+ var sw=document.getElementById('wds-design-switch');
+ if(sw&&design&&!document.getElementById('wds-design-open')){
+  design.setAttribute('aria-hidden','true');design.tabIndex=-1;
+  var open=document.createElement('button');open.type='button';open.id='wds-design-open';
+  function label(){var cur=current();var name=THEMES.filter(function(t){return t[0]===cur})[0][1];open.textContent='✓ '+name+' ▾';}
+  label();preset.addEventListener('change',function(){setTimeout(label,80);});design.addEventListener('change',function(){setTimeout(label,30);});
+  open.addEventListener('click',function(){paint();if(btn){btn.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){if(btn.getAttribute('aria-expanded')!=='true')btn.click();},450);}});
+  sw.appendChild(open);
+ }
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,140)});else setTimeout(init,140);
+})();</script>
 </body></html>
