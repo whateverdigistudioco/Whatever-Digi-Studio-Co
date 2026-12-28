@@ -1753,4 +1753,58 @@ function init(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,140)});else setTimeout(init,140);
 })();</script>
+<!-- V31 THEMES IN-FLOW SECTION v31-2026-12-29-themes-inflow-no-native-no-overlap -->
+<style id="wds-v31-themes-inflow">
+.dt-pop.wds-themes-pop{position:static!important;inset:auto!important;transform:none!important;width:100%!important;max-width:100%!important;max-height:none!important;overflow:visible!important;margin:12px 0 4px!important;padding:14px!important;box-sizing:border-box!important;z-index:auto!important;clear:both}
+.dt-pop.wds-themes-pop[hidden]{display:none!important}
+.dt-pop.wds-themes-pop select,#wds-design-switch select{display:none!important;pointer-events:none!important}
+.wds-theme-preview .dot{display:none!important}
+.wds-themes-grid{grid-template-columns:1fr 1fr!important}
+.wds-theme-card{min-height:118px}
+.wds-theme-card:hover,.wds-theme-card:focus-visible,.wds-theme-card:active{transform:translateY(-3px);border-color:#f3d98b!important;background:rgba(243,217,139,.16)!important;box-shadow:0 12px 28px rgba(0,0,0,.4),0 0 0 1px rgba(243,217,139,.55),0 0 22px rgba(243,217,139,.35)!important;outline:none}
+html[data-wds-design="gumroad-default"] .wds-theme-card:hover,html[data-wds-design="gumroad-default"] .wds-theme-card:focus-visible{background:#ffe3f7!important;box-shadow:4px 4px 0 #000!important;border-color:#000!important}
+#wds-design-switch{z-index:900!important}
+@media(max-width:640px){.wds-theme-card{min-height:108px;padding:9px}.wds-theme-name{font-size:13px}.wds-theme-desc{font-size:11px}}
+</style>
+<script id="wds-v31-themes-inflow-js">(function(){
+function init(){
+ var preset=document.querySelector('#preset,#dsPreset,#wds-preset');
+ if(!preset||preset.dataset.v31)return;
+ var wrap=preset.closest('.dt-wrap'),pop=wrap&&wrap.querySelector('.dt-pop'),btn=wrap&&wrap.querySelector('.dt-btn');
+ if(!pop||!btn){setTimeout(init,200);return;}
+ preset.dataset.v31='1';
+ /* native picker can never trigger: disabled + hidden + pointer-events none */
+ [preset,document.getElementById('wds-design')].forEach(function(s){if(s){s.disabled=true;s.setAttribute('aria-hidden','true');s.tabIndex=-1;}});
+ /* move themes section in-flow inside main card / design studio, after the options row */
+ var host=btn.closest('.design-studio')||btn.closest('.wds-main-card')||btn.closest('.customizer')||wrap.parentNode;
+ var row=btn.closest('.customizer')||wrap;
+ if(host&&row&&row.parentNode===host){host.insertBefore(pop,row.nextSibling);}
+ else if(row&&row.parentNode){row.parentNode.insertBefore(pop,row.nextSibling);}
+ pop.classList.add('wds-themes-pop');pop.hidden=true;btn.setAttribute('aria-expanded','false');
+ /* own toggle: capture phase beats old fixed-pop handler */
+ btn.addEventListener('click',function(e){
+   e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
+   document.querySelectorAll('.dt-pop:not(.wds-themes-pop)').forEach(function(p){p.hidden=true;});
+   var open=pop.hidden;pop.hidden=!open;btn.setAttribute('aria-expanded',open?'true':'false');
+   if(open){var c=pop.querySelector('.wds-theme-card[aria-checked="true"]')||pop.querySelector('.wds-theme-card');if(c)c.focus({preventScroll:true});}
+ },true);
+ /* selecting a card closes cleanly after paint, no ghosting */
+ pop.addEventListener('click',function(e){
+   if(e.target.closest('.wds-theme-card')){setTimeout(function(){pop.hidden=true;btn.setAttribute('aria-expanded','false');},180);}
+ });
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pop.hidden){pop.hidden=true;btn.setAttribute('aria-expanded','false');btn.focus();}});
+ document.addEventListener('click',function(e){
+   if(!pop.hidden&&!e.target.closest('.wds-themes-pop')&&!e.target.closest('.dt-btn')&&e.target.id!=='wds-design-open'){pop.hidden=true;btn.setAttribute('aria-expanded','false');}
+ },true);
+ /* bottom Design button opens same in-flow section */
+ var openBtn=document.getElementById('wds-design-open');
+ if(openBtn&&!openBtn.dataset.v31){openBtn.dataset.v31='1';
+   openBtn.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
+     if(pop.hidden)btn.click();
+     setTimeout(function(){pop.scrollIntoView({behavior:'smooth',block:'center'});},60);
+   },true);
+ }
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,260)});else setTimeout(init,260);
+})();</script>
 </body></html>
