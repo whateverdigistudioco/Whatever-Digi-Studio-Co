@@ -3,8 +3,8 @@
     "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
     "facebook_instagram_threads": "Chrome-only after 21:00 Dubai; never cloud Facebook.",
     "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
-    "reddit_verify_human": "Reddit notice dated 2026-12-21 21:05 Dubai: complete human verification within 7 days or account may be suspended; still visible 2026-12-28 19:15 watch, 7-day window elapsed on its face (~2026-12-28 21:05 Dubai deadline); not actioned, needs owner promptly.",
-    "tiktok": "Not attempted 2026-12-28 19:10 watch per CAPTCHA rule; slider CAPTCHA blocked notifications/comments check 2026-12-28 15:22 Dubai; stopped, not forced.",
+    "reddit_verify_human": "Reddit notice dated 2026-12-21 21:05 Dubai: complete human verification within 7 days or account may be suspended; still visible 2026-12-28 21:14 watch, 7-day window elapsed ~2026-12-28 21:05 Dubai; not actioned, needs owner promptly.",
+    "tiktok": "Not attempted 2026-12-28 21:10 watch per CAPTCHA rule; slider CAPTCHA blocked notifications/comments check 2026-12-28 15:22 Dubai; stopped, not forced.",
     "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him."
   },
   "brand": "Whatever Digi Studio Co",
@@ -42,13 +42,13 @@
     "gumroad_free_downloads": 2,
     "gumroad_paid_sales_usd": 0,
     "gumroad_payout_usd": 0,
-    "gumroad_published": 78,
+    "gumroad_published": 82,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
-    "verified_at": "2026-12-28T19:16:00+04:00",
-    "verified_by": "19:10 social/email/sales watch: Gumroad MCP live ~19:10 Dubai (78 published, 2 free downloads, $0 paid sales, no payouts; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 19:11-19:12 (59 active, 0 sales/orders/messages/reviews, Ads paused/off $0 spend); email 3 accounts no new human sales/leads/SentinelDesk replies since 15:23 (newsletters/automated only); LinkedIn Company inbox/comments empty, Khatija Kubra no reply (latest outgoing 22 Dec); X 1 unread welcome reply from @DPR_994 7h ago, no customer question; Pinterest/Substack no comments needing reply; Reddit no new items, verify-human notice dated 2026-12-21 21:05 Dubai still visible, 7-day window elapsed on its face, needs owner; Facebook/Instagram/Threads not attempted (Chrome-only after 21:00), TikTok not attempted (CAPTCHA rule)"
+    "verified_at": "2026-12-28T21:17:00+04:00",
+    "verified_by": "21:10 social/email/sales watch: Gumroad MCP live ~21:11 Dubai (82 published, 2 free downloads, $0 paid sales, no payouts; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 21:12-21:14 (59 active, 0 sales/orders/messages/reviews, Ads paused/off $0 spend); email 3 accounts no new human sales/leads/SentinelDesk replies since 19:16 (Substack tip/LinkedIn newsletter/Udemy/Google sign-in notices only); LinkedIn Company Page new comment from SAHAD SALMI T ~20:22 Dubai on SPF/From-vs-Reply-To post, replied as Whatever Digi Studio Co and verified visible 21:16-21:17, Khatija Kubra still no reply; X/Pinterest/Substack no new human comments; Reddit no new items, verify-human notice dated 2026-12-21 21:05 Dubai still visible after its 7-day window elapsed ~21:05 today, needs owner promptly; Facebook/Instagram/Threads not attempted (Chrome-only), TikTok not attempted (CAPTCHA rule); 0 login attempts"
   },
   "timezone": "Asia/Dubai",
-  "updated_at": "2026-12-28T19:16:00+04:00",
-  "version": "2026-12-28T19:16:00+04:00"
+  "updated_at": "2026-12-28T21:17:00+04:00",
+  "version": "2026-12-28T21:17:00+04:00"
 }
