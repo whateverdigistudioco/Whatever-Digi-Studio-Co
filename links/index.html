@@ -1773,6 +1773,66 @@ function init(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,260)});else setTimeout(init,260);
 })();</script>
+<!-- V32 THEME APPLICATION FIX v32-2026-12-29-theme-apply-fix-82 : root cause was customizer markCustomizer() resetting preset to 'custom' (not an option) so sync reverted design to Studio Atlas. v32 applies design directly in capture phase. -->
+<style id="wds-v32-theme-apply">
+html[data-wds-design="studio-atlas"]{--bg:#070a16;--bg2:#0c1226;--card:#101830;--ink:#f6f1e7;--mut:#b8b0a0;--acc:#d8b46a;--acc2:#f3d98b;--blue:#5ea8ff;--line:rgba(216,180,106,.4)}
+html[data-wds-design="original-design"]{--bg:#04081a;--bg2:#081233;--card:#0a1a42;--ink:#e8f1ff;--mut:#9db8e8;--acc:#5db2ff;--acc2:#cfe4ff;--blue:#5db2ff;--line:rgba(93,178,255,.5)}
+html[data-wds-design="original-atlas"]{--bg:#060d24;--bg2:#0d1c3f;--card:#12234d;--ink:#f2f6ff;--mut:#b9c8e8;--acc:#f3d98b;--acc2:#9fc2ff;--blue:#7db8ff;--line:rgba(243,217,139,.55)}
+html[data-wds-design="gumroad-default"]{--bg:#ffffff;--bg2:#ffffff;--card:#ffffff;--ink:#000000;--mut:#3d3d3d;--acc:#ff90e8;--acc2:#000000;--blue:#000000;--line:#000000}
+html[data-wds-design] body{background:var(--bg)!important;color:var(--ink)!important}
+html[data-wds-design="studio-atlas"] body{background:radial-gradient(900px 500px at 85% -5%,rgba(216,180,106,.20),transparent 60%),radial-gradient(800px 500px at 0% 30%,rgba(94,168,255,.12),transparent 60%),var(--bg)!important}
+html[data-wds-design="original-design"] body{background:radial-gradient(900px 520px at 15% -5%,rgba(93,178,255,.28),transparent 62%),linear-gradient(180deg,#04081a,#081233)!important;font-family:Georgia,'Times New Roman',serif!important}
+html[data-wds-design="original-atlas"] body{background:radial-gradient(900px 520px at 85% -5%,rgba(243,217,139,.24),transparent 60%),radial-gradient(800px 520px at 0% 25%,rgba(125,184,255,.22),transparent 60%),linear-gradient(180deg,#060d24,#0d1c3f)!important}
+html[data-wds-design="gumroad-default"] body{background:#fff!important;color:#000!important;font-family:system-ui,-apple-system,'Segoe UI',sans-serif!important}
+html[data-wds-design] .wds-main-card,html[data-wds-design] .card,html[data-wds-design] .cat-card,html[data-wds-design] .tile,html[data-wds-design] .design-studio,html[data-wds-design] .customizer,html[data-wds-design] .v5-atlas .box{background:var(--card)!important;color:var(--ink)!important;border-color:var(--line)!important}
+html[data-wds-design="studio-atlas"] .wds-main-card{border-radius:28px!important;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 34px rgba(216,180,106,.22)!important}
+html[data-wds-design="original-design"] .wds-main-card,html[data-wds-design="original-design"] .card{border-radius:10px!important;box-shadow:0 10px 30px rgba(0,0,0,.5)!important}
+html[data-wds-design="original-atlas"] .wds-main-card,html[data-wds-design="original-atlas"] .card{border-radius:20px!important;box-shadow:0 22px 60px rgba(0,0,0,.5),0 0 30px rgba(125,184,255,.28)!important}
+html[data-wds-design="gumroad-default"] .wds-main-card,html[data-wds-design="gumroad-default"] .card,html[data-wds-design="gumroad-default"] .cat-card,html[data-wds-design="gumroad-default"] .tile,html[data-wds-design="gumroad-default"] .design-studio,html[data-wds-design="gumroad-default"] .customizer,html[data-wds-design="gumroad-default"] .v5-atlas .box{background:#fff!important;color:#000!important;border:1.5px solid #000!important;border-radius:4px!important;box-shadow:4px 4px 0 #000!important;backdrop-filter:none!important}
+html[data-wds-design="gumroad-default"] h1,html[data-wds-design="gumroad-default"] h2,html[data-wds-design="gumroad-default"] .wds-main-brand b{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;color:#000!important;animation:none!important;font-family:system-ui,sans-serif!important}
+html[data-wds-design="original-design"] h1,html[data-wds-design="original-design"] h2{background:linear-gradient(100deg,#fff,#9fc2ff)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+html[data-wds-design="gumroad-default"] .btn,html[data-wds-design="gumroad-default"] .chip,html[data-wds-design="gumroad-default"] .dt-btn,html[data-wds-design="gumroad-default"] button{background:#fff!important;color:#000!important;border:1.5px solid #000!important;border-radius:4px!important;box-shadow:3px 3px 0 #000!important}
+html[data-wds-design="gumroad-default"] .btn.primary,html[data-wds-design="gumroad-default"] .announce{background:#ff90e8!important;color:#000!important}
+html[data-wds-design="gumroad-default"] .orb,html[data-wds-design="gumroad-default"] .marquee{display:none!important}
+html[data-wds-design="original-design"] .v5-atlas{display:none!important}
+html[data-wds-design="studio-atlas"] .v5-atlas,html[data-wds-design="original-atlas"] .v5-atlas,html[data-wds-design="gumroad-default"] .v5-atlas{display:block!important}
+html[data-wds-design="gumroad-default"] #wds-design-switch{background:#ff90e8!important;color:#000!important;border:1.5px solid #000!important;border-radius:4px!important;box-shadow:4px 4px 0 #000!important}
+html[data-wds-design="gumroad-default"] .wds-theme-card[aria-checked="true"]{border-color:#000!important;background:#ffe3f7!important;box-shadow:4px 4px 0 #000!important}
+html[data-wds-design="gumroad-default"] .wds-theme-badge{background:#ff90e8!important;color:#000!important;border:1.5px solid #000}
+</style>
+<script id="wds-v32-theme-apply-js">(function(){
+var NAMES={'studio-atlas':'Studio Atlas','gumroad-default':'Gumroad Default','original-design':'Original Design','original-atlas':'Original + Atlas Features'};
+function valid(v){return NAMES.hasOwnProperty(v)?v:'studio-atlas';}
+function apply(v,save){
+ v=valid(v);var h=document.documentElement;
+ h.dataset.wdsDesign=v;h.dataset.theme='current';
+ if(save!==false){try{localStorage.setItem('wds-design',v);localStorage.setItem('wds-theme','current');}catch(e){}}
+ document.querySelectorAll('.wds-theme-card').forEach(function(c){c.setAttribute('aria-checked',c.dataset.theme===v?'true':'false');});
+ ['preset','dsPreset','wds-preset','wds-design'].forEach(function(id){var s=document.getElementById(id);if(s){var was=s.disabled;s.disabled=false;if([].some.call(s.options,function(o){return o.value===v}))s.value=v;s.disabled=was;}});
+ var t=document.getElementById('theme');if(t)t.value='current';
+ document.querySelectorAll('.dt-btn').forEach(function(b){if(/Themes/.test(b.textContent))b.innerHTML='<span>Themes</span><span class="wds-theme-check">✓ '+NAMES[v]+'</span><span class="dt-caret" aria-hidden="true">▾</span>';});
+ var open=document.getElementById('wds-design-open');if(open)open.textContent='✓ '+NAMES[v]+' ▾';
+ return v;
+}
+window.WDSApplyTheme=apply;
+/* capture phase: beat v30 card handler + customizer revert chain */
+document.addEventListener('click',function(e){
+ var card=e.target.closest&&e.target.closest('.wds-theme-card');
+ if(!card)return;
+ e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
+ apply(card.dataset.theme,true);
+ setTimeout(function(){var pop=document.querySelector('.wds-themes-pop');if(pop)pop.hidden=true;
+  document.querySelectorAll('.dt-btn[aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');});},220);
+},true);
+function init(){
+ var v=null;try{v=new URLSearchParams(location.search).get('design')||localStorage.getItem('wds-design');}catch(e){}
+ apply(valid(v),false);
+ /* re-assert after legacy init scripts run */
+ setTimeout(function(){apply(document.documentElement.dataset.wdsDesign,false);},420);
+ setTimeout(function(){apply(document.documentElement.dataset.wdsDesign,false);},900);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,340)});else setTimeout(init,340);
+})();</script>
 </body>
 </html>
 
