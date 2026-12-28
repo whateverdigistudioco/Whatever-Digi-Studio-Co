@@ -1,12 +1,12 @@
 {
   "blockers": {
     "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
-    "facebook_instagram_threads": "Instagram/Threads cloud signed-in by owner 2026-12-29 ~01:02-01:14 Dubai, checked no new human items; Facebook showed log-in page with one-tap Continue 01:18-01:20, not clicked (0 login attempts), Page not checked this run; stop at passport/ID/selfie.",
+    "facebook_instagram_threads": "Instagram/Threads cloud signed-in by owner 2026-12-29 ~01:02-01:14 Dubai, checked 03:16-03:18 no new human items; Facebook showed log-in page with Continue 03:18, not clicked (0 login attempts), Page not checked this run; stop at passport/ID/selfie.",
     "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
-    "reddit_verify_human": "Reddit verify-human notice dated 2026-12-21 21:05 Dubai still visible 2026-12-29 01:11-01:17 watch; appeal submitted 2026-12-28, no status change in inbox/notifications; do not post/comment until clears.",
-    "tiktok": "Not attempted 2026-12-28 21:10 watch per CAPTCHA rule; slider CAPTCHA blocked notifications/comments check 2026-12-28 15:22 Dubai; stopped, not forced.",
+    "reddit_verify_human": "Reddit verify-human notice still visible 2026-12-29 03:18 watch; appeal submitted 2026-12-28, no outcome shown in inbox/notifications; do not post/comment until clears.",
+    "tiktok": "Not attempted 2026-12-29 03:10 watch per CAPTCHA rule; slider CAPTCHA blocked notifications/comments check 2026-12-28 15:22 Dubai; stopped, not forced.",
     "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him.",
-    "x_dms": "X Chat passcode-setup prompt still shown 2026-12-29 01:11-01:17 watch; no passcode created, DMs not checked."
+    "x_dms": "X Chat passcode-setup prompt still shown 2026-12-29 03:14-03:15 watch; no passcode created, DMs not checked."
   },
   "brand": "Whatever Digi Studio Co",
   "links": {
@@ -46,10 +46,10 @@
     "gumroad_published": 82,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
-    "verified_at": "2026-12-29T01:20:00+04:00",
-    "verified_by": "01:10 social/email/sales watch: Gumroad MCP live ~01:11 Dubai (82 published/0 drafts, 2 free downloads, $0 paid sales, no payouts, Discover not eligible, product creation 0/10 left next 2026-12-29 08:12 Dubai; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 01:11-01:17 (59 active, 0 orders/messages/reviews/sales, Ads paused/off $0 spend, last 7d 86 views/53 visits); email 3 accounts no new human sales/leads/SentinelDesk replies since 23:30 (Gelato welcome/link notices 00:17-00:22, Instagram new-login 01:02 and Threads new-login 01:03 Dubai from owner cloud sign-in); LinkedIn Company Page no new comments/messages, 3 new Page visitors ~00:13, Khatija Kubra still no reply since 22 Dec; X/Pinterest/Substack/Instagram/Threads no new human comments/messages since 23:30 (X DMs passcode prompt, none created; Substack subscribers list behind publisher-agreement prompt, not accepted; Instagram 1 unread message request from @digitalplannersforyou 2d old, pre-cut-off, no reply sent); Reddit no new items, verify-human notice 2026-12-21 21:05 Dubai still visible, appeal status unchanged; Facebook Page could not check 01:18-01:20 (log-in page with one-tap Continue, not clicked, 0 login attempts); TikTok not attempted (CAPTCHA rule); no replies sent"
+    "verified_at": "2026-12-29T03:19:00+04:00",
+    "verified_by": "03:10 social/email/sales watch: Gumroad MCP live ~03:11 Dubai (82 published/0 drafts, 2 free downloads, $0 paid sales, no payouts, Discover not eligible, product creation 0/10 left next 2026-12-29 08:12 Dubai; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 03:12-03:13 (59 active, 0 orders/messages unread/reviews/sales, Ads paused/off $0 spend last 30d, last 7d 86 views/53 visits); email 3 accounts no new human sales/leads/SentinelDesk replies since 01:20 (Gumroad page-changed notices 01:45 and 02:45, LinkedIn newsletter and Udemy promos only); LinkedIn Company Page/X/Pinterest/Substack/Instagram/Threads/Reddit no new human comments/messages since 01:20 (LinkedIn inbox empty, Khatija Kubra still no reply since 22 Dec; X DMs passcode prompt, none created; Substack 1 subscriber, list behind publisher-agreement prompt, not accepted; Instagram 1 unread message request 2d old pre-cut-off, no reply sent); Reddit verify-human notice still visible 03:18, appeal submitted 2026-12-28, no outcome shown; Facebook Page could not check 03:18 (log-in page with Continue, not clicked, 0 login attempts); TikTok not attempted (CAPTCHA rule); no replies sent"
   },
   "timezone": "Asia/Dubai",
-  "updated_at": "2026-12-29T01:20:00+04:00",
-  "version": "2026-12-29T01:20:00+04:00"
+  "updated_at": "2026-12-29T03:19:00+04:00",
+  "version": "2026-12-29T03:19:00+04:00"
 }
