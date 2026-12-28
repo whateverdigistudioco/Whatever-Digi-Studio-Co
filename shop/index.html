@@ -1195,7 +1195,7 @@ function renderSections(){
  const hotSlugs=['complete-soc-analyst-library','ultimate-everything-bundle','complete-soc-analyst-bundle','career-path-bundle','soc-analyst-masterclass','nwvesj','home-lab-duo','ai-assisted-soc-workflow-toolkit'];
  const hot=hotSlugs.map(s=>products.find(p=>p.slug===s)).filter(Boolean);
  $('#hotGrid').innerHTML=hot.map((p,i)=>shelfCard(p,i,'🔥 Hot pick')).join('');
- $('#newGrid').innerHTML=bySort.slice(0,8).map((p,i)=>shelfCard(p,i,'✨ New arrival')).join('');
+ $('#newGrid').innerHTML=bySort.slice(-8).reverse().map((p,i)=>shelfCard(p,i,'✨ New arrival')).join('');
  const bundles=products.filter(p=>/bundle|collection|library|duo|path/i.test(p.name)).sort((a,b)=>b.priceCents-a.priceCents).slice(0,8);
  $('#bundleGrid').innerHTML=bundles.map((p,i)=>shelfCard(p,i,'◆ Bundle value')).join('');
  const free=[...products.filter(p=>p.priceCents===0),...bySort.filter(p=>p.priceCents>0&&p.priceCents<=999)].slice(0,4);
@@ -1447,7 +1447,7 @@ html[data-wds-design="original-design"] .v5-atlas{display:none!important}
 <option value="original-design">Original Design</option>
 <option value="original-atlas">Original + Atlas Features</option>
 </select></div>
-<script>(function(){var k='wds-design',s=document.getElementById('wds-design');function apply(v){document.documentElement.dataset.wdsDesign=v;s.value=v;try{localStorage.setItem(k,v)}catch(e){}}var v='studio-atlas';try{v=localStorage.getItem(k)||v}catch(e){}apply(v);s.addEventListener('change',function(){apply(s.value)});addEventListener('storage',function(e){if(e.key===k)apply(e.newValue||'studio-atlas')});})();</script>
+<script>(function(){var k='wds-design',s=document.getElementById('wds-design');function apply(v){document.documentElement.dataset.wdsDesign=v;s.value=v;try{localStorage.setItem(k,v)}catch(e){}}var v='studio-atlas';try{v=localStorage.getItem(k)||v;var q=new URLSearchParams(location.search).get('design');if(['studio-atlas','gumroad-default','original-design','original-atlas'].indexOf(q)>-1)v=q}catch(e){}apply(v);s.addEventListener('change',function(){apply(s.value)});addEventListener('storage',function(e){if(e.key===k)apply(e.newValue||'studio-atlas')});})();</script>
 <style id="wds-v9-motions">/* V9 MOTIONS 2026-12-27 all pre-redesign motions */
 html[data-motion="calm"] .card,html[data-motion="calm"] .mini,html[data-motion="calm"] .book-card{animation:wdsFade 1.3s ease both}
 html[data-motion="calm"] .reveal{transform:translateY(10px);transition-duration:1.1s}
@@ -1459,4 +1459,52 @@ html[data-motion="spring"] .btn:hover{transform:translateY(-4px) scale(1.04)}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}html{scroll-behavior:auto}}
 
 html[data-motion="gentle"] .card{animation:wdsFade 1.1s ease both}html[data-motion="kinetic"] .card{animation:wdsSpring .65s ease both}html[data-motion="zoom"] .card:hover{transform:scale(1.02)}html[data-motion="glow"] .btn,html[data-motion="glow"] button{animation:wdsFade 2s ease-in-out infinite alternate}html[data-motion="minimal"] *{animation-duration:.45s!important}html[data-motion="none"] *,html[data-motion="off"] *,html[data-motion="gumroad-default"] *{animation:none!important;transition:none!important}
-</style><script id="wds-v9-motion-script">(function(){try{var v=localStorage.getItem('wds-motion-v9');var sels=document.querySelectorAll('#dsMotion,#motion,select[data-design-key="motion"]');if(v){document.documentElement.dataset.motion=v;sels.forEach(function(s){s.value=v})}sels.forEach(function(s){s.addEventListener('change',function(){document.documentElement.dataset.motion=s.value;try{localStorage.setItem('wds-motion-v9',s.value)}catch(e){}})})}catch(e){}})();</script></body></html>
+</style><script id="wds-v9-motion-script">(function(){try{var v=localStorage.getItem('wds-motion-v9');var sels=document.querySelectorAll('#dsMotion,#motion,select[data-design-key="motion"]');if(v){document.documentElement.dataset.motion=v;sels.forEach(function(s){s.value=v})}sels.forEach(function(s){s.addEventListener('change',function(){document.documentElement.dataset.motion=s.value;try{localStorage.setItem('wds-motion-v9',s.value)}catch(e){}})})}catch(e){}})();</script><style id="wds-v25-4themes-parity">
+/* V25 2026-12-29: website 4 named designs parity with all-links v21.
+   Gumroad Default / Original Design / Studio Atlas (default) / Original + Atlas Features.
+   All colourings/fonts/styles/layouts/motions keep working: design layer only
+   overrides identity when colouring = Current Design, exactly like all-links. */
+:root{--bg-2:var(--bg2);--gold:var(--acc);--gold-bright:var(--acc2);--muted:var(--mut);--on-accent:#171207}
+html[data-wds-design="studio-atlas"] .v5-atlas,html[data-wds-design="original-design"] .v5-atlas,
+html[data-wds-design="original-atlas"] .v5-atlas,html[data-wds-design="gumroad-default"] .v5-atlas{display:block!important}
+/* Original + Original+Atlas: pre-redesign blue-noir identity */
+html[data-wds-design="original-design"][data-theme="current"],html[data-wds-design="original-atlas"][data-theme="current"],
+html[data-wds-design="original-design"]:not([data-theme]),html[data-wds-design="original-atlas"]:not([data-theme]){
+ --bg:#070d1f;--bg2:#0d1730;--card:#0d1730;--acc:#d8b46a;--acc2:#f3d98b;--blue:#5db2ff;
+ --ink:#eef3ff;--mut:#aebdd8;--line:rgba(93,178,255,.38)}
+html[data-wds-design="original-design"] .v5-atlas .box{box-shadow:none!important}
+html[data-wds-design="original-design"] .orb{opacity:.32}
+html[data-wds-design="original-atlas"] .v5-atlas .box{box-shadow:0 22px 60px rgba(0,0,0,.45),0 0 34px color-mix(in srgb,var(--blue) 22%,transparent)!important}
+html[data-wds-design="original-atlas"] .card{border-color:color-mix(in srgb,var(--blue) 45%,transparent)}
+/* Studio Atlas default: atlas glow identity */
+html[data-wds-design="studio-atlas"] .v5-atlas .box{box-shadow:0 22px 60px rgba(0,0,0,.45),0 0 34px color-mix(in srgb,var(--acc) 22%,transparent)}
+/* Gumroad Default: full native look every section; colouring still recolours */
+html[data-wds-design="gumroad-default"][data-theme="current"],html[data-wds-design="gumroad-default"]:not([data-theme]){
+ --bg:#ffffff;--bg2:#ffffff;--card:#ffffff;--acc:#ff90e8;--acc2:#000000;--blue:#000000;
+ --ink:#000000;--mut:#3d3d3d;--line:#000000}
+html[data-wds-design="gumroad-default"] body{background:var(--bg)!important;color:var(--ink)!important}
+html[data-wds-design="gumroad-default"] .orb,html[data-wds-design="gumroad-default"] .marquee{display:none!important}
+html[data-wds-design="gumroad-default"] .card,html[data-wds-design="gumroad-default"] .cat-card,
+html[data-wds-design="gumroad-default"] .trust-cell,html[data-wds-design="gumroad-default"] .review-card,
+html[data-wds-design="gumroad-default"] .design-studio,html[data-wds-design="gumroad-default"] .customizer,
+html[data-wds-design="gumroad-default"] .v5-atlas .box,html[data-wds-design="gumroad-default"] .sheet,
+html[data-wds-design="gumroad-default"] .drawer,html[data-wds-design="gumroad-default"] .contact-card{
+ background:var(--bg2)!important;color:var(--ink)!important;border:1px solid var(--ink)!important;
+ border-radius:4px!important;box-shadow:4px 4px 0 var(--ink)!important;backdrop-filter:none!important}
+html[data-wds-design="gumroad-default"] h1,html[data-wds-design="gumroad-default"] h2{
+ background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;color:var(--ink)!important;animation:none!important}
+html[data-wds-design="gumroad-default"] .btn,html[data-wds-design="gumroad-default"] .chip,
+html[data-wds-design="gumroad-default"] .badge,html[data-wds-design="gumroad-default"] .v5-doors a,
+html[data-wds-design="gumroad-default"] select,html[data-wds-design="gumroad-default"] input{
+ background:var(--bg2)!important;color:var(--ink)!important;border:1px solid var(--ink)!important;border-radius:4px!important;box-shadow:3px 3px 0 var(--ink)}
+html[data-wds-design="gumroad-default"] .btn.primary,html[data-wds-design="gumroad-default"] .announce{
+ background:var(--acc)!important;color:#000!important}
+html[data-wds-design="gumroad-default"] .mut,html[data-wds-design="gumroad-default"] .section-kicker,
+html[data-wds-design="gumroad-default"] .eyebrow{color:var(--mut)!important}
+html[data-wds-design="gumroad-default"] .price{color:var(--ink)!important}
+/* switcher: visible, no overlap mobile+desktop (all-links v16 behaviour) */
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+@media(max-width:640px){#wds-design-switch{left:8px!important;right:8px!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;max-width:none!important;flex-wrap:nowrap!important;padding:7px 10px!important}
+#wds-design-switch select{flex:1 1 auto;min-width:0!important;max-width:none!important}}
+@media(prefers-reduced-motion:reduce){#wds-design-switch{transition:none}}
+</style></body></html>
