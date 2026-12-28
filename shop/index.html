@@ -1507,4 +1507,80 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 @media(max-width:640px){#wds-design-switch{left:8px!important;right:8px!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;max-width:none!important;flex-wrap:nowrap!important;padding:7px 10px!important}
 #wds-design-switch select{flex:1 1 auto;min-width:0!important;max-width:none!important}}
 @media(prefers-reduced-motion:reduce){#wds-design-switch{transition:none}}
-</style></body></html>
+</style><style id="wds-v26-icon-hover-parity">
+/* V26: all-links icon layout + hover highlights parity, all 4 designs.
+   Same values as all-links v18/v19/v21: lift -2/-3px, gold/blue 26% highlight,
+   bright border, showcase card on hover/focus, first-tap on touch. */
+.v5-doors{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.v5-doors a{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;
+ color:color-mix(in srgb,var(--acc2) 76%,var(--ink))!important;
+ border:1px solid color-mix(in srgb,var(--acc) 55%,transparent)!important;border-radius:999px;padding:10px 16px;font-weight:700;
+ background:color-mix(in srgb,var(--acc) 12%,var(--bg2))!important;transition:transform .3s,background .3s,border-color .3s,box-shadow .3s}
+.v5-doors a:hover,.v5-doors a:focus-visible,.v5-doors a.wn-active{transform:translateY(-3px);
+ background:color-mix(in srgb,var(--acc) 26%,var(--bg2))!important;border-color:var(--acc2)!important;
+ box-shadow:0 12px 28px color-mix(in srgb,var(--acc) 30%,transparent)}
+.quicknav a,.chip,.btn{transition:transform .3s,background .3s,border-color .3s,box-shadow .3s,color .3s}
+.quicknav a:hover,.quicknav a:focus-visible,.chip:hover,.chip:focus-visible{transform:translateY(-2px);
+ background:color-mix(in srgb,var(--blue) 26%,var(--bg2))!important;border-color:var(--blue)!important;color:var(--ink)!important}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 12px 28px color-mix(in srgb,var(--acc) 35%,transparent),0 0 0 1px var(--acc)}
+.card,.cat-card,.trust-cell,.review-card{transition:transform .35s,box-shadow .35s,border-color .35s}
+.card:hover,.cat-card:hover,.card:focus-within,.cat-card:focus-visible{transform:translateY(-5px);
+ border-color:var(--acc2)!important;box-shadow:0 24px 50px rgba(0,0,0,.45),0 0 0 1px var(--acc),0 0 28px color-mix(in srgb,var(--acc) 30%,transparent)}
+.card:hover .art img,.cat-card:hover .art img{transform:scale(1.04)}
+.wds-niche-card{position:fixed;z-index:10001;width:min(330px,calc(100vw - 16px));padding:15px 16px 13px;border-radius:18px;
+ border:1px solid color-mix(in srgb,var(--acc) 60%,transparent);
+ background:linear-gradient(155deg,color-mix(in srgb,var(--acc) 14%,var(--bg2)),var(--bg2) 62%);color:var(--ink);
+ box-shadow:0 24px 60px rgba(0,0,0,.55);opacity:0;transform:translateY(10px) scale(.97);pointer-events:none;transition:opacity .28s,transform .28s}
+.wds-niche-card.on{opacity:1;transform:none;pointer-events:auto}
+.wds-niche-card .wn-k{font-size:.64rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--acc2)}
+.wds-niche-card b{display:block;font-family:Georgia,serif;font-size:1.14rem;margin:3px 0 8px}
+.wds-niche-card ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.wds-niche-card li{display:flex;gap:8px;font-size:.86rem;line-height:1.35;color:var(--ink)}
+.wds-niche-card li::before{content:"◆";color:var(--acc);font-size:.55rem}
+.wds-niche-card a.wn-open{display:inline-flex;margin-top:11px;padding:8px 13px;border-radius:999px;
+ background:linear-gradient(100deg,var(--acc2),var(--acc));color:#171207;font-weight:800;font-size:.82rem;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.wds-niche-card a.wn-open:hover{transform:translateY(-2px);box-shadow:0 10px 24px color-mix(in srgb,var(--acc) 35%,transparent)}
+html[data-wds-design="gumroad-default"] .v5-doors a,html[data-wds-design="gumroad-default"] .quicknav a,
+html[data-wds-design="gumroad-default"] .chip{background:#fff!important;color:#000!important;border:1px solid #000!important;border-radius:4px!important;box-shadow:3px 3px 0 #000}
+html[data-wds-design="gumroad-default"] .v5-doors a:hover,html[data-wds-design="gumroad-default"] .v5-doors a.wn-active,
+html[data-wds-design="gumroad-default"] .quicknav a:hover,html[data-wds-design="gumroad-default"] .chip:hover{
+ background:#ff90e8!important;transform:translate(-1px,-1px);box-shadow:4px 4px 0 #000}
+html[data-wds-design="gumroad-default"] .wds-niche-card{background:#fff;color:#000;border:1px solid #000;border-radius:4px;box-shadow:5px 5px 0 #000}
+html[data-wds-design="gumroad-default"] .wds-niche-card a.wn-open{background:#ff90e8;color:#000;border:1px solid #000;border-radius:4px}
+@media(hover:none){.v5-doors a:active,.quicknav a:active,.chip:active,.btn:active{transform:translateY(-2px);
+ background:color-mix(in srgb,var(--acc) 26%,var(--bg2))!important;border-color:var(--acc2)!important}}
+@media(max-width:720px){.v5-doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.v5-doors a{justify-content:center;text-align:center;padding:8px 6px;font-size:13px;line-height:1.2}}
+@media(prefers-reduced-motion:reduce){.v5-doors a,.quicknav a,.chip,.btn,.card,.cat-card,.wds-niche-card{transition:none!important}}
+</style>
+<script id="wds-v26-icon-hover-js">(function(){
+ var H={'design':['Noir Gallery Wall Art','SVG Bundle & color palettes','Creator Color Palette Vault'],
+ 'planners':['Everyday Life Organizer Bundle','Shift Worker Planner','ADHD Daily Reset System'],
+ 'finance':['Bill & Subscription Tracker','Irregular Income Budget','Debt Payoff Tracker'],
+ 'business':['Small Seller Order & Inventory Tracker','Freelancer & creator tools','Resume & career packs'],
+ 'kids-books':['Cozy Coloring Books','Kids learning packs','Printable To-Do Lists for families'],
+ 'cybersecurity':['Complete SOC Analyst Library','SOC playbooks & toolkits','Threat hunting resources'],
+ 'bundles':['Everyday Life Organizer Bundle','Top Niches Mega Bundle','Ultimate Everything Bundle']};
+ var card=document.createElement('div');card.className='wds-niche-card';card.setAttribute('role','tooltip');document.body.appendChild(card);
+ var current=null,hideT=null,tapped=null,touch=matchMedia('(hover:none)').matches;
+ function key(a){try{return new URL(a.href).pathname.replace(/\//g,'')}catch(e){return ''}}
+ function show(a){clearTimeout(hideT);current=a;
+  document.querySelectorAll('.v5-doors a.wn-active').forEach(function(x){x.classList.remove('wn-active')});a.classList.add('wn-active');
+  card.innerHTML='';var k=document.createElement('span');k.className='wn-k';k.textContent='Inside this niche';
+  var b=document.createElement('b');b.textContent=a.textContent.trim();
+  var ul=document.createElement('ul');(H[key(a)]||['Instant download after checkout','Use on tablet, print or desktop']).forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li)});
+  var open=document.createElement('a');open.className='wn-open';open.href=a.href;open.textContent='Open '+a.textContent.trim()+' \u2192';
+  card.append(k,b,ul,open);card.classList.add('on');card.dataset.t=Date.now();
+  var r=a.getBoundingClientRect(),w=card.offsetWidth,h=card.offsetHeight;
+  card.style.left=Math.max(8,Math.min(innerWidth-w-8,r.left+r.width/2-w/2))+'px';
+  card.style.top=(r.bottom+10+h<innerHeight-70?r.bottom+10:Math.max(8,r.top-h-10))+'px';}
+ function hide(){var ht=Date.now();hideT=setTimeout(function(){if(+card.dataset.t>ht)return;card.classList.remove('on');tapped=null;if(current)current.classList.remove('wn-active');current=null},160)}
+ card.addEventListener('mouseenter',function(){clearTimeout(hideT)});card.addEventListener('mouseleave',hide);
+ document.querySelectorAll('.v5-doors a').forEach(function(a){a.setAttribute('aria-haspopup','true');
+  a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('mouseleave',hide);
+  a.addEventListener('focus',function(){show(a)});a.addEventListener('blur',hide);
+  a.addEventListener('click',function(e){if(touch&&tapped!==a){e.preventDefault();tapped=a;show(a)}});});
+ document.addEventListener('click',function(e){if(!e.target.closest('.v5-doors a')&&!e.target.closest('.wds-niche-card'))hide()});
+ addEventListener('scroll',function(){if(current&&!touch)hide()},{passive:true});
+ addEventListener('keydown',function(e){if(e.key==='Escape')hide()});
+})();</script></body></html>
