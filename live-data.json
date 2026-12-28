@@ -1,1 +1,54 @@
-{"blockers": {"browser_watch_2026_12_28_1110": "Cloud browser connection lost 11:16-11:22 Asia/Dubai, no page loaded, 0 login attempts; Etsy/LinkedIn/X/Pinterest/Reddit/Substack/TikTok comments not checked this run. Facebook/Instagram/Threads Chrome-only after 21:00.", "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.", "facebook_instagram_threads": "Chrome-only after 21:00 Dubai; never cloud Facebook.", "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.", "tiktok": "CAPTCHA may block checks; stop and report, never solve by force."}, "brand": "Whatever Digi Studio Co", "links": {"allLinks": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/links/", "gumroad": "https://whateverdigistudioco.gumroad.com", "root": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/", "shop": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop/", "website": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop/"}, "source_note": "Latest verified values only. Updated by existing watch/refresh jobs (07:40 everything, 07:54 Sales, 08:55 Marketing, 2-hourly social/email/sales watch, 23:40 daily report). Never invent values; if a field is null it is not verified live.", "status": {"kdp_vol1_vol2": "rejected 2026-12-28 07:06 Dubai; premium rebuild + appeal decided 2026-12-28", "kdp_vol3_vol4": "submitted 2026-12-28, pending approval", "sentineldesk_client_spaces": 0, "sentineldesk_human_replies_pending": "eShield awaiting reply since 2026-12-23", "social_peak_slots_dubai": ["08:00 Etsy", "13:00 Gumroad", "17:00 Etsy", "19:30 Gumroad", "21:10 Etsy", "22:50 Gumroad video"]}, "store": {"etsy_active_listings": 54, "etsy_ads": "paused/off", "etsy_messages": 0, "etsy_orders": 0, "etsy_reviews": 0, "etsy_sales_usd": 0, "first_100_earned_usd": 0, "first_100_goal_usd": 100, "gumroad_free_downloads": 2, "gumroad_paid_sales_usd": 0, "gumroad_payout_usd": 0, "gumroad_published": 75, "gumroad_review_stars": 5, "gumroad_reviews": 1, "verified_at": "2026-12-28T11:22:00+04:00", "verified_by": "11:10 social/email/sales watch: Gumroad MCP live (75 published, 2 free, $0 paid, no payouts); Etsy last verified 09:10 watch (54 active, 0 orders/messages/reviews) - browser connection lost 11:16-11:22 Dubai, 0 login attempts, Etsy/social not rechecked"}, "timezone": "Asia/Dubai", "updated_at": "2026-12-28T11:22:00+04:00", "version": "2026-12-28T11:22:00+04:00"}
+{
+  "blockers": {
+    "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
+    "facebook_instagram_threads": "Chrome-only after 21:00 Dubai; never cloud Facebook.",
+    "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
+    "reddit_verify_human": "Reddit notice dated 2026-12-21 21:05 Dubai: complete human verification within 7 days or account may be suspended; still visible 2026-12-28 19:15 watch, 7-day window elapsed on its face (~2026-12-28 21:05 Dubai deadline); not actioned, needs owner promptly.",
+    "tiktok": "Not attempted 2026-12-28 19:10 watch per CAPTCHA rule; slider CAPTCHA blocked notifications/comments check 2026-12-28 15:22 Dubai; stopped, not forced.",
+    "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him."
+  },
+  "brand": "Whatever Digi Studio Co",
+  "links": {
+    "allLinks": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/links/",
+    "gumroad": "https://whateverdigistudioco.gumroad.com",
+    "root": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/",
+    "shop": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop/",
+    "website": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop/"
+  },
+  "source_note": "Latest verified values only. Updated by existing watch/refresh jobs (07:40 everything, 07:54 Sales, 08:55 Marketing, 2-hourly social/email/sales watch, 23:40 daily report). Never invent values; if a field is null it is not verified live.",
+  "status": {
+    "kdp_vol1_vol2": "rejected 2026-12-28 07:06 Dubai; premium rebuild + appeal decided 2026-12-28",
+    "kdp_vol3_vol4": "submitted 2026-12-28, pending approval",
+    "sentineldesk_client_spaces": 0,
+    "sentineldesk_human_replies_pending": "eShield awaiting reply since 2026-12-23",
+    "social_peak_slots_dubai": [
+      "08:00 Etsy",
+      "13:00 Gumroad",
+      "17:00 Etsy",
+      "19:30 Gumroad",
+      "21:10 Etsy",
+      "22:50 Gumroad video"
+    ]
+  },
+  "store": {
+    "etsy_active_listings": 59,
+    "etsy_ads": "paused/off",
+    "etsy_messages": 0,
+    "etsy_orders": 0,
+    "etsy_reviews": 0,
+    "etsy_sales_usd": 0,
+    "first_100_earned_usd": 0,
+    "first_100_goal_usd": 100,
+    "gumroad_free_downloads": 2,
+    "gumroad_paid_sales_usd": 0,
+    "gumroad_payout_usd": 0,
+    "gumroad_published": 78,
+    "gumroad_review_stars": 5,
+    "gumroad_reviews": 1,
+    "verified_at": "2026-12-28T19:16:00+04:00",
+    "verified_by": "19:10 social/email/sales watch: Gumroad MCP live ~19:10 Dubai (78 published, 2 free downloads, $0 paid sales, no payouts; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 19:11-19:12 (59 active, 0 sales/orders/messages/reviews, Ads paused/off $0 spend); email 3 accounts no new human sales/leads/SentinelDesk replies since 15:23 (newsletters/automated only); LinkedIn Company inbox/comments empty, Khatija Kubra no reply (latest outgoing 22 Dec); X 1 unread welcome reply from @DPR_994 7h ago, no customer question; Pinterest/Substack no comments needing reply; Reddit no new items, verify-human notice dated 2026-12-21 21:05 Dubai still visible, 7-day window elapsed on its face, needs owner; Facebook/Instagram/Threads not attempted (Chrome-only after 21:00), TikTok not attempted (CAPTCHA rule)"
+  },
+  "timezone": "Asia/Dubai",
+  "updated_at": "2026-12-28T19:16:00+04:00",
+  "version": "2026-12-28T19:16:00+04:00"
+}
