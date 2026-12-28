@@ -1595,4 +1595,57 @@ html[data-wds-design="gumroad-default"] .wds-niche-card a.wn-open{background:#ff
 #wds-design-switch select{min-height:36px;border-radius:999px;padding:6px 10px;max-width:62vw}
 @media(max-width:640px){.nav-controls,.customizer{flex-wrap:wrap!important;overflow:visible!important;padding:10px!important}.dt-btn{padding:6px 9px!important;font-size:12px!important}#wds-design-switch{left:8px!important;right:8px!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;max-width:none!important;flex-wrap:nowrap!important;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.dt-btn{transition:none!important}}
-</style></body></html>
+</style>
+<style id="wds-v28-maincard-parity">
+/* v28 video-audit: all-links main-card parity + visible hover/tap highlights + dropdown closes on scroll */
+.wds-main-card{max-width:1180px;margin:18px auto;padding:18px;border:1px solid rgba(216,180,106,.55);border-radius:28px;background:radial-gradient(700px 320px at 90% 0%,rgba(216,180,106,.22),transparent 60%),radial-gradient(600px 320px at 0% 100%,rgba(94,168,255,.14),transparent 60%),rgba(11,11,18,.92);box-shadow:0 24px 60px rgba(0,0,0,.5);box-sizing:border-box}
+.wds-main-card .design-studio,.wds-main-card .nav-controls,.wds-main-card .customizer{width:100%!important;max-width:100%!important;margin:0 0 16px!important}
+.wds-ds-title{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:#f3d98b;margin:0 0 10px}
+.wds-ds-note{font-size:13px;opacity:.75;margin:10px 0 0}
+.wds-main-card .banner{width:100%;border-radius:22px}
+.wds-main-brand{display:flex;align-items:center;gap:14px;justify-content:center;text-align:center;flex-wrap:wrap;margin:16px 0 4px}
+.wds-main-brand img{width:84px;height:84px;object-fit:contain;border-radius:50%;border:2px solid rgba(216,180,106,.7)}
+.wds-main-brand b{font-size:clamp(28px,5vw,46px);font-family:Georgia,serif;font-weight:600}
+.wds-motto{text-align:center;letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#f3d98b;margin:6px 0 16px}
+.dt-btn,.btn,button,select,.v5-doors a,.quicknav a,.navlinks a,.card,a.card{transition:transform .22s ease,background .22s ease,border-color .22s ease,box-shadow .22s ease,color .22s ease!important}
+.dt-btn:hover,.dt-btn:focus-visible,.dt-btn:active,.dt-btn[aria-expanded="true"],
+.btn:hover,.btn:focus-visible,.btn:active,button:hover,button:focus-visible,button:active,
+select:hover,select:focus-visible,.v5-doors a:hover,.v5-doors a:focus-visible,.v5-doors a:active,
+.quicknav a:hover,.quicknav a:focus-visible,.quicknav a:active,.navlinks a:hover,.navlinks a:focus-visible{
+ transform:translateY(-3px)!important;background:rgba(216,180,106,.28)!important;border-color:#f3d98b!important;color:#fff8e6!important;box-shadow:0 0 0 2px rgba(243,217,139,.55),0 14px 34px rgba(216,180,106,.38)!important;outline:none!important}
+.card:hover,.card:focus-within,a.card:hover{transform:translateY(-5px)!important;border-color:#f3d98b!important;box-shadow:0 0 0 2px rgba(243,217,139,.45),0 20px 44px rgba(216,180,106,.30)!important}
+.dt-pop{border:2px solid #f3d98b!important;box-shadow:0 0 0 2px rgba(243,217,139,.35),0 24px 60px rgba(0,0,0,.55)!important}
+.dt-pop select:hover,.dt-pop select:focus{background:rgba(216,180,106,.28)!important}
+@media(max-width:640px){.wds-main-card{margin:12px;padding:14px;border-radius:22px}.wds-main-brand img{width:64px;height:64px}}
+@media(prefers-reduced-motion:reduce){.dt-btn,.btn,button,select,.card{transition:none!important}}
+</style>
+<script id="wds-v28-maincard-js">(function(){
+function closePops(){document.querySelectorAll('.dt-pop').forEach(function(p){p.hidden=true});document.querySelectorAll('.dt-btn[aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false')});}
+var lastY=window.scrollY;
+addEventListener('scroll',function(){if(Math.abs(window.scrollY-lastY)>8){closePops();lastY=window.scrollY;}},{passive:true,capture:true});
+addEventListener('touchmove',closePops,{passive:true});
+document.addEventListener('click',function(e){if(!e.target.closest('.dt-wrap,.dt-pop'))closePops();},true);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closePops();});
+function build(){
+ var panel=document.querySelector('.nav-controls,.customizer,.design-studio');
+ var atlas=document.querySelector('.v5-atlas');
+ if(!panel||document.querySelector('.wds-main-card'))return;
+ var card=document.createElement('section');card.className='wds-main-card';card.setAttribute('aria-label','Whatever Digi Studio Co main card');
+ var title=document.createElement('p');title.className='wds-ds-title';title.textContent='◆ Design Studio';
+ var note=document.createElement('p');note.className='wds-ds-note';note.textContent='Pick a preset combo, or mix your own — your choice is saved on this device.';
+ var banner=document.querySelector('.hero .banner,header .banner,img.banner');
+ var logo=document.querySelector('nav .logo,header .logo img,.logo img,img.logo');
+ var brand=document.createElement('div');brand.className='wds-main-brand';
+ if(logo){var li=logo.cloneNode(true);li.removeAttribute('class');brand.appendChild(li);}
+ var b=document.createElement('b');b.textContent='Whatever Digi Studio Co';brand.appendChild(b);
+ var motto=document.createElement('p');motto.className='wds-motto';motto.textContent='Create Smarter ◆ Work Better ◆ Go Digital';
+ var anchor=atlas||document.querySelector('nav,header');
+ anchor.parentNode.insertBefore(card,anchor);
+ card.appendChild(title);card.appendChild(panel);card.appendChild(note);
+ if(banner&&banner.tagName==='IMG')card.appendChild(banner);
+ card.appendChild(brand);card.appendChild(motto);
+ if(atlas)card.appendChild(atlas);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(build,50)});else setTimeout(build,50);
+})();</script>
+</body></html>
