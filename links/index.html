@@ -1721,3 +1721,31 @@ footer .brand{text-align:center!important;margin-inline:auto!important}
 </style>
 </body>
 </html>
+
+<style id="wds-v29-four-themes">.dt-btn .wds-theme-check{color:#f3d98b;font-weight:900}.dt-pop .dt-current{font-weight:800;color:#f3d98b!important}</style>
+<script id="wds-v29-four-themes-js">(function(){
+var THEMES=[['studio-atlas','Studio Atlas'],['gumroad-default','Gumroad Default'],['original-design','Original Design'],['original-atlas','Original + Atlas Features']];
+var GUM={'studio-atlas':'studio-atlas-combo','gumroad-default':'gumroad-combo','original-design':'original-combo','original-atlas':'original-atlas-combo'};
+function norm(v){for(var k in GUM)if(GUM[k]===v)return k;return THEMES.some(function(t){return t[0]===v})?v:'studio-atlas';}
+function init(){
+ var preset=document.querySelector('#preset,#dsPreset,#wds-preset');
+ var design=document.getElementById('wds-design');
+ if(!preset)return;
+ var cur=norm(design?design.value:(document.documentElement.dataset.wdsDesign||preset.value));
+ preset.innerHTML=THEMES.map(function(t){return '<option value="'+t[0]+'">'+t[1]+'</option>'}).join('');
+ preset.value=cur;
+ function sync(v,fire){
+   v=norm(v);preset.value=v;
+   document.documentElement.dataset.wdsDesign=v;
+   if(design&&norm(design.value)!==v){design.value=[...design.options].some(function(o){return o.value===v})?v:GUM[v];if(fire)design.dispatchEvent(new Event('change',{bubbles:true}));}
+   var wrap=preset.closest('.dt-wrap');var btn=wrap&&wrap.querySelector('.dt-btn');
+   if(btn){var name=THEMES.filter(function(t){return t[0]===v})[0][1];btn.innerHTML='<span>Themes</span><span class="wds-theme-check">✓ '+name+'</span><span class="dt-caret" aria-hidden="true">▾</span>';btn.classList.add('wds-theme-selected');}
+   var pop=wrap&&wrap.querySelector('.dt-current');if(pop)pop.textContent='✓ '+THEMES.filter(function(t){return t[0]===v})[0][1];
+   try{localStorage.setItem('wds-design',v)}catch(e){}
+ }
+ preset.addEventListener('change',function(){sync(preset.value,true);});
+ if(design)design.addEventListener('change',function(){sync(design.value,false);});
+ sync(cur,false);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,80)});else setTimeout(init,80);
+})();</script>
