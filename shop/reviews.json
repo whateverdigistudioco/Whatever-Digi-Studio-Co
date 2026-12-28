@@ -1,7 +1,16 @@
 {
  "source": "Gumroad verified purchases only",
- "updated": null,
- "count": 0,
- "average": null,
- "reviews": []
+ "updated": "2026-12-28",
+ "count": 1,
+ "average": 5.0,
+ "reviews": [
+  {
+   "slug": "zhvid",
+   "product": "SOC Resume Red Flags Checklist \u2014 Free",
+   "rating": 5,
+   "text": "",
+   "author": "Verified buyer",
+   "date": ""
+  }
+ ]
 }
