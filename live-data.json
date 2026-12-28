@@ -1,12 +1,12 @@
 {
   "blockers": {
     "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
-    "facebook_instagram_threads": "Chrome-only after 21:00 Dubai; never cloud Facebook.",
+    "facebook_instagram_threads": "Instagram/Threads cloud signed-in by owner 2026-12-29 ~01:02-01:14 Dubai, checked no new human items; Facebook showed log-in page with one-tap Continue 01:18-01:20, not clicked (0 login attempts), Page not checked this run; stop at passport/ID/selfie.",
     "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
-    "reddit_verify_human": "Reddit notice dated 2026-12-21 21:05 Dubai: complete human verification within 7 days or account may be suspended; still visible 2026-12-28 23:12-23:30 watch, 7-day window elapsed ~2026-12-28 21:05 Dubai; not actioned, needs owner promptly.",
+    "reddit_verify_human": "Reddit verify-human notice dated 2026-12-21 21:05 Dubai still visible 2026-12-29 01:11-01:17 watch; appeal submitted 2026-12-28, no status change in inbox/notifications; do not post/comment until clears.",
     "tiktok": "Not attempted 2026-12-28 21:10 watch per CAPTCHA rule; slider CAPTCHA blocked notifications/comments check 2026-12-28 15:22 Dubai; stopped, not forced.",
     "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him.",
-    "x_dms": "X Chat shows passcode setup prompt (2026-12-28 23:12-23:30 watch); no passcode created, DMs not checked, no unread badge visible."
+    "x_dms": "X Chat passcode-setup prompt still shown 2026-12-29 01:11-01:17 watch; no passcode created, DMs not checked."
   },
   "brand": "Whatever Digi Studio Co",
   "links": {
@@ -46,10 +46,10 @@
     "gumroad_published": 82,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
-    "verified_at": "2026-12-28T23:30:00+04:00",
-    "verified_by": "23:10 social/email/sales watch: Gumroad MCP live ~23:11 Dubai (82 published, 2 free downloads, $0 paid sales, no payouts; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 23:12-23:30 (59 active, 0 sales/orders/messages/reviews, Ads paused/off $0 spend, last 7d 85 views/53 visits); email 3 accounts no new human sales/leads/SentinelDesk replies since 21:17 (GitLab/ChatGPT promos, CJ/Gelato signup notices, Etsy weekly plan only); LinkedIn Company Page no new comments/messages since 21:17, Khatija Kubra still no reply; X/Pinterest/Substack no new human comments (X DMs not checked: passcode setup prompt, none created, no unread badge); Reddit no new items, verify-human notice dated 2026-12-21 21:05 Dubai still visible, needs owner promptly; Facebook/Instagram/Threads/TikTok not attempted (Chrome-only/CAPTCHA rules); 0 login attempts, no replies sent"
+    "verified_at": "2026-12-29T01:20:00+04:00",
+    "verified_by": "01:10 social/email/sales watch: Gumroad MCP live ~01:11 Dubai (82 published/0 drafts, 2 free downloads, $0 paid sales, no payouts, Discover not eligible, product creation 0/10 left next 2026-12-29 08:12 Dubai; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 01:11-01:17 (59 active, 0 orders/messages/reviews/sales, Ads paused/off $0 spend, last 7d 86 views/53 visits); email 3 accounts no new human sales/leads/SentinelDesk replies since 23:30 (Gelato welcome/link notices 00:17-00:22, Instagram new-login 01:02 and Threads new-login 01:03 Dubai from owner cloud sign-in); LinkedIn Company Page no new comments/messages, 3 new Page visitors ~00:13, Khatija Kubra still no reply since 22 Dec; X/Pinterest/Substack/Instagram/Threads no new human comments/messages since 23:30 (X DMs passcode prompt, none created; Substack subscribers list behind publisher-agreement prompt, not accepted; Instagram 1 unread message request from @digitalplannersforyou 2d old, pre-cut-off, no reply sent); Reddit no new items, verify-human notice 2026-12-21 21:05 Dubai still visible, appeal status unchanged; Facebook Page could not check 01:18-01:20 (log-in page with one-tap Continue, not clicked, 0 login attempts); TikTok not attempted (CAPTCHA rule); no replies sent"
   },
   "timezone": "Asia/Dubai",
-  "updated_at": "2026-12-28T23:30:00+04:00",
-  "version": "2026-12-28T23:30:00+04:00"
+  "updated_at": "2026-12-29T01:20:00+04:00",
+  "version": "2026-12-29T01:20:00+04:00"
 }
