@@ -1,12 +1,12 @@
 {
   "blockers": {
     "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
-    "facebook_instagram_threads": "Instagram/Threads cloud signed-in, checked 2026-12-29 05:15 Dubai no new human items since 03:19 (1 pre-cut-off unread IG message request 3d old, login-attempt alert 4h ago pre-cut-off); Facebook showed log-in/Continue page 05:16, not clicked (0 login attempts), Page not checked this run; stop at passport/ID/selfie.",
+    "facebook_instagram_threads": "Instagram/Threads cloud signed-in, checked 2026-12-29 07:11-07:17 Dubai no new human items since 05:17 (1 pre-cut-off unread IG message request unchanged); Facebook showed log-in/Continue page, not clicked (0 login attempts), Page not checked this run; stop at passport/ID/selfie.",
     "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
-    "reddit_verify_human": "Reddit verify-human notice still visible 2026-12-29 05:15 watch; appeal submitted 2026-12-28, no outcome shown in inbox/notifications; do not post/comment until clears.",
-    "tiktok": "Not attempted 2026-12-29 05:10 watch per CAPTCHA rule; slider CAPTCHA blocked notifications/comments check 2026-12-28 15:22 Dubai; stopped, not forced.",
+    "reddit_verify_human": "Reddit verify-human notice still visible 2026-12-29 07:17 watch; appeal submitted 2026-12-28, no outcome shown in inbox/notifications; do not post/comment until clears.",
+    "tiktok": "Not attempted 2026-12-29 07:10 watch per CAPTCHA rule; slider CAPTCHA blocked notifications/comments check 2026-12-28 15:22 Dubai; stopped, not forced.",
     "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him.",
-    "x_dms": "X Chat passcode-setup prompt still shown 2026-12-29 05:13 watch; no passcode created, DMs not checked."
+    "x_dms": "X Chat passcode-setup prompt still shown 2026-12-29 07:17 watch; no passcode created, DMs not checked."
   },
   "brand": "Whatever Digi Studio Co",
   "links": {
@@ -46,10 +46,10 @@
     "gumroad_published": 82,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
-    "verified_at": "2026-12-29T05:17:00+04:00",
-    "verified_by": "05:10 social/email/sales watch: Gumroad MCP live ~05:11 Dubai (82 published/0 drafts, 2 free downloads, $0 paid sales, no payouts, Discover not eligible, product creation 0/10 left next 2026-12-29 08:12 Dubai; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 05:11-05:12 (59 active, 0 orders/messages unread/reviews/sales, Ads paused/off $0 spend last 30d, last 7d 75 views/49 visits); email 3 accounts no new human sales/leads/SentinelDesk replies since 03:19 (latest 03:17 Udemy promo only); LinkedIn Company Page/X/Pinterest/Substack/Instagram/Threads/Reddit no new human comments/messages since 03:19 (LinkedIn Page inbox empty, Khatija Kubra still no reply since 22 Dec; X DMs passcode prompt, none created; Substack list behind publisher-agreement prompt, not accepted, latest post 3 views/0 likes/0 comments; Instagram 1 unread message request 3d old pre-cut-off, no reply sent); Reddit verify-human notice still visible 05:15, appeal submitted 2026-12-28, no outcome shown; Facebook Page could not check 05:16 (log-in/Continue page, not clicked, 0 login attempts); TikTok not attempted (CAPTCHA rule); no replies sent"
+    "verified_at": "2026-12-29T07:17:00+04:00",
+    "verified_by": "07:10 social/email/sales watch: Gumroad MCP live ~07:11 Dubai (82 published/0 drafts, 2 free downloads, $0 paid sales, no payouts, Discover not eligible, product creation 0/10 left next 2026-12-29 08:12 Dubai; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 07:11-07:17 (59 active, 0 orders/messages/reviews/sales, Ads paused $0 spend last 30d, last 7d 79 views/49 visits/0 orders); email 3 accounts no new human sales/leads/SentinelDesk replies since 05:17 (only LinkedIn newsletter 05:49); LinkedIn Company Page/X/Pinterest/Substack/Instagram/Threads/Reddit no new human comments/messages since 05:17 (LinkedIn Page inbox empty, Khatija Kubra still no reply since 22 Dec; X DMs passcode prompt, none created; Substack subscriber list behind publisher-agreement prompt, not accepted, latest post 0 likes/0 comments, 3 views last 30d; Instagram 1 unread message request unchanged pre-cut-off, no reply sent); Reddit verify-human notice still visible, appeal submitted 2026-12-28, no outcome shown; Facebook Page could not check (log-in/Continue page, not clicked, 0 login attempts); TikTok not attempted (CAPTCHA rule); no replies sent"
   },
   "timezone": "Asia/Dubai",
-  "updated_at": "2026-12-29T05:17:00+04:00",
-  "version": "2026-12-29T05:17:00+04:00"
+  "updated_at": "2026-12-29T07:17:00+04:00",
+  "version": "2026-12-29T07:17:00+04:00"
 }
