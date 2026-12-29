@@ -1740,5 +1740,81 @@
       "fillable-planner"
     ],
     "sortOrder": 1026
+  },
+  {
+    "slug": "nguxc",
+    "name": "Weekly Budget Mini Printable Fillable Spending Log Bills Due Category Limits Spreadsheet A4 US Letter — Whatever Digi Studio Co",
+    "priceCents": 499,
+    "buyUrl": "https://whateverdigistudioco.gumroad.com/l/nguxc",
+    "cover": "https://public-files.gumroad.com/h53aqio0rinojp763y1yq12y5t8o",
+    "niche": "Finance & Budgeting",
+    "domain": "Budget Planners",
+    "featured": false,
+    "summary": "24-page weekly budget mini with spending log, bills due, category limits and spreadsheet with Left-this-week formulas. Fillable A4 + US Letter, low-ink version included.",
+    "tags": [
+      "weekly-budget",
+      "budget-planner",
+      "budget-tracker",
+      "spending-log",
+      "money-planner"
+    ],
+    "sortOrder": 1027
+  },
+  {
+    "slug": "dnxigt",
+    "name": "Gratitude and Sleep Log Mini Printable Fillable Daily Journal Evening Routine A4 US Letter Low Ink — Whatever Digi Studio Co",
+    "priceCents": 499,
+    "buyUrl": "https://whateverdigistudioco.gumroad.com/l/dnxigt",
+    "cover": "https://public-files.gumroad.com/7yvygnhgze93466e0ca05fcsj14f",
+    "niche": "Productivity & Planners",
+    "domain": "Daily Planning & Focus",
+    "featured": false,
+    "summary": "24-page gratitude and sleep log mini: daily gratitude, sleep times and tomorrow's top 3. Fillable A4 + US Letter, low-ink version included.",
+    "tags": [
+      "gratitude-journal",
+      "sleep-log",
+      "daily-journal",
+      "evening-routine",
+      "mindfulness-log"
+    ],
+    "sortOrder": 1028
+  },
+  {
+    "slug": "wgpiyk",
+    "name": "Calm Botanical Wall Art Set 12 Printable Gallery Prints 5x7 8x10 11x14 A4 Instant Download — Whatever Digi Studio Co",
+    "priceCents": 499,
+    "buyUrl": "https://whateverdigistudioco.gumroad.com/l/wgpiyk",
+    "cover": "https://public-files.gumroad.com/6kh3l5inill8jufzatt3urp8g9se",
+    "niche": "Design & Creative",
+    "domain": "Wall Art",
+    "featured": false,
+    "summary": "12 original calm botanical prints in 4 sizes (5x7, 8x10, 11x14, A4) for a gallery wall. Print at home or at a local print shop; frames not included.",
+    "tags": [
+      "botanical-wall-art",
+      "gallery-wall-set",
+      "printable-wall-art",
+      "calm-home-decor",
+      "neutral-wall-art"
+    ],
+    "sortOrder": 1029
+  },
+  {
+    "slug": "qbhqhv",
+    "name": "Planner Stickers and Inserts Mini Printable Label Sheets Bills Habits Appointments A4 US Letter — Whatever Digi Studio Co",
+    "priceCents": 399,
+    "buyUrl": "https://whateverdigistudioco.gumroad.com/l/qbhqhv",
+    "cover": "https://public-files.gumroad.com/uikmsmqvcxmjlfstfzo1rruq3mc8",
+    "niche": "Productivity & Planners",
+    "domain": "Daily Planning & Focus",
+    "featured": false,
+    "summary": "12 printable planner sticker sheets, 288 labels for bills, habits and appointments, plus transparent PNG for digital planners. A4 + US Letter, print and cut at home.",
+    "tags": [
+      "planner-stickers",
+      "printable-stickers",
+      "planner-inserts",
+      "habit-stickers",
+      "printable-labels"
+    ],
+    "sortOrder": 1030
   }
 ]
