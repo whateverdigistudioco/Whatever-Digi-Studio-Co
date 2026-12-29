@@ -1,12 +1,13 @@
 {
   "blockers": {
     "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
-    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in, checked 2026-12-30 01:12-01:17 Dubai; Facebook Page inbox 0, Leads not viewable (Page Contact Terms signature required, nothing signed); Instagram message-requests count not displayed, none opened/accepted; stop at passport/ID/selfie.",
+    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in, checked 2026-12-30 03:16-03:17 Dubai; Facebook Page inbox 0, Leads not viewable (Page Contact Terms signature required, nothing signed); Instagram message-requests count not displayed, none opened/accepted; stop at passport/ID/selfie.",
     "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
-    "reddit_verify_human": "Reddit verify-human notice still visible 2026-12-30 01:12-01:17 watch (notice dated 21 Dec); appeal submitted 2026-12-28, no outcome shown; do not post/comment until clears.",
-    "tiktok": "TikTok activity/messages checked 2026-12-30 01:12-01:17 watch (1 new like ~00:17, no new comments/messages), then slider CAPTCHA on profile, stopped immediately, 0 login attempts, no retry; follower/like counts not verified.",
+    "reddit_verify_human": "Reddit verify-human notice still visible 2026-12-30 03:18-03:19 watch (notice dated 21 Dec); appeal submitted 2026-12-28, no outcome shown; do not post/comment until clears.",
+    "supabase_sentineldesk_pause": "Supabase email 2026-12-30 02:34 Dubai: SentinelDesk project scheduled to be paused in near future for >7 days insufficient activity; not currently paused; if paused, unpause from dashboard within 1 year; Pro upgrade prevents automatic pausing. Owner decision/activity needed, no upgrade made (free only).",
+    "tiktok": "TikTok activity/comments/messages checked 2026-12-30 03:18 watch, no CAPTCHA; latest like ~3h before check (pre-cut-off), no new comments/messages since 01:18.",
     "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him.",
-    "x_dms": "X DMs passcode-gated 2026-12-30 01:12-01:17 watch (Create a passcode prompt); nothing entered, DMs not checked."
+    "x_dms": "X DMs passcode-gated 2026-12-30 03:14-03:15 watch (Create a passcode prompt); nothing entered, DMs not checked."
   },
   "brand": "Whatever Digi Studio Co",
   "links": {
@@ -46,10 +47,10 @@
     "gumroad_published": 88,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
-    "verified_at": "2026-12-30T01:18:00+04:00",
-    "verified_by": "01:10 social/email/sales watch (run 01:10-01:18 Dubai, cut-off 2026-12-29 23:15): Gumroad MCP live ~01:11 (88 published/88 total, 2 free downloads, $0 paid, no payouts, Discover not eligible, product creation 4/10 remaining; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 01:12-01:17 (59 active, 0 orders/messages/reviews/sales, Ads paused/off 0 spend/views/clicks/orders last 30d, 7d 79 views/53 visits); email 3 accounts no new human sales/leads/SentinelDesk replies since 23:15 (only automated: Udemy 23:29 LinkedIn newsletter/23:53/00:16, Gelato promo 00:22); LinkedIn Company Page/X/Pinterest/Substack/Instagram/Threads/Facebook Page/TikTok activity/Reddit no new human items needing reply since 23:15 (already signed in, 0 login attempts; LinkedIn automated impressions, Khatija Kubra still no reply since 22 Dec, X DMs passcode-gated not entered, Facebook inbox 0, Facebook Leads not viewable - Page Contact Terms signature required, nothing signed, Instagram requests count not displayed/not opened, TikTok 1 new like ~00:17 then slider CAPTCHA on profile stopped, Reddit verify-human unchanged no appeal outcome); no replies sent"
+    "verified_at": "2026-12-30T03:19:00+04:00",
+    "verified_by": "03:10 social/email/sales watch (run 03:11-03:19 Dubai, cut-off 2026-12-30 01:18): Gumroad MCP live ~03:11 (88 published/88 total, 2 free downloads, $0 paid, no payouts, Discover not eligible, product creation 4/10 remaining; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 03:12-03:13 (59 active, 0 orders/messages/reviews/sales, Ads paused/off 0 spend/views/clicks/orders last 30d, 7d 79 views/53 visits); email 3 accounts no new human sales/leads/SentinelDesk replies since 01:18 (automated LinkedIn newsletter 01:46; Supabase notice 02:34 SentinelDesk project scheduled to be paused for >7d low activity, not yet paused, unpause within 1yr if paused, Pro prevents - owner decision); LinkedIn Company Page/X/Pinterest/Substack/Instagram/Threads/Facebook Page/TikTok/Reddit no new human items needing reply since 01:18 (already signed in, 0 login attempts; Khatija Kubra still no reply since 22 Dec, X DMs passcode-gated not entered, Facebook inbox 0, Facebook Leads not viewable - Page Contact Terms signature required, nothing signed, Instagram requests count not displayed/not opened, TikTok no CAPTCHA latest like ~3h before check pre-cut-off no new comments/messages, Reddit verify-human notice dated 21 Dec still shown no appeal outcome); no replies sent"
   },
   "timezone": "Asia/Dubai",
-  "updated_at": "2026-12-30T01:18:00+04:00",
-  "version": "2026-12-30T01:18:00+04:00"
+  "updated_at": "2026-12-30T03:19:00+04:00",
+  "version": "2026-12-30T03:19:00+04:00"
 }
