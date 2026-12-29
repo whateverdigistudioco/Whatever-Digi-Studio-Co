@@ -1,12 +1,12 @@
 {
   "blockers": {
     "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
-    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in, checked 2026-12-29 19:23-19:29 Dubai; Facebook already signed in as Page (0 login attempts), no new human items, inbox empty; Instagram message requests still 2, none opened/accepted; stop at passport/ID/selfie.",
+    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in, checked 2026-12-29 23:11-23:14 Dubai; Facebook Page inbox 0, Leads not viewable (Page Contact Terms signature required, nothing signed); Instagram message-requests count not displayed, none opened/accepted; stop at passport/ID/selfie.",
     "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
-    "reddit_verify_human": "Reddit verify-human notice still visible 2026-12-29 19:29 watch (notice dated 21 Dec); appeal submitted 2026-12-28, no outcome shown; do not post/comment until clears.",
-    "tiktok": "TikTok already signed in, checked 2026-12-29 19:23-19:29 Dubai no challenge, no new human items; do not attempt login/CAPTCHA if challenge returns.",
+    "reddit_verify_human": "Reddit verify-human notice still visible 2026-12-29 23:14 watch (notice dated 21 Dec); appeal submitted 2026-12-28, no outcome shown; do not post/comment until clears.",
+    "tiktok": "TikTok CAPTCHA puzzle appeared 2026-12-29 23:11-23:14 watch, stopped immediately, 0 login attempts, no retry; comments not checked this run.",
     "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him.",
-    "x_dms": "X DMs not opened 2026-12-29 19:29 watch; DMs not checked."
+    "x_dms": "X DMs not opened 2026-12-29 23:14 watch; DMs not checked."
   },
   "brand": "Whatever Digi Studio Co",
   "links": {
@@ -46,10 +46,10 @@
     "gumroad_published": 88,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
-    "verified_at": "2026-12-29T19:29:00+04:00",
-    "verified_by": "19:10 social/email/sales watch (run 19:21-19:29 Dubai, cut-off 13:02): Gumroad MCP live ~19:22 (88 published/0 drafts, 2 free downloads, $0 paid, no payouts, Discover not eligible, product creation 0/10 left next 2026-12-29 20:36 Dubai; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 19:23-19:29 (59 active, 0 orders/messages/reviews/sales, Ads paused $0 spend last 30d, 79 views/53 visits last 7d); email 3 accounts no new human sales/leads/SentinelDesk replies since 13:02 (only automated/promo: LinkedIn/Udemy/Indeed/Etsy promos, Substack verification-code emails 17:35+17:47 from own slot work, expired); LinkedIn Company Page/X/Pinterest/Substack/Instagram/Threads/Facebook Page/TikTok no new human items since 13:02 (all already signed in, 0 login attempts; Instagram message requests still 2, none opened/accepted; Facebook Page inbox empty, latest notification automated ~8h before check; Khatija Kubra still no reply since 22 Dec; X DMs not opened); Reddit verify-human notice unchanged (dated 21 Dec), no appeal outcome shown; no replies sent"
+    "verified_at": "2026-12-29T23:15:00+04:00",
+    "verified_by": "23:10 social/email/sales watch (run 23:10-23:15 Dubai, cut-off 19:29): Gumroad MCP live ~23:11 (88 published/88 total, 2 free downloads, $0 paid, no payouts, Discover not eligible, product creation 4/10 remaining; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 23:11-23:14 (59 active, 0 orders/messages/reviews/sales, Ads paused/off 0 views/clicks/orders last 30d); email 3 accounts no new human sales/leads/SentinelDesk replies since 19:29 (only automated: Udemy 23:03, WellDone TikTok promo 21:27, Facebook new-device login alert near Dubai 21:33 - owner to confirm it was him); LinkedIn Company Page/X/Pinterest/Substack/Threads/Facebook Page no new human items since 19:29 (already signed in, 0 login attempts; LinkedIn 373 impressions +1 follower automated, Khatija Kubra still no reply since 22 Dec, X DMs not opened, Facebook inbox 0, Facebook Leads not viewable - Page Contact Terms signature required, nothing signed); Instagram automated aadit.yaai 'Sent you a message' ~1h before check and Sanjar Nai-Chien attachment in inbox ~1h before check not opened, message-requests count not displayed/not opened (previously 2, unverified this run); TikTok NOT checked - CAPTCHA puzzle appeared, stopped immediately, 0 login attempts, no retry; Reddit verify-human notice unchanged (dated 21 Dec), no appeal outcome shown; no replies sent"
   },
   "timezone": "Asia/Dubai",
-  "updated_at": "2026-12-29T19:29:00+04:00",
-  "version": "2026-12-29T19:29:00+04:00"
+  "updated_at": "2026-12-29T23:15:00+04:00",
+  "version": "2026-12-29T23:15:00+04:00"
 }
