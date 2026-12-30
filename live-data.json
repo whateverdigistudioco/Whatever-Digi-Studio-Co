@@ -1,14 +1,14 @@
 {
   "blockers": {
     "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
-    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in, checked 2026-12-30 21:32-21:38 Dubai; Facebook Business Suite inbox no messages, no new notifications; Instagram newest notification/DM 23h before check; Threads formifydigital welcome 19:49 replied 21:38; stop at passport/ID/selfie.",
+    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in, checked 2026-12-30 23:1x Dubai; Facebook Business Suite inbox/comments empty, no new notifications; Instagram newest notification/DM 29 Dec; Threads formifydigital welcome 19:49 already replied 21:38; stop at passport/ID/selfie.",
     "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
-    "linkedin": "LinkedIn signed in via existing cloud session checked 2026-12-30 21:3x Dubai (0 login attempts, no credentials entered); Company Page inbox no messages, Khatija Kubra still no reply since 22 Dec.",
-    "reddit_verify_human": "Reddit cloud signed in checked 2026-12-30 21:3x Dubai; verify-human notice dated 21 Dec still newest notification, no new inbox items; check already-open cloud session before saying held; post only rules-first.",
+    "linkedin": "LinkedIn signed in via existing cloud session checked 2026-12-30 23:1x Dubai (0 login attempts); Company Page inbox empty, one Page post like ~22:37 (Jassim H., reaction only), Khatija Kubra still no reply since 22 Dec.",
+    "reddit_verify_human": "Reddit cloud signed in checked 2026-12-30 23:1x Dubai; verify-human notice dated 21 Dec still sole notification, chat empty; check already-open cloud session before saying held; post only rules-first.",
     "supabase_sentineldesk_pause": "Supabase email 2026-12-30 02:34 Dubai: SentinelDesk project scheduled to be paused in near future for >7 days insufficient activity; not currently paused; if paused, unpause from dashboard within 1 year; Pro upgrade prevents automatic pausing. Owner decision/activity needed, no upgrade made (free only).",
-    "tiktok": "TikTok profile showed signed in 2026-12-30 21:3x Dubai but slider CAPTCHA appeared; stopped without attempting, messages/activity unverified this run; check already-open cloud session before saying blocked.",
+    "tiktok": "TikTok slider CAPTCHA appeared immediately 2026-12-30 23:1x Dubai; stopped without solving or attempting login, messages/activity unverified this run; check already-open cloud session before saying blocked.",
     "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him.",
-    "x_dms": "X DMs not entered 2026-12-30 21:3x Dubai watch (passcode-gated); notifications newest 17h before check, mentions newest 28 Dec, no passcode entered/created."
+    "x_dms": "X DMs not entered 2026-12-30 23:1x Dubai watch (passcode-gated); notifications newest ~04:15 that day (automated), mentions newest 28 Dec, no passcode entered/created."
   },
   "brand": "Whatever Digi Studio Co",
   "links": {
@@ -37,7 +37,7 @@
       "22:50 Gumroad video"
     ],
     "social_slot1_2026_12_30": "Live 6/8 08:00 Etsy-only BND-007: Instagram/Threads/Facebook Page/LinkedIn/X/Pinterest Pin1; TikTok/Substack parked that slot, Reddit held that slot. URLs in POST_LOG.",
-    "substack_tuesday_article": "Live 2026-12-30 05:07 Dubai: 'Budget on your baseline, not your best month'; checked 21:3x latest post 3 views/0 likes/0 comments"
+    "substack_tuesday_article": "Live 2026-12-30 05:07 Dubai: 'Budget on your baseline, not your best month'; checked 23:1x 3 views/0 likes/0 comments, no new subscribers, then Substack Too Many Requests on further dashboard browsing"
   },
   "store": {
     "etsy_active_listings": 65,
@@ -54,10 +54,10 @@
     "gumroad_published": 95,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
-    "verified_at": "2026-12-30T21:39:00+04:00",
-    "verified_by": "21:10 social/email/sales watch (run 21:31-21:39 Dubai, cut-off 15:16): Gumroad MCP 95 published/95 total, $0 paid, 2 free downloads latest 2026-12-27, no payouts, Discover not eligible, creation 3/10 remaining, reviews 1x5-star last verified earlier; Etsy browser 65 active, 0 orders/messages/reviews/sales USD 0, Ads paused, 7d 65 views/47 visits; email 3 accounts since 15:16 no new human sales/leads/SentinelDesk replies, NEW Kindle Content Review 21:26 upheld Vol.1+2 rejection (Case #53843464, no specific reason), rest automated newsletters/promos; social 0 login attempts: Threads formifydigital welcome reply 19:49 replied 21:38, Instagram/Threads/Facebook Page/LinkedIn (signed in via existing session, Khatija Kubra still no reply, Company Page inbox empty)/X (DMs passcode-gated)/Pinterest/Substack (article 3 views/0 likes/0 comments)/Reddit (verify-human 21 Dec notice still shown) no other new human items; TikTok slider CAPTCHA 21:3x stopped, messages/activity unverified this run"
+    "verified_at": "2026-12-30T23:18:00+04:00",
+    "verified_by": "23:10 social/email/sales watch (run 23:10-23:18 Dubai, cut-off 21:39): Gumroad MCP 95 published/95 total, $0 paid, 2 free downloads latest 2026-12-27, no payouts, Discover not eligible, creation 3/10 remaining, reviews 1x5-star last verified earlier; Etsy browser 65 active, 0 orders/messages/reviews/sales USD 0, Ads paused; email 3 accounts since 21:39 only LinkedIn newsletter 22:56, no new human sales/leads/SentinelDesk replies (eShield still awaiting, Khatija Kubra still no reply); social 0 login attempts, no replies sent (no new human items): Instagram/Threads (formifydigital 19:49 already replied 21:38)/Facebook Page inbox+notifications empty/LinkedIn Company Page inbox empty, one Page post like ~22:37 by Jassim H. (reaction only)/X (DMs not entered)/Pinterest/Substack (article 3 views/0 likes/0 comments, then Too Many Requests)/Reddit (verify-human 21 Dec notice still sole notification) nothing else new; TikTok slider CAPTCHA 23:1x stopped unsolved, messages/activity unverified this run"
   },
   "timezone": "Asia/Dubai",
-  "updated_at": "2026-12-30T21:39:00+04:00",
-  "version": "2026-12-30T21:39:00+04:00"
+  "updated_at": "2026-12-30T23:18:00+04:00",
+  "version": "2026-12-30T23:18:00+04:00"
 }
