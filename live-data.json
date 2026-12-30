@@ -1,14 +1,13 @@
 {
   "blockers": {
     "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
-    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in, checked 2026-12-30 05:15-05:17 Dubai; Facebook Page inbox 0, Leads not opened/signed; Instagram message-requests count not displayed, none opened/accepted; stop at passport/ID/selfie.",
+    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in, checked 2026-12-30 07:12-07:13 Dubai; Facebook Page inbox 0 messages, Leads blocked behind unsigned Lead Ads Terms (not signed); Instagram/Threads message-request counts not displayed, none opened/accepted; stop at passport/ID/selfie.",
     "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
-    "oracle_passcode_20261230_0353": "Oracle one-time passcode email 2026-12-30 03:53 Dubai, unconfirmed - owner to confirm it was him.",
-    "reddit_verify_human": "Reddit verify-human notice still visible 2026-12-30 05:17 watch (notice dated 21 Dec); appeal submitted 2026-12-28, no outcome shown; do not post/comment until clears.",
+    "reddit_verify_human": "Reddit verify-human notice still visible 2026-12-30 07:15 watch (notice dated 21 Dec 21:05 GMT+4); no appeal outcome visible; do not post/comment until clears.",
     "supabase_sentineldesk_pause": "Supabase email 2026-12-30 02:34 Dubai: SentinelDesk project scheduled to be paused in near future for >7 days insufficient activity; not currently paused; if paused, unpause from dashboard within 1 year; Pro upgrade prevents automatic pausing. Owner decision/activity needed, no upgrade made (free only).",
-    "tiktok": "TikTok slider CAPTCHA appeared 2026-12-30 05:17 Dubai watch after profile loaded signed in; stopped immediately, activity/comments/messages not checked, no login attempt.",
+    "tiktok": "TikTok slider CAPTCHA appeared 2026-12-30 07:15 Dubai watch after profile header loaded signed in; stopped immediately, activity/comments/messages not checked, no login/CAPTCHA attempt.",
     "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him.",
-    "x_dms": "X DMs passcode-gated 2026-12-30 05:14 watch (Create a passcode prompt); nothing entered, DMs not checked."
+    "x_dms": "X DMs not entered 2026-12-30 07:13-07:14 watch; DM count not displayed in notifications view, no passcode entered (passcode-gated at 05:14 watch)."
   },
   "brand": "Whatever Digi Studio Co",
   "links": {
@@ -20,9 +19,9 @@
   },
   "source_note": "Latest verified values only. Updated by existing watch/refresh jobs (07:40 everything, 07:54 Sales, 08:55 Marketing, 2-hourly social/email/sales watch, 23:40 daily report). Never invent values; if a field is null it is not verified live.",
   "status": {
-    "gumroad_pending_publishes": "DONE verified 2026-12-30 05:11 Dubai: Gumroad 92 published/92 total (was 88 at 03:19); product creation 0/10 remaining, next available 2026-12-30T04:22:43Z (08:22 Dubai).",
+    "gumroad_pending_publishes": "DONE verified 2026-12-30 07:11 Dubai: Gumroad 92 published/92 total; product creation 0/10 remaining, next available 2026-12-30T04:22:43Z (08:22 Dubai).",
     "kdp_vol1_vol2": "rejected 2026-12-28 07:06 Dubai; premium rebuild + appeal decided 2026-12-28",
-    "kdp_vol3_vol4": "submitted 2026-12-28, pending approval",
+    "kdp_vol3_vol4": "REJECTED 2026-12-30 07:05 Dubai: Kindle Content Review email rejected Vol.3 Calm & Happy (PRI-R0TD074B5S1) and Vol.4 Cozy Little Life (PRI-GEVP0BZ0E6S), 'might result in a disappointing customer experience', no specific fix; reply/appeal decision needed, none sent this watch",
     "sentineldesk_client_spaces": 0,
     "sentineldesk_human_replies_pending": "eShield awaiting reply since 2026-12-23",
     "social_peak_slots_dubai": [
@@ -33,7 +32,7 @@
       "21:10 Etsy",
       "22:50 Gumroad video"
     ],
-    "substack_tuesday_article": "Live 2026-12-30 05:07 Dubai: 'Budget on your baseline, not your best month', 1 view, 0 likes, 0 comments, paid subscribers 0 (checked 05:15)."
+    "substack_tuesday_article": "Live 2026-12-30 05:07 Dubai: 'Budget on your baseline, not your best month'; dashboard 07:14 showed 2 total subscribers (0 paid), 30-day views 18, latest displayed post 3 views/0 likes/0 comments; Posts list then returned Too Many Requests"
   },
   "store": {
     "etsy_active_listings": 59,
@@ -50,10 +49,10 @@
     "gumroad_published": 92,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
-    "verified_at": "2026-12-30T05:18:00+04:00",
-    "verified_by": "05:10 social/email/sales watch (run 05:10-05:18 Dubai, cut-off 2026-12-30 03:19): Gumroad MCP live ~05:11 (92 published/92 total, up from 88, 2 free downloads, $0 paid, no payouts, Discover not eligible, product creation 0/10 remaining next available 2026-12-30T04:22:43Z; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 05:12-05:14 (59 active, 0 orders/messages/reviews/sales, Ads paused, 7d 63 views/45 visits); email 3 accounts no new human sales/leads/SentinelDesk replies since 03:19 (automated Substack shareable-assets 05:07 + verification-code 04:57, InkMotion promo 04:00, Oracle one-time passcode 03:53 unconfirmed - owner to confirm it was him, outbound SentinelDesk follow-ups seen 05:04-05:06); LinkedIn/X/Pinterest/Substack/Instagram/Threads/Facebook Page no new human items needing reply since 03:19 (already signed in, 0 login attempts; Khatija Kubra still no reply since 22 Dec, X DMs passcode-gated not entered, Facebook inbox 0, Instagram requests count not displayed/not opened, Substack Tuesday article 'Budget on your baseline, not your best month' live 05:07 1 view 0 likes/comments paid subs 0); TikTok CAPTCHA slider at 05:17 stopped, comments/messages not checked; Reddit verify-human notice dated 21 Dec still shown no appeal outcome; no replies sent"
+    "verified_at": "2026-12-30T07:16:00+04:00",
+    "verified_by": "07:10 social/email/sales watch (run 07:10-07:16 Dubai, cut-off 2026-12-30 05:18): Gumroad MCP live ~07:11 (92 published/92 total, 2 free downloads latest 2026-12-27, $0 paid, no payouts, Discover not eligible, product creation 0/10 remaining next available 2026-12-30T04:22:43Z; reviews 1x5-star last verified earlier, not rechecked via MCP); Etsy browser 07:11 (59 active, 0 orders/messages/reviews/sales, Ads paused, 7d 63 views/45 visits); email 3 accounts: NEW Kindle Content Review 07:05 rejecting KDP Vol.3 Calm & Happy + Vol.4 Cozy Little Life (disappointing customer experience, no specific fix, no reply sent), EPROLO account-manager/welcome 05:30 automated, Duolingo/Udemy/Proton notices 05:50-06:17, outbound SentinelDesk follow-ups 05:04-05:21, no new human sales/leads/SentinelDesk replies since 05:18; LinkedIn/X/Pinterest/Substack/Instagram/Threads/Facebook Page no new human items needing reply since 05:18 (0 login attempts; LinkedIn repost notification ~06:15 only, Facebook inbox 0/Leads terms unsigned, Instagram/Threads requests count not displayed/not opened, Substack 2 subs 0 paid); TikTok CAPTCHA slider 07:15 stopped, comments/messages not checked; Reddit verify-human notice dated 21 Dec still shown no appeal outcome; no replies sent"
   },
   "timezone": "Asia/Dubai",
-  "updated_at": "2026-12-30T05:18:00+04:00",
-  "version": "2026-12-30T05:18:00+04:00"
+  "updated_at": "2026-12-30T07:16:00+04:00",
+  "version": "2026-12-30T07:16:00+04:00"
 }
