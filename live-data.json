@@ -1,13 +1,13 @@
 {
   "blockers": {
     "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
-    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in, checked 2026-12-30 09:13-09:14 Dubai; Facebook Business Suite inbox no messages, Leads blocked behind unsigned Lead Ads Terms (not signed, from earlier check); Instagram Requests 'No requests yet', Threads Requests 'No requests yet'; stop at passport/ID/selfie.",
+    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in, checked 2026-12-30 13:17-13:19 Dubai; Facebook Business Suite inbox no messages, Leads blocked behind unsigned Lead Ads Terms (not signed, from earlier check); Instagram Requests 'No message requests', Threads Requests 'No requests'; stop at passport/ID/selfie.",
     "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
     "reddit_verify_human": "Reddit cloud signed in usable verified 2026-12-30 13:18 Dubai; composer opens no block; verify-human notice (21 Dec) still in notifications, appeal outcome not visible, 1 post removed. Check already-open cloud session before saying held; post only rules-first.",
     "supabase_sentineldesk_pause": "Supabase email 2026-12-30 02:34 Dubai: SentinelDesk project scheduled to be paused in near future for >7 days insufficient activity; not currently paused; if paused, unpause from dashboard within 1 year; Pro upgrade prevents automatic pausing. Owner decision/activity needed, no upgrade made (free only).",
-    "tiktok": "TikTok cloud signed in usable verified 2026-12-30 13:17 Dubai; slider CAPTCHA cleared in that check, upload/analytics verified. Check already-open cloud session before saying blocked.",
+    "tiktok": "TikTok checked 2026-12-30 13:20-13:21 Dubai already signed in, no CAPTCHA shown; Messages 'No messages yet', activity only system notice dated 27 Dec; cloud signed-in usable verified 13:17 that day. Check already-open cloud session before saying blocked.",
     "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him.",
-    "x_dms": "X DMs not entered 2026-12-30 09:15 Dubai watch; notifications newest 5h ago (system/suggested, before cut-off), no passcode entered."
+    "x_dms": "X DMs not entered 2026-12-30 13:19 Dubai watch (passcode-gated); notifications newest 9h before check, mentions newest 28 Dec, no passcode entered/created."
   },
   "brand": "Whatever Digi Studio Co",
   "links": {
@@ -36,10 +36,10 @@
       "22:50 Gumroad video"
     ],
     "social_slot1_2026_12_30": "Live 6/8 08:00 Etsy-only BND-007: Instagram/Threads/Facebook Page/LinkedIn/X/Pinterest Pin1; TikTok/Substack parked that slot, Reddit held that slot. URLs in POST_LOG.",
-    "substack_tuesday_article": "Live 2026-12-30 05:07 Dubai: 'Budget on your baseline, not your best month'; checked 09:15-09:16 latest post 3 views/0 likes/0 comments, new subscribers '-'; earlier 07:14 dashboard showed 2 total subscribers (0 paid), 30-day views 18"
+    "substack_tuesday_article": "Live 2026-12-30 05:07 Dubai: 'Budget on your baseline, not your best month'; checked 13:20 latest post 3 views/0 likes/0 comments; earlier 07:14 dashboard showed 2 total subscribers (0 paid), 30-day views 18"
   },
   "store": {
-    "etsy_active_listings": 59,
+    "etsy_active_listings": 65,
     "etsy_ads": "paused/off",
     "etsy_messages": 0,
     "etsy_orders": 0,
@@ -53,10 +53,10 @@
     "gumroad_published": 94,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
-    "verified_at": "2026-12-30T13:20:00+04:00",
-    "verified_by": "2026-12-30 13:20 Dubai Spaces real-time update: Gumroad MCP live-verified 94 published/94 total (imports 16 Quiet Momentum + 17 Next Chapter Atlas live), product creation 1/10 remaining, $0 paid, 2 free, 1x5-star earlier; Etsy 59 active/0 orders last verified 09:11; TikTok cloud signed in usable 13:17 (CAPTCHA cleared, upload/analytics verified, 8 followers/63 likes, 9.8K views 7d); Reddit cloud signed in usable 13:18 (composer opens, verify-human notice still in notifications, appeal outcome not visible); Slot1 08:00 Etsy live 6/8; outreach 10/10 cap; KDP Vol3+4 rejected 07:05; physical 0 products warehouse-only no POD; 48 products built QA-passed unpublished"
+    "verified_at": "2026-12-30T13:22:00+04:00",
+    "verified_by": "13:10 social/email/sales watch (run 13:15-13:22 Dubai, cut-off 09:17): Gumroad MCP 94 published/94 total (imports 16-17 live), $0 paid, 2 free downloads latest 2026-12-27, no payouts, Discover not eligible, creation 1/10 remaining, reviews 1x5-star last verified earlier; Etsy browser ~13:17 65 active, 0 orders/messages/reviews/sales USD 0, Ads paused, 7d 68 views/45 visits; email 3 accounts since 09:17 no new human sales/leads/SentinelDesk replies (automated LinkedIn job alerts 10:17+12:17, TradingView 11:36, Gumroad page-added 10:07 own work, CJ consultation reply email 10:00 recapping 29 Dec chat: China-warehouse only/no CE docs for checked SKUs); Instagram/Threads/Facebook Page/LinkedIn/X/Pinterest/Substack/TikTok/Reddit no new human items needing reply since 09:17, 0 login attempts, no replies sent, Khatija Kubra still no reply, X DMs passcode-gated not entered, TikTok no CAPTCHA/messages none, Reddit verify-human notice dated 21 Dec still shown; Substack article 3 views/0 likes/0 comments"
   },
   "timezone": "Asia/Dubai",
-  "updated_at": "2026-12-30T13:20:00+04:00",
-  "version": "2026-12-30T13:20:00+04:00"
+  "updated_at": "2026-12-30T13:22:00+04:00",
+  "version": "2026-12-30T13:22:00+04:00"
 }
