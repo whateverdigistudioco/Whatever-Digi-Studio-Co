@@ -1,14 +1,14 @@
 {
   "blockers": {
     "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
-    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in checked 2026-12-31 07:1x Dubai (0 login attempts); Instagram speedy_devv automated freebie DM 06:26 not replied, message requests none; Threads activity newest 30 Dec 19:49, messages/requests empty; Facebook Business Suite inbox no conversations requiring action, comments newest 22 Dec, no new notifications; stop at passport/ID/selfie.",
+    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in checked 2026-12-31 09:11-09:20 Dubai (0 login attempts); Instagram notifications newest today 7h ago automated freebie, no comment notifications, speedy_devv attachment DM rounded 2h ago unopened/unreplied, requests none; Threads activity newest 30 Dec 19:49, messages/requests empty; Facebook Business Suite inbox no messages, comments newest 22 Dec, no notifications; stop at passport/ID/selfie.",
     "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
-    "linkedin": "LinkedIn cloud session dropped to sign-in screen mid-check 2026-12-31 07:1x Dubai when opening Messaging (0 login attempts); personal notifications checked before drop: Khatija Kubra no reply seen, Mithun Moolakkal notification only ~6h ago; Company Page inbox/notifications and personal messages not verified this run. Owner/cloud re-sign-in may be needed; do not retry login blindly.",
-    "reddit_verify_human": "Reddit cloud signed in checked 2026-12-31 07:1x Dubai; verify-human notice dated 21 Dec sole notification, chat empty; check already-open cloud session before saying held; post only rules-first.",
+    "linkedin": "LinkedIn cloud signed-in checked 2026-12-31 09:11-09:20 Dubai (0 login attempts); Company Page reaction ~08:28 Dubai, Page inbox no messages; personal notifications newest 1 day ago, messages newest 6h ago reaction not from named leads; Khatija Kubra no reply (22 Dec outbound only), Mithun Moolakkal no conversation/reply found.",
+    "reddit_verify_human": "Reddit cloud signed in checked 2026-12-31 09:11-09:20 Dubai; verify-human notice 21 Dec 21:05 sole notification, chat empty, no verification attempted; owner already directed leave verification, genuine comments only no promo links.",
     "supabase_sentineldesk_pause": "Supabase email 2026-12-30 02:34 Dubai: SentinelDesk project scheduled to be paused in near future for >7 days insufficient activity; not currently paused; if paused, unpause from dashboard within 1 year; Pro upgrade prevents automatic pausing. Owner decision/activity needed, no upgrade made (free only).",
-    "tiktok": "TikTok signed in cloud checked 2026-12-31 07:1x Dubai, no CAPTCHA; messages none, newest activity 2 likes ~1h ago at 07:14 Dubai; check already-open cloud session before saying blocked.",
+    "tiktok": "TikTok signed in cloud checked 2026-12-31 09:11-09:20 Dubai, no CAPTCHA; newest activity like ~08:16 Dubai, comments none, messages none; 09:07 email like notice name not visible in notifications list.",
     "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him.",
-    "x_dms": "X DMs not entered 2026-12-31 07:1x Dubai watch (passcode-gated); notifications newest 30 Dec, mentions newest 28 Dec, no passcode entered/created."
+    "x_dms": "X DMs passcode-gated checked 2026-12-31 09:11-09:20 Dubai (Create your passcode screen); notifications newest 30 Dec, mentions none, no passcode entered/created."
   },
   "brand": "Whatever Digi Studio Co",
   "links": {
@@ -54,10 +54,10 @@
     "gumroad_published": 98,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
-    "verified_at": "2026-12-31T07:17:00+04:00",
-    "verified_by": "07:10 social/email/sales watch (run 07:10-07:17 Dubai, cut-off 05:19 2026-12-31): Gumroad MCP 98 published/98 total, $0 paid, 2 free downloads latest 2026-12-27, no payouts, Discover not eligible, product creation 4/10 remaining, reviews 1x5-star last verified earlier; Etsy cloud browser 65 active, 0 orders/unread messages/reviews/sales USD 0, Ads paused; email 3 accounts since 05:19 no new human sales/leads/SentinelDesk replies, only Substack stats 06:11 and NayaPay IESCO bill notice 07:04 Dubai (Rs 3516 due 11-Jan-2027); social 0 login attempts, no replies sent: Instagram speedy_devv automated freebie DM 06:26 not replied, TikTok 2 likes ~1h ago at 07:14 no messages/CAPTCHA, Threads/Facebook Page/X (DMs not entered)/Pinterest/Substack (3 views/0 likes/0 comments)/Reddit nothing new; LinkedIn personal notifications checked (Khatija Kubra no reply seen, Mithun Moolakkal notification ~6h ago no DM verified) then session dropped to sign-in on Messaging, Company Page inbox/messages NOT verified this run, no login attempted"
+    "verified_at": "2026-12-31T09:20:00+04:00",
+    "verified_by": "09:10 social/email/sales watch (cut-off 07:17 2026-12-31 Dubai): Gumroad MCP 98 published/98 total, $0 paid, 2 free downloads latest 2026-12-27, no payouts, Discover not eligible, product creation 4/10 remaining, reviews 1x5-star last verified earlier; Etsy cloud browser 65 active, 0 orders/unread messages/reviews/sales USD 0, Ads paused, Offsite Dec 0 clicks/orders/revenue; email 3 accounts since 07:17 only TikTok like notice 09:07 Dubai, no human sales/leads/SentinelDesk replies; social 0 login attempts, no replies sent: TikTok like ~08:16, LinkedIn Page reaction ~08:28, Page inbox empty, Khatija Kubra no reply (thread 22 Dec outbound only), Mithun Moolakkal no conversation/reply found, Instagram speedy_devv attachment DM rounded 2h ago unopened/unreplied, Threads/Facebook Page/Pinterest/Substack nothing new, X notifications newest 30 Dec DMs passcode-gated not entered, Reddit verify-human notice 21 Dec sole notification chat empty"
   },
   "timezone": "Asia/Dubai",
-  "updated_at": "2026-12-31T07:17:00+04:00",
-  "version": "2026-12-31T07:17:00+04:00"
+  "updated_at": "2026-12-31T09:20:00+04:00",
+  "version": "2026-12-31T09:20:00+04:00"
 }
