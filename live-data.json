@@ -1,14 +1,14 @@
 {
   "blockers": {
     "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
-    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in, checked 2026-12-31 05:1x Dubai (0 login attempts); Facebook Business Suite inbox empty/no messages, 0 new notifications; Instagram speedy_devv automated freebie message-request ~02:15 Dubai, not accepted, main DM newest Sanjar 1d old; Threads formifydigital items ~9h old at check, messages/requests empty; stop at passport/ID/selfie.",
+    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in checked 2026-12-31 07:1x Dubai (0 login attempts); Instagram speedy_devv automated freebie DM 06:26 not replied, message requests none; Threads activity newest 30 Dec 19:49, messages/requests empty; Facebook Business Suite inbox no conversations requiring action, comments newest 22 Dec, no new notifications; stop at passport/ID/selfie.",
     "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
-    "linkedin": "LinkedIn signed in via existing cloud session checked 2026-12-31 05:1x Dubai (0 login attempts); Company Page inbox newest 26 Dec, Page reaction ~6h old at check; personal newest 2 post-impression notices ~02:16 Dubai, MITHUN MOOLAKKAL Premium 3D Design notification only (no DM), Khatija Kubra still no reply since 22 Dec.",
-    "reddit_verify_human": "Reddit cloud signed in checked 2026-12-31 05:1x Dubai; verify-human notice dated 21 Dec still sole notification, chat empty; check already-open cloud session before saying held; post only rules-first.",
+    "linkedin": "LinkedIn cloud session dropped to sign-in screen mid-check 2026-12-31 07:1x Dubai when opening Messaging (0 login attempts); personal notifications checked before drop: Khatija Kubra no reply seen, Mithun Moolakkal notification only ~6h ago; Company Page inbox/notifications and personal messages not verified this run. Owner/cloud re-sign-in may be needed; do not retry login blindly.",
+    "reddit_verify_human": "Reddit cloud signed in checked 2026-12-31 07:1x Dubai; verify-human notice dated 21 Dec sole notification, chat empty; check already-open cloud session before saying held; post only rules-first.",
     "supabase_sentineldesk_pause": "Supabase email 2026-12-30 02:34 Dubai: SentinelDesk project scheduled to be paused in near future for >7 days insufficient activity; not currently paused; if paused, unpause from dashboard within 1 year; Pro upgrade prevents automatic pausing. Owner decision/activity needed, no upgrade made (free only).",
-    "tiktok": "TikTok signed in cloud, checked 2026-12-31 05:1x Dubai, no CAPTCHA; messages none, newest activity 2 likes ~04:18 and ~04:52 Dubai; check already-open cloud session before saying blocked.",
+    "tiktok": "TikTok signed in cloud checked 2026-12-31 07:1x Dubai, no CAPTCHA; messages none, newest activity 2 likes ~1h ago at 07:14 Dubai; check already-open cloud session before saying blocked.",
     "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him.",
-    "x_dms": "X DMs not entered 2026-12-31 05:1x Dubai watch (passcode-gated); notifications newest 30 Dec, mentions newest 28 Dec, no passcode entered/created."
+    "x_dms": "X DMs not entered 2026-12-31 07:1x Dubai watch (passcode-gated); notifications newest 30 Dec, mentions newest 28 Dec, no passcode entered/created."
   },
   "brand": "Whatever Digi Studio Co",
   "links": {
@@ -54,10 +54,10 @@
     "gumroad_published": 98,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
-    "verified_at": "2026-12-31T05:19:00+04:00",
-    "verified_by": "05:10 social/email/sales watch (run 05:10-05:19 Dubai, cut-off 03:18 2026-12-31): Gumroad MCP 98 published/98 total, $0 paid, 2 free downloads latest 2026-12-27, no payouts, Discover not eligible, product creation 4/10 remaining, reviews 1x5-star last verified earlier; Etsy browser 65 active, 0 orders/unread messages/reviews/sales USD 0, Ads paused/off; email 3 accounts since 03:18 no new human sales/leads/SentinelDesk replies (eShield still awaiting since 23 Dec, Khatija Kubra still no reply), automated Udemy/Duolingo 04:08-04:19 only; social 0 login attempts, no replies sent (no new human comment/DM needing reply): TikTok 2 new likes ~04:18 and ~04:52 Dubai, no messages/CAPTCHA; Instagram/Threads/Facebook Page (Business Suite inbox empty, 0 notifications)/LinkedIn (Khatija Kubra no reply, Mithun Moolakkal notification only no DM)/X (DMs not entered, notifications newest 30 Dec)/Pinterest/Substack (article 3 views/0 likes/0 comments, no new subscribers)/Reddit (verify-human 21 Dec sole notice, chat empty) nothing else new"
+    "verified_at": "2026-12-31T07:17:00+04:00",
+    "verified_by": "07:10 social/email/sales watch (run 07:10-07:17 Dubai, cut-off 05:19 2026-12-31): Gumroad MCP 98 published/98 total, $0 paid, 2 free downloads latest 2026-12-27, no payouts, Discover not eligible, product creation 4/10 remaining, reviews 1x5-star last verified earlier; Etsy cloud browser 65 active, 0 orders/unread messages/reviews/sales USD 0, Ads paused; email 3 accounts since 05:19 no new human sales/leads/SentinelDesk replies, only Substack stats 06:11 and NayaPay IESCO bill notice 07:04 Dubai (Rs 3516 due 11-Jan-2027); social 0 login attempts, no replies sent: Instagram speedy_devv automated freebie DM 06:26 not replied, TikTok 2 likes ~1h ago at 07:14 no messages/CAPTCHA, Threads/Facebook Page/X (DMs not entered)/Pinterest/Substack (3 views/0 likes/0 comments)/Reddit nothing new; LinkedIn personal notifications checked (Khatija Kubra no reply seen, Mithun Moolakkal notification ~6h ago no DM verified) then session dropped to sign-in on Messaging, Company Page inbox/messages NOT verified this run, no login attempted"
   },
   "timezone": "Asia/Dubai",
-  "updated_at": "2026-12-31T05:19:00+04:00",
-  "version": "2026-12-31T05:19:00+04:00"
+  "updated_at": "2026-12-31T07:17:00+04:00",
+  "version": "2026-12-31T07:17:00+04:00"
 }
