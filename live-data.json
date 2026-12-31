@@ -20,7 +20,7 @@
   },
   "source_note": "Latest verified values only. Updated by existing watch/refresh jobs (07:40 everything, 07:54 Sales, 08:55 Marketing, 2-hourly social/email/sales watch, 23:40 daily report). Never invent values; if a field is null it is not verified live.",
   "status": {
-    "gumroad_pending_publishes": "Wave 1 first 3 live verified 2026-12-31 03:10 Dubai: Gumroad 98 published/98 total; product creation 4/10 remaining at 05:10 Dubai check.",
+    "gumroad_pending_publishes": "Imports 18-20 live 2026-12-31 (the-departure-edit-packing-lists, lumen-ledger-mood-reflection, lumen-arc-vision-boards); Gumroad 101 published; shop/products.json synced to 101 incl. Wave 1 first 3.",
     "kdp_vol1_vol2": "REJECTED, appeal decided 2026-12-30 21:26 Dubai: Kindle Content Review Case #53843464 upheld rejection of Cozy Nooks + Cuddly Friends, same disappointing-experience wording, no specific reason/policy clause, will not publish at this time; premium rebuilds ready, resubmission route unanswered, nothing sent/archived, owner decision pending.",
     "kdp_vol3_vol4": "REJECTED 2026-12-30; revised appeal verified sent 2026-12-31 00:02 Dubai (Gmail id 1a2c88bf7b15b12e), awaiting Amazon, do not duplicate, Vol.5-11 paused.",
     "outreach_2026_12_30": "SentinelDesk/all-Spaces outreach 10/10 cap reached 2026-12-30, 0 human replies, eShield awaiting since 2026-12-23, next 2026-12-31 Maxtouch/Digital Team Six.",
@@ -51,7 +51,7 @@
     "gumroad_free_downloads": 2,
     "gumroad_paid_sales_usd": 0,
     "gumroad_payout_usd": 0,
-    "gumroad_published": 98,
+    "gumroad_published": 101,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
     "verified_at": "2026-12-31T09:20:00+04:00",
