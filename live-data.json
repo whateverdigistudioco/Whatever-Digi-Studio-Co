@@ -1,52 +1,52 @@
 {
-  "blockers": {
-    "etsy_live_api": "No live Etsy API; Etsy counts are verified periodically.",
-    "gumroad_live_api": "Gumroad counts are verified periodically and published in this feed."
-  },
-  "brand": "Whatever Digi Studio Co",
-  "links": {
-    "allLinks": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/links/",
-    "gumroad": "https://whateverdigistudioco.gumroad.com",
-    "root": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/",
-    "shop": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop/",
-    "website": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop/"
-  },
-  "sanitised": true,
-  "source_note": "Latest verified public store values only. Private operational details are not published in this feed. If a field is null it is not verified live.",
-  "status": {
-    "etsy_active_listings": 68,
-    "gumroad_published": 104,
-    "physical_store": "0 products, sales off",
-    "products_48": "48 products built and QA-passed; publishing in progress",
-    "sentineldesk_client_spaces": 0,
-    "social_peak_slots": [
-      "08:00 Etsy",
-      "13:00 Gumroad",
-      "17:00 Etsy",
-      "19:30 Gumroad",
-      "21:10 Etsy",
-      "22:50 Gumroad video"
-    ]
-  },
-  "store": {
-    "etsy_active_listings": 68,
-    "etsy_ads": "paused/off",
-    "etsy_messages": 0,
-    "etsy_orders": 0,
-    "etsy_reviews": 0,
-    "etsy_sales_usd": 0,
-    "first_100_earned_usd": 0,
-    "first_100_goal_usd": 100,
-    "gumroad_free_downloads": 2,
-    "gumroad_paid_sales_usd": 0,
-    "gumroad_payout_usd": 0,
-    "gumroad_published": 104,
-    "gumroad_review_stars": 5,
-    "gumroad_reviews": 1,
-    "verified_at": "2027-01-01T09:17:00+04:00",
-    "verified_by": "Verified store check"
-  },
-  "timezone": "Asia/Dubai",
-  "updated_at": "2027-01-01T09:17:00+04:00",
-  "version": "2027-01-01T09:17:00+04:00"
+ "blockers": {
+  "etsy_live_api": "No live Etsy API; Etsy counts are verified periodically.",
+  "gumroad_live_api": "Gumroad counts are verified periodically and published in this feed."
+ },
+ "brand": "Whatever Digi Studio Co",
+ "links": {
+  "allLinks": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/links/",
+  "gumroad": "https://whateverdigistudioco.gumroad.com",
+  "root": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/",
+  "shop": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop/",
+  "website": "https://whateverdigistudioco.github.io/Whatever-Digi-Studio-Co/shop/"
+ },
+ "sanitised": true,
+ "source_note": "Latest verified public store values only. Private operational details are not published in this feed. If a field is null it is not verified live.",
+ "status": {
+  "etsy_active_listings": 68,
+  "gumroad_published": 107,
+  "physical_store": "0 products, sales off",
+  "products_48": "48 products built and QA-passed; publishing in progress",
+  "sentineldesk_client_spaces": 0,
+  "social_peak_slots": [
+   "08:00 Etsy",
+   "13:00 Gumroad",
+   "17:00 Etsy",
+   "19:30 Gumroad",
+   "21:10 Etsy",
+   "22:50 Gumroad video"
+  ]
+ },
+ "store": {
+  "etsy_active_listings": 68,
+  "etsy_ads": "paused/off",
+  "etsy_messages": 0,
+  "etsy_orders": 0,
+  "etsy_reviews": 0,
+  "etsy_sales_usd": 0,
+  "first_100_earned_usd": 0,
+  "first_100_goal_usd": 100,
+  "gumroad_free_downloads": 2,
+  "gumroad_paid_sales_usd": 0,
+  "gumroad_payout_usd": 0,
+  "gumroad_published": 107,
+  "gumroad_review_stars": 5,
+  "gumroad_reviews": 1,
+  "verified_at": "2027-01-01T09:17:00+04:00",
+  "verified_by": "Verified store check"
+ },
+ "timezone": "Asia/Dubai",
+ "updated_at": "2027-01-01T09:17:00+04:00",
+ "version": "2027-01-01T09:17:00+04:00"
 }
