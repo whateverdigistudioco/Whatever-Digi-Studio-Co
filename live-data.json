@@ -1,15 +1,15 @@
 {
   "blockers": {
     "etsy_live_api": "No Etsy connector; Etsy counts verified by scheduled browser watch, not a live API.",
-    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in checked 2027-01-01 03:13-03:15 Dubai (0 login attempts); Instagram marketing message request still unanswered (shown as John Alexander @qxai.space, thread john_alexander_._/shopifyjohn.com), owner decision, not replied; Threads nothing new; Facebook Business Suite inbox empty, no new notifications/comments; stop at passport/ID/selfie.",
+    "facebook_instagram_threads": "Instagram/Threads/Facebook Page cloud signed-in checked 05:10 watch 2027-01-01 (0 login attempts): nothing new since 03:20; known Instagram Shopify-marketing message request unchanged and not replied to per owner decision; Threads no messages/requests; Facebook Page inbox empty, no new comments.",
     "gumroad_live_api": "Gumroad connector available to Muse jobs; Spaces read this central feed, refreshed by jobs.",
-    "linkedin": "LinkedIn cloud checked 2027-01-01 03:18 Dubai (0 login attempts): personal notifications/inbox loaded \u2014 Mithun Moolakkal accepted connection 2026-12-31 13:44, Khatija Kubra still no reply \u2014 then session dropped to signed-out homepage on opening Company Page inbox, nothing entered; Azan Sadiq invitation and Company Page inbox/notifications UNVERIFIED this run; owner cloud re-sign-in needed if still out. LinkedIn verify-new-device email 02:45 Dubai same morning.",
-    "live_data_publish": "Local live-data updated 2027-01-01 03:20 Dubai watch; GitHub publish to whateverdigistudioco/Whatever-Digi-Studio-Co main in progress this run.",
+    "linkedin": "LinkedIn cloud showed signed-out home page at 05:10 watch 2027-01-01 (0 login attempts, nothing entered); Company Page inbox and personal messages/notifications UNVERIFIED this run; owner cloud re-sign-in needed. Known open items from earlier check unchanged/unverified: Mithun Moolakkal accepted connection 2026-12-31, Khatija Kubra no reply, Azan Sadiq invitation pending owner decision.",
+    "live_data_publish": "Local live-data updated 2027-01-01 05:17 Dubai watch; GitHub publish to whateverdigistudioco/Whatever-Digi-Studio-Co main in progress this run.",
     "reddit_verify_human": "Reddit cloud signed in checked 2027-01-01 03:18 Dubai; verify-human notice 21 Dec 21:05 sole notification, chat empty, no verification attempted; owner already directed leave verification, genuine comments only no promo links.",
     "supabase_sentineldesk_pause": "Supabase email 2026-12-30 02:34 Dubai: SentinelDesk project scheduled to be paused in near future for >7 days insufficient activity; not currently paused; if paused, unpause from dashboard within 1 year; Pro upgrade prevents automatic pausing. Owner decision/activity needed, no upgrade made (free only).",
-    "tiktok": "TikTok signed-in checked 2027-01-01 03:16-03:17 Dubai, no CAPTCHA; messages pane rendered blank with no visible conversations/badge so inbox not fully verified; newest likes 31 Dec date-only, newest comments 30 Dec, nothing new visible since 01:20 cut-off.",
+    "tiktok": "TikTok activity checked 05:10 watch 2027-01-01: only Yesterday likes, nothing today/since 03:20, no Messages badge; clicking Messages did not render an inbox panel on two attempts, so TikTok DMs not verified this run.",
     "tiktok_new_login_notice": "TikTok system notice 2 days ago about new login, seen 2026-12-28 watch; owner to confirm it was him.",
-    "x_dms": "X checked 2027-01-01 03:15 Dubai; notifications/mentions nothing new since 01:20 cut-off, DMs passcode-gated (create-a-passcode prompt), no passcode entered/created, DMs unchecked."
+    "x_dms": "X notifications checked 05:10 watch 2027-01-01: newest 30 Dec, nothing new; DMs redirect to create-a-passcode prompt, no passcode created/entered, DMs unchecked."
   },
   "brand": "Whatever Digi Studio Co",
   "links": {
@@ -21,7 +21,8 @@
   },
   "source_note": "Latest verified values only. Updated by existing watch/refresh jobs (07:40 everything, 07:54 Sales, 08:55 Marketing, 2-hourly social/email/sales watch, 23:40 daily report). Never invent values; if a field is null it is not verified live.",
   "status": {
-    "gumroad_pending_publishes": "Gumroad 104 published/104 total verified 2027-01-01 03:10 Dubai (newest password-spray-investigation-workbook, impossible-travel-investigation-workbook, firewall-log-analysis); product creation 4/10 remaining.",
+    "gumroad_pending_publishes": "Gumroad 104 published/104 total verified 2027-01-01 05:11 Dubai; product creation 4/10 remaining.",
+    "kdp_account": "TERMINATED per Amazon KDP email 2027-01-01 05:08 Dubai: account terminated for alleged service manipulation, books removed, no outstanding royalties, no new KDP account allowed; reply to that email if terminated in error (single email). No reply sent by watch; owner decision needed. Supersedes pending Vol.3+4 appeal expectation until owner decides.",
     "kdp_vol1_vol2": "REJECTED, appeal decided 2026-12-30 21:26 Dubai: Kindle Content Review Case #53843464 upheld rejection of Cozy Nooks + Cuddly Friends, same disappointing-experience wording, no specific reason/policy clause, will not publish at this time; premium rebuilds ready, resubmission route unanswered, nothing sent/archived, owner decision pending.",
     "kdp_vol3_vol4": "REJECTED 2026-12-30; revised appeal verified sent 2026-12-31 00:02 Dubai (Gmail id 1a2c88bf7b15b12e), awaiting Amazon, do not duplicate, Vol.5-11 paused.",
     "outreach_2026_12_30": "SentinelDesk/all-Spaces outreach: 10 sent 2026-12-31 10:56-10:57 Dubai (Maxtouch + Digital Team Six follow-ups, CyberMSI, CyberCop, NETSYS IT, InfoSight, SafeAeon, Red Piranha, FirmaTRUST, Nxtl Solutions), 0 human replies in email checked to 2027-01-01 03:20 Dubai, eShield awaiting since 2026-12-23.",
@@ -56,10 +57,10 @@
     "gumroad_published": 104,
     "gumroad_review_stars": 5,
     "gumroad_reviews": 1,
-    "verified_at": "2027-01-01T03:20:00+04:00",
-    "verified_by": "03:10 social/email/sales watch 2027-01-01 (cut-off 01:20 Dubai, checks 03:10-03:19): Gumroad MCP 104 published/104 total, $0 paid, 2 free downloads latest 2026-12-27, no payouts, Discover not eligible, product creation 4/10 remaining, reviews 1x5-star last verified earlier; Etsy cloud browser 03:11-03:13: 68 active, new orders 0/completed 0 all dates, revenue USD 0, 0 unread messages, shop front 0 sales/no reviews, Ads paused, Offsite Ads opted out, no surface disagreement; email 3 accounts since 01:20: no human sales/leads/SentinelDesk replies, automated notices only (incl. LinkedIn verify-new-device 02:45 Dubai); social 0 login attempts, no replies sent: Instagram marketing message request still unanswered (shown as John Alexander @qxai.space, thread john_alexander_._/shopifyjohn.com, ~2h old at 03:14, no post-cut-off change); Substack NEW like approx 02:46 Dubai (Max In Motion and 1 other liked a note), 0 comments, subscribers total 1; LinkedIn personal checked 03:18 before session dropped on Page inbox: Mithun Moolakkal accepted connection 2026-12-31 13:44, Khatija Kubra still no reply, Azan Sadiq invitation + Company Page inbox UNVERIFIED, nothing entered; Threads/Facebook Page (inbox empty)/X (nothing new, DMs passcode-gated not entered)/Pinterest/TikTok (signed in, no CAPTCHA, messages pane blank so inbox not fully verified, nothing new visible)/Reddit (verify notice only) nothing else new human."
+    "verified_at": "2027-01-01T05:17:00+04:00",
+    "verified_by": "05:10 social/email/sales watch 2027-01-01 (cut-off 03:20 Dubai, checks 05:11-05:17): Gumroad MCP 104 published/104 total, $0 paid, 2 free downloads latest 2026-12-27, no payouts, Discover not eligible, product creation 4/10 remaining; Etsy cloud browser: 68 active, 0 orders, 0 unread messages, shop front 0 sales/no reviews, Ads paused, Offsite Ads opted out, no surface disagreement; email 3 accounts since 03:20: no human sales/leads/SentinelDesk replies; Amazon KDP account-termination email 05:08 Dubai (see status.kdp_account); social 0 login attempts, no replies sent, nothing new since 03:20 on Instagram/Threads/Facebook Page/Pinterest/Substack/X notifications; LinkedIn signed out (stopped, nothing entered); TikTok activity nothing new today but messages panel did not render; X DMs passcode-gated, not entered."
   },
   "timezone": "Asia/Dubai",
-  "updated_at": "2027-01-01T03:20:00+04:00",
-  "version": "2027-01-01T03:20:00+04:00"
+  "updated_at": "2027-01-01T05:17:00+04:00",
+  "version": "2027-01-01T05:17:00+04:00"
 }
