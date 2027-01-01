@@ -15,7 +15,7 @@
  "source_note": "Latest verified public store values only. Private operational details are not published in this feed. If a field is null it is not verified live.",
  "status": {
   "etsy_active_listings": 71,
-  "gumroad_published": 107,
+  "gumroad_published": 111,
   "physical_store": "0 products, sales off",
   "products_48": "48 products built and QA-passed; publishing in progress",
   "sentineldesk_client_spaces": 0,
@@ -40,13 +40,13 @@
   "gumroad_free_downloads": 2,
   "gumroad_paid_sales_usd": 0,
   "gumroad_payout_usd": 0,
-  "gumroad_published": 107,
+  "gumroad_published": 111,
   "gumroad_review_stars": 5,
   "gumroad_reviews": 1,
-  "verified_at": "2027-01-01T11:20:41+04:00",
+  "verified_at": "2027-01-01T16:36:22+04:00",
   "verified_by": "Verified store check"
  },
  "timezone": "Asia/Dubai",
- "updated_at": "2027-01-01T11:20:41+04:00",
- "version": "2027-01-01T11:20:41+04:00"
+ "updated_at": "2027-01-01T16:36:22+04:00",
+ "version": "2027-01-01T16:36:22+04:00"
 }
